@@ -7,6 +7,10 @@ esc=lambda x:html.escape(str(x),quote=True)
 DIST.mkdir(exist_ok=True)
 if __name__ == '__main__': shutil.copytree(ROOT/'public',DIST,dirs_exist_ok=True)
 ASSET_VERSION=hashlib.sha256((DIST/'assets/design.css').read_bytes()+(DIST/'assets/site.css').read_bytes()+(DIST/'assets/site.js').read_bytes()).hexdigest()[:10]
+# Content-addressed copies: a page from a new deployment can never receive (and cache) an older stylesheet
+# under its new address while a release propagates; a not-yet-propagated file is a short-lived, uncached 404.
+for _name in ['site.css','design.css','site.js']:
+ _stem,_ext=_name.rsplit('.',1);(DIST/f'assets/{_stem}.{ASSET_VERSION}.{_ext}').write_bytes((DIST/'assets'/_name).read_bytes())
 product=json.loads((CONTENT/'product.json').read_text());PAGES={}
 NAMES={'sky-pilot':'Sky Pilot','filemonk':'Filemonk','fileflare':'Fileflare','easy-digital-products':'Easy Digital Products','shopify-digital-downloads':'Shopify Digital Products','sendowl':'SendOwl','pdf-pendora':'PDF Pendora','fetchapp':'FetchApp','ldt-digital-downloads':'LDT Digital Downloads'}
 def button(text='Start free on Shopify',href=APP,style=''):
@@ -63,7 +67,7 @@ def page(path,title,description,body,extra='',kind='WebPage',noindex=False):
   if path.startswith('/tools/'):trail.append(('Free tools',BASE+'/tools'))
   trail.append((title,canonical))
   ld+=schema({'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':n,'name':name,'item':url} for n,(name,url) in enumerate(trail,1)]})
- out=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(canonical)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large'}"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta name="twitter:card" content="summary"><link rel="icon" href="/assets/media/3aed8c41fe6de0b62874.png"><link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}"><link rel="stylesheet" href="/assets/design.css?v={ASSET_VERSION}"><link rel="preload" href="/assets/media/adbcb664c8982395afde.woff2" as="font" type="font/woff2" crossorigin>{ld}{extra}</head><body>{header()}<main id="content">{body}</main>{footer()}<script defer src="/assets/site.js?v={ASSET_VERSION}"></script></body></html>'''
+ out=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)}</title><meta name="description" content="{esc(description)}"><link rel="canonical" href="{esc(canonical)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large'}"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta name="twitter:card" content="summary"><link rel="icon" href="/assets/media/3aed8c41fe6de0b62874.png"><link rel="stylesheet" href="/assets/site.{ASSET_VERSION}.css"><link rel="stylesheet" href="/assets/design.{ASSET_VERSION}.css"><link rel="preload" href="/assets/media/adbcb664c8982395afde.woff2" as="font" type="font/woff2" crossorigin>{ld}{extra}</head><body>{header()}<main id="content">{body}</main>{footer()}<script defer src="/assets/site.{ASSET_VERSION}.js"></script></body></html>'''
  target=DIST/('404.html' if path=='/404' else path.strip('/')+'/index.html');target.parent.mkdir(parents=True,exist_ok=True);target.write_text(out)
  if not noindex:PAGES[path]={'title':title,'description':description}
  md_soup=BeautifulSoup(body,'html.parser')
@@ -97,7 +101,7 @@ def price_html():
  return out+'</div><p class="site-note">Also available: a free plan with 250 MB storage and 50 orders. Paid plans have no order-count cap; storage and bandwidth limits still apply. Starter and Pro do not include the API or outgoing webhooks. Prices in USD, before applicable taxes. Confirm your subscription on the Shopify billing screen.</p>'
 def native_home():
  s=BeautifulSoup((CONTENT/'home-original.html').read_text(),'html.parser')
- s.body['class']=['home-updated'];s.head.append(BeautifulSoup(f'<link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}"><link rel="stylesheet" href="/assets/design.css?v={ASSET_VERSION}">','html.parser'))
+ s.body['class']=['home-updated'];s.head.append(BeautifulSoup(f'<link rel="stylesheet" href="/assets/site.{ASSET_VERSION}.css"><link rel="stylesheet" href="/assets/design.{ASSET_VERSION}.css">','html.parser'))
  s.body.insert(0,BeautifulSoup(header().replace('href="#content"','href="#hero"'),'html.parser'))
  from design_sections import brand_section,go_section,mode_section,operations_section
  brandbar=brand_section(globals())
@@ -112,7 +116,7 @@ def native_home():
  learn=journal_section(globals())
  from build_features_v5 import showcase
  newfeatures=showcase(globals())
- for block in [brandbar,go,newfeatures,modes,operations,plans,trust,faq,learn,support_section(),footer(),f'<script defer src="/assets/site.js?v={ASSET_VERSION}"></script>']:
+ for block in [brandbar,go,newfeatures,modes,operations,plans,trust,faq,learn,support_section(),footer(),f'<script defer src="/assets/site.{ASSET_VERSION}.js"></script>']:
   s.body.append(BeautifulSoup(block,'html.parser'))
  for a in s.select('a[href]'):
   href=a.get('href','');href=href.replace(BASE,'');href=href.replace('./','/',1) if href.startswith('./') else href
