@@ -7,6 +7,13 @@ const articlePath = post => '/blog/'+encodeURIComponent(post.slug);
 const postColumns = 'p.slug,p.title,p.description,p.cover_path,p.author,p.updated_at,p.reading_minutes,p.sort_order,c.name AS category';
 const catalogueSQL = `SELECT ${postColumns} FROM posts p JOIN categories c ON c.slug=p.category_slug WHERE p.status='published' ORDER BY p.sort_order,p.updated_at DESC`;
 const response = (body,status=200,type='text/html; charset=utf-8') => new Response(body,{status,headers:{'Content-Type':type}});
+// Guides shipped with the site before their D1 migration runs. A row in D1, whatever its status, always wins.
+const fallbackSlugs = new Set((CONFIG.fallbackPosts||[]).map(p=>p.slug));
+async function withFallback(env,posts) {
+ if (!fallbackSlugs.size) return posts;
+ const known=new Set((await env.DB.prepare('SELECT slug FROM posts').all()).results.map(r=>r.slug));
+ return [...posts,...CONFIG.fallbackPosts.filter(p=>!known.has(p.slug))].sort((a,b)=>a.sort_order-b.sort_order);
+}
 
 function documentHTML(path,title,description,body,post=null) {
   const url=CONFIG.base+path;
@@ -69,7 +76,7 @@ async function route(request,env) {
   if (redirect && /^\/(?!\/)/.test(redirect.target_path) && !/[\\\r\n]/.test(redirect.target_path)) return Response.redirect(new URL(redirect.target_path,url.origin),redirect.status_code);
  }
  if (path==='/blog/' || path==='/blog/index.html') return Response.redirect(new URL('/blog',url.origin),301);
- if (path==='/blog') return response(blogIndex((await env.DB.prepare(catalogueSQL).all()).results));
+ if (path==='/blog') return response(blogIndex(await withFallback(env,(await env.DB.prepare(catalogueSQL).all()).results)));
  if (path.startsWith('/blog/')) {
   let decoded;
   try { decoded=decodeURIComponent(path.slice(6)); } catch { return missing(request,env); }
@@ -78,7 +85,14 @@ async function route(request,env) {
   if (!/^[a-z0-9().-]{1,180}$/.test(slug)) return missing(request,env);
   const match=[path,slug,suffix];
   const post=await env.DB.prepare(`SELECT ${postColumns},p.body_html,p.body_markdown,p.toc_json,p.category_slug FROM posts p JOIN categories c ON c.slug=p.category_slug WHERE p.slug=? AND p.status='published'`).bind(match[1]).first();
-  if (!post) return missing(request,env);
+  if (!post) {
+   if (fallbackSlugs.has(slug) && !(await env.DB.prepare('SELECT 1 AS found FROM posts WHERE slug=?').bind(slug).first())) {
+    if (suffix==='.md') { const md=await env.ASSETS.fetch(new Request(new URL('/blog/'+slug+'.md',request.url),request)); return new Response(md.body,{status:md.status,headers:{'Content-Type':'text/markdown; charset=utf-8'}}); }
+    if (suffix) return Response.redirect(new URL('/blog/'+slug,url.origin),301);
+    return staticPage(request,env,'/blog/'+slug);
+   }
+   return missing(request,env);
+  }
   if (match[2] && match[2]!=='.md') return Response.redirect(new URL(articlePath(post),url.origin),301);
   const sources=(await env.DB.prepare('SELECT label,url FROM post_sources WHERE post_slug=? ORDER BY position').bind(post.slug).all()).results;
   if (match[2]==='.md') return response(markdown(post,sources),200,'text/markdown; charset=utf-8');
@@ -86,12 +100,12 @@ async function route(request,env) {
   return response(articleHTML(post,sources,related));
  }
  if (path==='/sitemap.xml') {
-  const posts=(await env.DB.prepare("SELECT slug,updated_at FROM posts WHERE status='published' ORDER BY slug").all()).results;
+  const posts=await withFallback(env,(await env.DB.prepare("SELECT slug,updated_at,sort_order FROM posts WHERE status='published' ORDER BY slug").all()).results);
   return response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Object.keys(CONFIG.pages).map(p=>`<url><loc>${esc(CONFIG.base+p)}</loc></url>`).join('')+posts.map(p=>`<url><loc>${esc(CONFIG.base+articlePath(p))}</loc><lastmod>${esc(p.updated_at)}</lastmod></url>`).join('')+'</urlset>',200,'application/xml; charset=utf-8');
  }
  if (path==='/llms-txt') return Response.redirect(new URL('/llms.txt',url.origin),301);
  if (path==='/llms.txt'||path==='/llms-full.txt') {
-  const posts=(await env.DB.prepare(catalogueSQL).all()).results;
+  const posts=await withFallback(env,(await env.DB.prepare(catalogueSQL).all()).results);
   let body=CONFIG.shortAI+'## Pages\n\n'+Object.entries(CONFIG.pages).map(([p,d])=>`- [${d.title}](${CONFIG.base+p})`).join('\n')+'\n\n## Journal\n\n'+posts.map(p=>`- [${p.title}](${CONFIG.base+articlePath(p)}.md)`).join('\n');
   if (path==='/llms-full.txt') {
    const full=(await env.DB.prepare("SELECT slug,title,body_markdown FROM posts WHERE status='published' ORDER BY sort_order").all()).results;

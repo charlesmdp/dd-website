@@ -9,7 +9,8 @@ Site marketing et journal de BIG Digital Downloads, prêt pour **Cloudflare Page
 - Homepage avec menu flottant, hero et animations d’origine, nouvelle section de confiance.
 - Fonctionnalités, FAQ, partenaires, pages juridiques et 404.
 - 9 comparatifs, 9 pages d’alternatives, logos réels et illustrations.
-- 40 articles réécrits et illustrés, aux adresses d’origine, rendus en HTML depuis D1.
+- 40 articles réécrits et illustrés, aux adresses d’origine, plus 7 guides de décembre 2026, rendus en HTML depuis D1.
+- 10 pages pour les nouveautés de l’app : cours en ligne, programmes de formation, quiz, certificats, streaming, champ d’upload client, clés de licence masquées, lead magnets, assistant IA Alfred, filigrane PDF. Elles sont aussi présentées sur la homepage.
 - 26 outils gratuits qui fonctionnent dans le navigateur.
 - Sitemap, robots, métadonnées, données structurées, Markdown et références pour lecteurs IA.
 - Sources documentées pour la comparaison Pendora, avec images officielles intactes.
@@ -30,7 +31,7 @@ npm run build
 npm run check
 ```
 
-Le build valide les 77 pages et les liens locaux. Les tests démarrent un vrai environnement local Pages/D1 isolé, vérifient les 40 articles, les modifications sans reconstruction, les brouillons, les redirections, le sitemap et les erreurs 404.
+Le build valide les 123 pages indexables et les liens locaux. Les tests démarrent un vrai environnement local Pages/D1 isolé, vérifient les 47 articles, les modifications sans reconstruction, les brouillons, les redirections, le sitemap et les erreurs 404.
 
 ## Organisation
 
@@ -38,7 +39,7 @@ Le build valide les 77 pages et les liens locaux. Les tests démarrent un vrai e
 |---|---|
 | `public/assets/` | Images, logos, polices, styles, outils, animations locales |
 | `scripts/` | Génération du site, export Cloudflare, édition d’articles |
-| `content/` | Sources initiales, données produit et comparatifs |
+| `content/` | Sources initiales, données produit et comparatifs ; `features-v5.py` (pages des nouveautés) et `blog-v5/` (guides de décembre 2026) |
 | `migrations/` | Schéma D1 et import initial des 40 articles |
 | `cloudflare/worker.mjs` | Rendu serveur du journal et des documents dynamiques |
 | `dist/` | Résultat prêt pour Pages, généré et non versionné |

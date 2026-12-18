@@ -5,7 +5,7 @@
   },
   "/features": {
     "title": "Shopify Digital Product App Features | BIG Digital Downloads",
-    "description": "Explore BIG features: instant, custom and scheduled digital delivery, licence keys, PDF stamping, branding, imports, API and webhooks."
+    "description": "Explore BIG features: digital delivery, online courses, quizzes, streaming, customer uploads, hidden licence keys, PDF watermarks, API and webhooks."
   },
   "/terms-and-conditions": {
     "title": "Terms & conditions | BIG Digital Downloads",
@@ -379,6 +379,34 @@
     "title": "Shopify Download Emails Going to Spam? Diagnose the Delivery Chain | BIG",
     "description": "An email marked as sent is not the same as an email placed in the inbox."
   },
+  "/blog/how-to-sell-a-pdf-on-shopify": {
+    "title": "How to Sell a PDF on Shopify: 9 Steps for 2026 | BIG",
+    "description": "Learn how to sell a PDF on Shopify in 9 steps: prepare the file, create the product, automate delivery, protect it with stamping and price it to sell."
+  },
+  "/blog/how-to-sell-a-pdf-online-without-a-website": {
+    "title": "How to Sell a PDF Online Without a Website: 7 Ways | BIG",
+    "description": "Want to sell a PDF online without a website? Compare 7 ways, from checkout links and social media to email and marketplaces, and deliver it automatically."
+  },
+  "/blog/how-to-create-and-sell-an-ebook-with-chatgpt": {
+    "title": "How to Create and Sell an Ebook with ChatGPT (2026) | BIG",
+    "description": "Create and sell an ebook with ChatGPT the right way: research, outline, draft, fact-check, design and sell it on Shopify with instant, protected delivery."
+  },
+  "/blog/how-to-turn-a-pdf-into-an-online-course": {
+    "title": "How to Turn a PDF into an Online Course in 8 Steps | BIG",
+    "description": "Turn a PDF into a course people finish: split chapters into lessons, add video, quizzes and a certificate, then sell it on Shopify with a student area."
+  },
+  "/blog/how-to-monetize-your-skills": {
+    "title": "How to Monetize Your Skills: 15 Digital Product Ideas | BIG",
+    "description": "How to monetize your skills without trading hours for money: 15 digital product ideas, how to validate them and how to sell them from your Shopify store."
+  },
+  "/blog/automatically-deliver-a-custom-pdf-after-purchase": {
+    "title": "Automatically Deliver a Custom PDF After Purchase | BIG",
+    "description": "Automatically deliver a custom PDF after purchase on Shopify: stamp the buyer's name, map files to variants, collect uploads or connect your own generator."
+  },
+  "/blog/shopify-digital-downloads-api": {
+    "title": "Shopify Digital Downloads API: Automate File Delivery | BIG",
+    "description": "Is there a Shopify digital downloads API? See how the Admin API, order webhooks and BIG's REST API and signed webhooks automate digital file delivery."
+  },
   "/blog": {
     "title": "Shopify Digital Product Guides & Ideas | BIG Journal",
     "description": "Practical guides to selling ebooks, templates, software, music and other digital products on Shopify. Learn delivery, protection, pricing and growth."
@@ -417,7 +445,47 @@
   },
   "/sell-online-courses-on-shopify": {
     "title": "Sell Online Courses on Shopify | BIG Digital Downloads",
-    "description": "Sell self-guided online courses on Shopify as video lessons, workbooks and access links. Make the learning journey clear from checkout to the first exercise."
+    "description": "Sell online courses on Shopify with modules, video lessons, quizzes and certificates."
+  },
+  "/shopify-course-app": {
+    "title": "Shopify Course App: Sell Online Courses in Your Store | BIG",
+    "description": "Sell online courses inside Shopify with BIG: modules, video lessons, drip content, quizzes, certificates and a branded student area. Start free."
+  },
+  "/sell-training-programs-on-shopify": {
+    "title": "Sell Training Programs & Masterclasses on Shopify | BIG",
+    "description": "Sell training programmes, masterclasses and member-only training on Shopify. Drip modules, enrol teams by CSV, open access with customer tags."
+  },
+  "/sell-quizzes-on-shopify": {
+    "title": "Sell Quizzes & Practice Tests on Shopify | BIG",
+    "description": "Create graded quizzes and practice tests, sell exam prep on Shopify and track every student\u2019s score. Generate a quiz from a lesson with AI."
+  },
+  "/online-course-certificates": {
+    "title": "Online Course Certificates of Completion for Shopify | BIG",
+    "description": "Award certificates of completion when students finish your Shopify course: a shareable public page and a PDF, in your course\u2019s colours."
+  },
+  "/stream-digital-products-on-shopify": {
+    "title": "Stream Videos, Music & PDFs on Shopify | BIG Streaming",
+    "description": "Sell streaming access on Shopify: buyers watch videos, listen to music and read PDFs online, with or without downloads, on a page in your colours."
+  },
+  "/shopify-file-upload-field": {
+    "title": "Shopify File Upload Field for Product Pages | BIG",
+    "description": "Add a file upload field to Shopify product pages. Customers attach photos or files, crop images, or send them later; you approve every file."
+  },
+  "/hidden-license-keys": {
+    "title": "Hidden License Keys: Reveal Keys on a Secure Page | BIG",
+    "description": "Sell game keys and software licences on Shopify with hidden keys: the email links to a secure page where buyers reveal their key with one click."
+  },
+  "/shopify-lead-magnet": {
+    "title": "Shopify Lead Magnet: Free PDF for an Email | BIG",
+    "description": "Create a Shopify lead magnet in minutes: visitors leave their email and receive a free PDF or file. Customise the form, export sign-ups as CSV."
+  },
+  "/shopify-ai-assistant": {
+    "title": "Alfred: AI Assistant for Shopify Digital Products | BIG",
+    "description": "Meet Alfred, the AI assistant inside BIG. Put files on sale, draft course outlines and quizzes, manage licence keys and check your sales."
+  },
+  "/shopify-pdf-watermark": {
+    "title": "Shopify PDF Watermark: Logo & Buyer Stamps | BIG",
+    "description": "Watermark PDFs on Shopify with your logo and buyer details, block abusive IP addresses and limit downloads to discourage sharing of your files."
   },
   "/ai": {
     "title": "BIG Digital Downloads: Product Facts & Sources",

@@ -63,6 +63,9 @@ config = {
     'base': g['BASE'], 'version': g['ASSET_VERSION'], 'header': g['header'](),
     'footer': g['footer'](), 'cta': g['cta'](), 'pages': static_pages, 'staticFiles':static_files,
     'shortAI': short_ai,
+    'fallbackPosts': [{'slug':d['slug'],'title':d['title'],'description':d['description'],'cover_path':d['cover'],'author':'The BIG team','updated_at':d['updated_at'],
+                       'reading_minutes':next(a['minutes'] for a in manifest if a['slug']==d['slug']),'sort_order':d['sort_order'],'category':d['category']}
+                      for d in sorted((json.loads(f.read_text()) for f in (CONTENT/'blog-v5').glob('*.json')),key=lambda d:d['sort_order'])],
     'fullStaticText': '\n\n'.join((DIST/(p.strip('/')+'.md')).read_text() for p in static_pages if p not in ['/','/blog'] and (DIST/(p.strip('/')+'.md')).exists()),
 }
 worker = 'const CONFIG = '+json.dumps(config,ensure_ascii=False)+';\n'+(ROOT/'cloudflare/worker.mjs').read_text()

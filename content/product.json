@@ -40,7 +40,7 @@
     ],
     [
       "What kinds of digital products can I sell?",
-      "Ebooks, PDFs, printables, courses as downloadable files, videos, music, design assets, Lightroom presets, Notion and Canva template access links, software and licence keys. You must own or have permission to sell the content."
+      "Ebooks, PDFs, printables, online courses with video lessons and quizzes, videos, music, design assets, Lightroom presets, Notion and Canva template access links, software and licence keys. You must own or have permission to sell the content."
     ],
     [
       "How do customers receive their purchase?",
@@ -92,7 +92,7 @@
     ],
     [
       "Can I sell video courses with BIG?",
-      "You can deliver course videos and supporting files as digital products. If you need progress tracking, quizzes, certificates or a full learning management system, verify that workflow separately before choosing your setup."
+      "Yes. BIG includes a course builder and a student area: modules and lessons, video with chapters and subtitles, progressive unlocking, graded quizzes, comments and certificates of completion. Students reach their course straight from the Shopify thank-you page."
     ],
     [
       "Who builds BIG Digital Downloads?",
@@ -105,12 +105,24 @@
     [
       "How should I choose a plan?",
       "Start with the size of your catalogue, expected monthly downloads and whether you need API access or webhooks. Our free bandwidth calculator estimates transfer needs. Review actual usage after launch and before a large promotion."
+    ],
+    [
+      "Can customers upload a file with their order?",
+      "Yes. Add an upload field to your product pages. Customers attach and crop their photo or file before adding to cart, or send it after checkout from a link in their email. You approve each file or ask for another."
+    ],
+    [
+      "Can I hide licence keys from the delivery email?",
+      "Yes. With hidden keys on, the email contains a link to a secure page in your colours, where the buyer clicks to reveal the key. You can see when each key was first viewed."
+    ],
+    [
+      "Can customers stream instead of downloading?",
+      "Yes. Product by product, choose downloads, streaming with downloads, or streaming only. Video, music and PDF files then open in a branded player from the email and the thank-you page."
     ]
   ],
   "reviews": {
-    "rating": "5.0",
-    "count": 862,
-    "verified_at": "2026-09-22",
+    "rating": "4.9",
+    "count": 884,
+    "verified_at": "2026-12-18",
     "url": "https://apps.shopify.com/digital-download-products/reviews"
   }
 }

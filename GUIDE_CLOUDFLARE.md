@@ -172,3 +172,19 @@ npx wrangler pages deploy dist --project-name dd-website --branch main
 ```
 
 Vérifier le compte Cloudflare avant de publier. Importer les mises à jour D1 avec `npm run db:remote` après avoir sauvegardé la base et déployé les nouvelles images. Le projet Pages et le binding `DB` restent gérés dans le tableau de bord.
+
+## Mise à jour de décembre 2026 : 7 nouveaux guides (migration 0004)
+
+Les 7 guides de décembre 2026 sont dans `content/blog-v5/` et dans la migration `migrations/0004_new_guides.sql`.
+
+- **Dès le déploiement**, ils sont en ligne : tant que la base D1 ne les contient pas, le Worker sert leur version statique, les liste dans le journal et dans le sitemap.
+- **Pour pouvoir les modifier dans D1 Studio ou avec le script d’édition**, appliquer la migration depuis le dossier du dépôt, après une sauvegarde :
+
+```sh
+npx wrangler d1 export DB --remote --config wrangler.production.jsonc --output content-backup.sql
+npm run db:remote
+```
+
+La migration n’insère que des articles absents (`INSERT OR IGNORE`) : elle ne modifie aucun article existant. Une fois l’article présent dans D1, c’est D1 qui décide (brouillon, publication, contenu). Pour retirer l’un de ces guides, le passer en `draft` plutôt que de supprimer sa ligne : sans ligne dans D1, la version statique réapparaît.
+
+**Attention à la liaison GitHub.** Le tableau de bord Cloudflare indiquait que le projet `dd-website` était déconnecté de GitHub. Reconnecter le dépôt (Settings → Build → Git repository) avant de compter sur la publication automatique de `main`.

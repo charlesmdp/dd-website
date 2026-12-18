@@ -34,8 +34,8 @@ after(async()=>{
  rmSync(state,{recursive:true,force:true});
 });
 
-test('40 published articles are rendered as HTML by the real Pages/D1 runtime',async()=>{
- const health=await (await fetch(base+'/api/health')).json();assert.equal(health.publishedArticles,40);
+test('every published article is rendered as HTML by the real Pages/D1 runtime',async()=>{
+ const health=await (await fetch(base+'/api/health')).json();assert.equal(health.publishedArticles,articles.length);
  for(const a of articles){
   const r=await fetch(base+'/blog/'+encodeURIComponent(a.slug));assert.equal(r.status,200,a.slug);
   const html=await r.text();assert.ok(html.includes('<h1>'),a.slug);assert.ok(html.includes('application/ld+json'),a.slug);
@@ -104,7 +104,7 @@ test('canonical marketing paths are 200 and slash aliases redirect once',async()
   const canonical=await fetch(base+path,{redirect:'manual'});assert.equal(canonical.status,200,path);
   const alias=await fetch(base+path+'/',{redirect:'manual'});assert.equal(alias.status,301,path);assert.equal(alias.headers.get('location'),base+path);
  }
- const home=await (await fetch(base)).text();assert.equal((home.match(/<h1[ >]/g)||[]).length,1);assert.ok(Buffer.byteLength(home)<700000);assert.ok(home.includes('5.0/5 from 862 Shopify reviews'));assert.ok(home.includes('id="live-support"'));
+ const home=await (await fetch(base)).text();assert.equal((home.match(/<h1[ >]/g)||[]).length,1);assert.ok(Buffer.byteLength(home)<700000);assert.ok(home.includes('4.9/5 from 884 Shopify reviews'));assert.ok(home.includes('id="live-support"'));
 });
 test('article reading layout has an inline contents panel and illustrated content',async()=>{
  const r=await fetch(base+'/blog/'+articles[19].slug);const html=await r.text();
@@ -122,4 +122,21 @@ test('production is indexable, previews are not, and the apex redirects to www',
   const apex=await mf.dispatchFetch('https://bigdigitaldownload.com/features?ref=test',{redirect:'manual'});
   assert.equal(apex.status,301);assert.equal(apex.headers.get('location'),'https://www.bigdigitaldownload.com/features?ref=test');
  } finally {await mf.dispose()}
+});
+
+test('a guide shipped before its D1 migration is still served, and D1 wins once it has a row',async()=>{
+ const slug='how-to-sell-a-pdf-on-shopify';
+ execute(`DELETE FROM post_sources WHERE post_slug='${slug}';DELETE FROM posts WHERE slug='${slug}';`);
+ const page=await fetch(base+'/blog/'+slug);assert.equal(page.status,200);
+ assert.ok((await page.text()).includes(`rel="canonical" href="https://www.bigdigitaldownload.com/blog/${slug}"`));
+ assert.equal((await fetch(base+'/blog/'+slug+'.md')).status,200);
+ assert.equal((await fetch(base+'/blog/'+slug+'/',{redirect:'manual'})).status,301);
+ assert.ok((await (await fetch(base+'/blog')).text()).includes(`href="/blog/${slug}"`));
+ assert.ok((await (await fetch(base+'/sitemap.xml')).text()).includes('/blog/'+slug+'<'));
+ execute(readFileSync('migrations/0004_new_guides.sql','utf8'));
+ execute(`UPDATE posts SET status='draft' WHERE slug='${slug}';`);
+ assert.equal((await fetch(base+'/blog/'+slug)).status,404);
+ assert.ok(!(await (await fetch(base+'/blog')).text()).includes(`href="/blog/${slug}"`));
+ execute(`UPDATE posts SET status='published' WHERE slug='${slug}';`);
+ assert.equal((await fetch(base+'/blog/'+slug)).status,200);
 });

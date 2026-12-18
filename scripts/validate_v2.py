@@ -34,13 +34,22 @@ for p,s in cache.items():
   target=p if not parts.path else dist/unquote(parts.path).lstrip('/')
   if target.is_dir():target=target/'index.html'
   if target in cache and not cache[target].find(id=parts.fragment):issues.append((p.relative_to(dist).as_posix(),'missing anchor '+u))
-assert len(list((dist/'assets/editorial').glob('*.webp')))==60
-assert len(json.loads((root/'content/blog-manifest.json').read_text()))==40
-manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==106
+assert len(list((dist/'assets/editorial').glob('*.webp')))==67
+assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==11
+assert len(json.loads((root/'content/blog-manifest.json').read_text()))==47
+manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==123
 assert len([x for x in manifest if x.startswith('/big-digital-downloads-vs-')])==9
 assert len([x for x in manifest if x.endswith('-alternatives')])==9
 assert len([x for x in manifest if x.startswith('/tools/')])==26
-assert len([x for x in manifest if x.startswith('/sell-')])==9
+assert len([x for x in manifest if x.startswith('/sell-')])==11
+import runpy
+feature_paths=[f['path'] for f in runpy.run_path(str(root/'content/features-v5.py'))['FEATURES']]
+assert len(feature_paths)==10 and all(p in manifest for p in feature_paths)
+for path in feature_paths:
+ s=cache[dist/path.strip('/')/'index.html']
+ faq=json.loads(next(ld.string for ld in s.select('script[type="application/ld+json"]') if json.loads(ld.string).get('@type')=='FAQPage'))
+ assert len(faq['mainEntity'])==len(s.select('#questions .site-faq details'))>=4,path
+ assert s.select_one('#demo .fx-window') and len(s.select('.fx-list li'))>=6,path
 tool_paths={path for path in manifest if path.startswith('/tools/')}
 for p,s in cache.items():
  footer=s.select_one('footer .footer-tools-links')
@@ -55,6 +64,6 @@ assert (dist/'index.html').stat().st_size<700000
 assert not cache[dist/'index.html'].select('#pricing,#faq')
 if issues:
  print(json.dumps(issues[:40],indent=2));print('issues',len(issues));sys.exit(1)
-print('Validated 106 indexable pages, 40 preserved blog routes, 9 comparisons, 9 alternatives, 26 tools, 60 images. Local links, image refs, schemas and anchors pass.')
+print('Validated 123 indexable pages, 47 blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, 78 images. Local links, image refs, schemas and anchors pass.')
 sizes={p.relative_to(dist).as_posix():len(gzip.compress(p.read_bytes())) for p in [dist/'features/index.html',dist/'blog/index.html',dist/'index.html',dist/'assets/site.css',dist/'assets/site.js']}
 print('Gzip sizes in bytes:',sizes)
