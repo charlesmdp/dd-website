@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-sell-digital-and-physical-products-together-on-shopify",
+  "category": "Digital product basics",
+  "question": "Can you sell digital and physical products together on Shopify?",
+  "title": "Can You Sell Both Digital and Physical Products on Shopify?",
+  "description": "Yes, you can sell digital and physical products together on Shopify: one cart, shipping only for physical items, and BIG Digital Downloads sends the files.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify handles both in one store and one cart, and the shipping step only appears when the cart holds something marked as physical. The digital part needs a delivery app: BIG Digital Downloads sends files after payment while the parcel ships as usual, and a single variant can pair a physical item with a digital product, such as a paperback with its ebook.",
+  "steps": [
+    "Leave “This is a physical product” ticked on items you ship and untick it on download-only products.",
+    "In BIG, attach the files to each digital product or variant, exactly as in a digital-only store.",
+    "To add a digital extra to a physical item, attach a digital product to that physical variant, such as the ebook to the paperback.",
+    "For a kit, set up a variant that delivers several digital products as a bundle alongside the physical item.",
+    "Test with a cart holding one parcel and one download, and check both the shipping step and the delivery email."
+  ],
+  "native": "Shopify supports mixed carts natively: each product says whether it needs shipping, and the parcel goes through your usual fulfilment. Handing over the digital part is a delivery app’s job, whether that’s the free Shopify Digital Products app or BIG.",
+  "good_to_know": [
+    "A digital extra attached to a physical variant is sent after payment, not when the parcel arrives; say so on the product page.",
+    "If you refund only part of a mixed order, decide whether the buyer keeps the download; BIG’s Orders screen can disable downloads for an order.",
+    "Run a mixed test cart past your shipping rates and any free-shipping threshold before launch, so nothing surprises buyers at checkout.",
+    "Tax treatment can differ between the printed and digital parts of one order in some countries; check Shopify’s tax settings with an adviser."
+  ],
+  "example": "Hearth & Loaf sells a printed sourdough cookbook with a “Book + ebook” variant. The parcel leaves the warehouse as usual, while BIG emails the PDF and EPUB as soon as the order is paid, so the buyer can start baking before the book arrives.",
+  "faqs": [
+    [
+      "Can one order contain a parcel and a download?",
+      "Yes. You fulfil the physical items as usual, and BIG delivers the digital ones by email, on the order status page and in the customer account."
+    ],
+    [
+      "Can I give a free ebook with every physical purchase?",
+      "Yes. Attach the ebook to the physical variant in BIG, and every buyer of that variant receives it after payment with no extra line in the cart."
+    ],
+    [
+      "Do download-only variants need inventory tracking?",
+      "Usually not, since files don’t run out. Licence keys are the exception, and BIG alerts you when they’re running low."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-bundle-upsell-digital-products-shopify",
+  "related": [
+    "can-you-bundle-digital-products-on-shopify",
+    "how-to-sell-digital-products-on-shopify-without-shipping",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-sell-ebooks-on-shopify"
+  ]
+}

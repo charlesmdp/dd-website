@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-connect-shopify-digital-downloads-to-zapier",
+  "category": "Automation, AI & migration",
+  "question": "Can you connect digital downloads to Zapier or Make?",
+  "title": "Can You Connect Shopify Digital Downloads to Zapier or Make?",
+  "description": "Yes, via webhooks: on Growth and Enterprise, BIG sends signed events such as purchases, downloads, uploads and sign-ups to a Zapier or Make webhook URL.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. On the Growth and Enterprise plans, BIG Digital Downloads sends signed webhooks that Zapier or Make can catch with a webhook trigger, so events such as digital_order.purchased, lead.created or course.completed can start a Zap or a scenario. You connect them by pasting the webhook URL from Zapier or Make into BIG as an endpoint.",
+  "steps": [
+    "Check you’re on BIG’s Growth or Enterprise plan, which include outgoing webhooks.",
+    "Create a Zap with the Webhooks by Zapier “Catch Hook” trigger, or a Make scenario with a Custom webhook, and copy its URL.",
+    "Paste that URL into BIG as a webhook endpoint, then trigger a real event, such as a test order or a form sign-up.",
+    "Map the event’s fields to the next step, for example adding a new sign-up from lead.created to your email list.",
+    "Turn the Zap or scenario on and watch the first few real events before relying on it."
+  ],
+  "native": "Zapier and Make both offer Shopify connectors that react to store events such as new orders and customers, and Shopify Flow automates tasks inside the admin. They see what was ordered, not what a delivery app sent, or whether a file was downloaded or a course completed.",
+  "good_to_know": [
+    "Webhook triggers may need a paid plan on the automation platform; check its current plans and usage limits before you build.",
+    "The platform receives your customers’ data, so review its security and data-processing terms.",
+    "If the platform shows request headers, X-DD-Event-Type tells you which event arrived and X-DD-Event-Id helps you ignore duplicates.",
+    "To act in BIG rather than react to it, an HTTP step can call BIG’s REST API with a token created in the app, for operations its documentation lists."
+  ],
+  "example": "Saltmarsh Studio sends lead.created events from its free palette form to a Zap that adds each contact to its newsletter, and upload.created events to a Make scenario that creates a card on its print team’s board.",
+  "faqs": [
+    [
+      "Which events can start a Zap or a scenario?",
+      "Any of BIG’s outgoing webhook events, for example digital_order.purchased for new sales, file.downloaded for usage, upload.created for customer files, lead.created for sign-ups and quiz.completed for course follow-ups."
+    ],
+    [
+      "Can I do this on the Starter or Pro plan?",
+      "Not through webhooks, which are Growth and Enterprise features. Starter and Pro still include order and licence-key exports, and form sign-ups export as CSV, so you can move data into other tools by hand."
+    ],
+    [
+      "Do I need to write code?",
+      "No. A webhook trigger in Zapier or Make receives the event and lets you map its fields visually. Code only helps for extras, such as checking the X-DD-Signature header in a code step."
+    ]
+  ],
+  "feature": "/#plans",
+  "guide": "/blog/shopify-digital-downloads-api",
+  "related": [
+    "is-there-a-shopify-digital-downloads-api",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-customers-upload-files-on-shopify",
+    "can-you-import-past-digital-orders-on-shopify"
+  ]
+}

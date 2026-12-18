@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-sell-sewing-patterns-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell sewing and knitting patterns on Shopify?",
+  "title": "Can You Sell Sewing and Knitting Patterns on Shopify?",
+  "description": "Yes. Sell PDF sewing and knitting patterns on Shopify with BIG Digital Downloads: A4, US Letter and copy-shop files, buyer-stamped pages and update emails.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers PDF patterns automatically after payment: print-at-home A4 and US Letter files, copy-shop and projector versions, charts and instructions, all in one product. On paid plans it can stamp each page with the buyer’s name or order number, and when you correct a pattern, past buyers can be emailed that their files were updated.",
+  "steps": [
+    "Export each pattern as unprotected PDFs: A4 and US Letter for home printing, an A0 copy-shop file, and a projector file if you make one.",
+    "Create the Shopify product, untick “This is a physical product”, and attach the PDFs in BIG as separate files, not a ZIP you made, because stamping works on PDFs.",
+    "Turn on PDF stamping with the bottom-centre position and a small size, so the buyer’s details sit in the margin, clear of cutting lines.",
+    "Print the test square from a stamped test order to confirm the scale is still exact.",
+    "For yarn or fabric kits, add a variant that combines the physical kit with the PDF, so the pattern arrives while the parcel ships."
+  ],
+  "native": "Shopify needs an app to deliver a pattern; its free Shopify Digital Products app can attach the PDFs and send them after purchase. Shopify has no PDF stamping, so copies carrying each buyer’s name need a dedicated app.",
+  "good_to_know": [
+    "Stamping needs an unprotected PDF: a password-protected pattern can’t be stamped.",
+    "A stamp discourages sharing in pattern groups but can’t make copying impossible, so state your licence clearly as well.",
+    "Say whether buyers may sell finished items made from the pattern; a small-business licence can be its own variant with its own licence PDF.",
+    "If your pattern uses layers to print one size at a time, test the stamped copy to check the layers still behave.",
+    "A0 copy-shop sheets and photo-heavy instructions add up, so check storage and monthly bandwidth on the plans before uploading your whole back catalogue."
+  ],
+  "example": "Fern & Bobbin sells its Willow wrap-dress pattern with A4 and US Letter print-at-home files, an A0 copy-shop sheet and a projector file, each stamped with the buyer’s name at the foot of the page. When a tester spots a notch error, the corrected PDF replaces the old one and past buyers are emailed that their files were updated.",
+  "faqs": [
+    [
+      "Will the stamp cover my pattern pieces?",
+      "Not if you place it carefully. Choose the bottom-centre position rather than diagonal, pick a small size, and print a page to check the text sits in the margin."
+    ],
+    [
+      "Can I run a sew-along or knit-along?",
+      "Yes. Build it as a BIG course: a video lesson for each step, the pattern as a downloadable file, modules that unlock progressively and questions in the lesson comments."
+    ],
+    [
+      "Can I sell the same pattern in several languages?",
+      "Yes. Make a variant per language and link each to its own PDF. BIG’s customer-facing texts, such as delivery emails and download pages, exist in 36 languages, but translating the pattern itself is up to you."
+    ]
+  ],
+  "feature": "/sell-pdfs-on-shopify",
+  "guide": "/blog/how-to-sell-printables-on-shopify-2026-step-by-step",
+  "related": [
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-update-a-digital-file-after-purchase-on-shopify",
+    "can-you-sell-digital-and-physical-products-together-on-shopify",
+    "can-you-sell-printables-on-shopify"
+  ]
+}

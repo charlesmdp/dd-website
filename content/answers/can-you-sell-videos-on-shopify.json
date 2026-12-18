@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-sell-videos-on-shopify",
+  "category": "Video, audio & streaming",
+  "question": "Can you sell videos on Shopify?",
+  "title": "Can You Sell Videos on Shopify?",
+  "description": "Yes. Sell videos on Shopify with BIG Digital Downloads: MP4 files delivered after payment, “Watch online” streaming, a stream-only mode and large files.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers MP4 and other video files automatically after payment, by email, on the thank-you page and in the customer account, and it can stream them: buyers press “Watch online” and the video plays on a page in your store’s colours. For each product you choose downloads only, streaming with downloads, or streaming only.",
+  "steps": [
+    "Export your videos, usually as MP4, and decide whether buyers should download them, stream them or both.",
+    "Create the Shopify product, untick “This is a physical product”, and add variants if you sell editions such as HD and 4K.",
+    "In BIG, attach the files; a multi-part series can sit in one product and download as a single ZIP.",
+    "Pick a streaming mode in the product’s download options, and turn on the secure-link option for signed, temporary addresses.",
+    "On a paid plan, set a download limit or access duration, then test the order on a phone and a laptop."
+  ],
+  "native": "Shopify lets you add videos to a product’s media, but those are previews anyone can watch, not purchases. Delivering a paid video takes an app: Shopify’s free Digital Products app sends files, while streaming and stream-only access need a dedicated app.",
+  "good_to_know": [
+    "Video files are heavy: every stream and download counts towards your plan’s monthly bandwidth, so estimate it with BIG’s free bandwidth calculator before launch.",
+    "Streaming works for video, music and PDF files; other files in the same product, such as project files or LUTs, keep downloading.",
+    "Only sell footage you own or have licensed, including any music in the soundtrack.",
+    "Want lessons, progress and quizzes rather than a list of files? Put the videos in a BIG course instead."
+  ],
+  "example": "A travel filmmaker sells a 10-part editing tutorial as a streaming-plus-download product, so students can watch on the train and keep a copy, and a separate 4K stock-footage pack as downloads only, delivered as one ZIP.",
+  "faqs": [
+    [
+      "Can customers watch on their phone?",
+      "Yes. “Watch online” plays the video in the browser, so buyers don’t have to store a large file on their phone first."
+    ],
+    [
+      "Is there a file size limit for videos?",
+      "BIG handles large files; what you mainly need to plan is your plan’s storage and monthly bandwidth. Compare plans before uploading a big library."
+    ],
+    [
+      "Can I release a video series over time?",
+      "Yes. A scheduled product unlocks at a set date and time, which suits a premiere; for a per-student rhythm, use a course with progressively unlocked modules."
+    ]
+  ],
+  "feature": "/sell-videos-on-shopify",
+  "guide": "/blog/pdf-vs-video-vs-template-what-sells-best-on-shopify",
+  "related": [
+    "can-you-stream-videos-on-shopify-without-downloads",
+    "can-you-sell-large-files-on-shopify",
+    "can-you-sell-webinar-replays-on-shopify",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

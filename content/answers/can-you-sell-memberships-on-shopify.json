@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-sell-memberships-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you sell memberships on Shopify?",
+  "title": "Can You Sell Memberships on Shopify?",
+  "description": "Yes. Sell memberships on Shopify: a subscription app bills members, and BIG Digital Downloads opens your courses and training to their customer tag.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. A subscription app charges members, and once active members carry a Shopify customer tag, BIG Digital Downloads opens your members-only courses and training to everyone with that tag. Access follows the tag, so it closes when the tag is removed. Lessons can hold videos, audio, PDFs and downloadable files, so a course can work as a members’ library.",
+  "steps": [
+    "Set up recurring billing with a subscription app, and make sure active members receive a customer tag, added by the app itself or by an automation.",
+    "In BIG, create the members’ content as one or more courses, with videos, audio, PDFs and downloadable files in the lessons.",
+    "In each course’s access settings, add the members’ tag so tagged customers can enter.",
+    "Add a “My courses” link to your store menu so members can always find their way back.",
+    "Test the full cycle with a test customer: subscribe, enter the course, cancel, and confirm access closes once the tag is removed."
+  ],
+  "native": "Shopify can take recurring payments through subscription apps, including Shopify’s own Subscriptions app, and it stores customer tags. What it lacks is a members’ area: showing content only to members needs custom theme code or an app.",
+  "good_to_know": [
+    "BIG doesn’t bill the subscription; it reads the customer tag. Check that your subscription app adds the tag when a membership starts and removes it when it ends.",
+    "Tag-based access is a course setting; ordinary file products are still delivered order by order.",
+    "Progressive unlocking and new modules give members a reason to stay, and each student gets an email when a module opens.",
+    "Explain renewal and cancellation terms on the product page; consumer rules for subscriptions vary by country.",
+    "The Students tab shows each member’s access status and progress, so you can see who actually uses the content."
+  ],
+  "example": "The Sourdough Club charges a monthly fee through a subscription app that tags active members ‘club-active’. BIG opens the club’s course library to that tag: a new baking module each month, recipe PDFs to download, and a thread under every lesson where members ask questions.",
+  "faqs": [
+    [
+      "What happens when a member cancels?",
+      "When the subscription app removes the tag, the course closes for that customer. If they rejoin and get the tag back, access opens again."
+    ],
+    [
+      "Do members need a password?",
+      "No. They reach the course from the “My courses” link and can ask for a sign-in link by email, so there’s no password to remember."
+    ],
+    [
+      "Can members download files, not only watch?",
+      "Yes. Lessons can include PDFs and downloadable files, so monthly templates or worksheets sit inside the members’ course."
+    ]
+  ],
+  "feature": "/sell-training-programs-on-shopify",
+  "guide": "/blog/how-to-monetize-your-skills",
+  "related": [
+    "can-you-sell-online-courses-on-shopify",
+    "can-you-drip-course-content-on-shopify",
+    "can-you-offer-a-free-course-on-shopify",
+    "can-you-sell-webinar-replays-on-shopify"
+  ]
+}

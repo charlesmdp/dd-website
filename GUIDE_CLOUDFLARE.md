@@ -188,3 +188,13 @@ npm run db:remote
 La migration n’insère que des articles absents (`INSERT OR IGNORE`) : elle ne modifie aucun article existant. Une fois l’article présent dans D1, c’est D1 qui décide (brouillon, publication, contenu). Pour retirer l’un de ces guides, le passer en `draft` plutôt que de supprimer sa ligne : sans ligne dans D1, la version statique réapparaît.
 
 **Attention à la liaison GitHub.** Le tableau de bord Cloudflare indiquait que le projet `dd-website` était déconnecté de GitHub. Reconnecter le dépôt (Settings → Build → Git repository) avant de compter sur la publication automatique de `main`.
+
+## Mise à jour de l’article sur les cours (migration 0005)
+
+`migrations/0005_course_article_refresh.sql` met à jour l’article « Sell Course Files on Shopify Without a Full Course Platform » pour mentionner le nouvel espace élève. Elle s’applique avec la même commande que la 0004 :
+
+```sh
+npm run db:remote
+```
+
+Tant qu’elle n’est pas appliquée, l’ancienne version de cet article reste en ligne (elle existe déjà dans D1). Si tu as modifié cet article dans D1 Studio, relis la migration avant de l’appliquer : elle remplace son texte.

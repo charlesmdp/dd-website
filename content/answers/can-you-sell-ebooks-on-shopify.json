@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-ebooks-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell ebooks on Shopify?",
+  "title": "Can You Sell Ebooks on Shopify?",
+  "description": "Yes, you can sell ebooks on Shopify. BIG Digital Downloads delivers PDF and EPUB files after payment, stamps PDFs on paid plans and gives away sample chapters.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers your ebook straight after payment, so readers get the PDF, the EPUB or both from the delivery email, the thank-you page and their customer account. On paid plans, BIG stamps PDF copies with the buyer’s name or email, and a free download form can trade a sample chapter for an email address.",
+  "steps": [
+    "Export a PDF for fixed layouts and an EPUB for phones and e-readers, then open both on real devices.",
+    "Create the Shopify product with the cover, the contents and a short excerpt in the description.",
+    "In BIG, attach both formats to one product, or create Format variants plus a variant that bundles both.",
+    "Switch on PDF stamping (paid plans) so each PDF copy shows the reader’s name or email.",
+    "Create a free download form for a sample chapter, then place it in a page or open it as a pop-up from a menu link."
+  ],
+  "native": "Shopify can list and sell an ebook as a non-physical product, but it doesn’t deliver files itself. The free Shopify Digital Products app can send a PDF or EPUB; stamping and reading online need a dedicated app.",
+  "good_to_know": [
+    "Stamping works on PDF files, so expect the EPUB to be delivered as it is and rely on download limits (paid plans) for that format.",
+    "If you also publish through a retailer exclusivity programme, read its terms before selling the same ebook from your own store.",
+    "With streaming switched on, readers can open the PDF in the browser through “Read online”, which helps buyers who can’t find downloads on a phone.",
+    "BIG’s free ebook cover maker can produce a clean product image if you don’t have a designer yet."
+  ],
+  "example": "Brinewood Press sells a coastal foraging guide as PDF, EPUB or both. PDF buyers get a copy stamped with their email, and visitors not ready to buy can download the first chapter through a free download form.",
+  "faqs": [
+    [
+      "Should I sell PDF or EPUB?",
+      "Both if you can: PDF keeps your layout for printing and tablets, while EPUB reflows text on phones and e-readers. One product can deliver both."
+    ],
+    [
+      "Can I stop readers sharing my ebook?",
+      "Not completely: any downloaded file can be copied. Stamped PDFs, download limits and IP bans make sharing less tempting and help you spot links that spread."
+    ]
+  ],
+  "feature": "/sell-ebooks-on-shopify",
+  "guide": "/blog/how-to-sell-ebooks-and-pdfs-on-shopify-instead-of-amazon-kdp",
+  "related": [
+    "can-you-sell-pdfs-on-shopify",
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-audiobooks-on-shopify"
+  ]
+}

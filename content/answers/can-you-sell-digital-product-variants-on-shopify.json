@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-digital-product-variants-on-shopify",
+  "category": "Digital product basics",
+  "question": "Can a Shopify digital product have variants?",
+  "title": "Can a Shopify Digital Product Have Variants?",
+  "description": "Yes, a Shopify digital product can have variants. With BIG Digital Downloads, each variant delivers its own files, licence key or bundle, such as PDF or EPUB.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify variants work for downloads just as they do for parcels, but each variant needs its own deliverable. BIG Digital Downloads links one digital product to each variant, so PDF and EPUB, Personal and Commercial licences, or Standard and Pro editions each deliver the right files, link or licence key. A variant can also deliver a bundle of several products.",
+  "steps": [
+    "Create the product in Shopify with an option such as Format, Licence or Edition, and one variant per choice.",
+    "Untick “This is a physical product” on each download-only variant.",
+    "In BIG, give every variant its digital product: the PDF to one, the EPUB to another, licence keys to the Pro edition.",
+    "For an “Everything” variant, deliver a bundle of the other digital products instead of uploading the files twice.",
+    "Buy each variant once in test orders and check that every email lists the right files."
+  ],
+  "native": "Options and variants are native Shopify and work for digital products, each with its own price. Delivering a different file per variant takes an app: the free Shopify Digital Products app can attach files to variants, and BIG adds bundles, licence keys and physical-plus-digital variants.",
+  "good_to_know": [
+    "Name variants by what changes for the buyer (“A4 + US Letter”, “Commercial licence”) rather than by file name, so orders and emails read clearly.",
+    "A Pro or Commercial variant can deliver a bundle (the standard product plus its extras), so shared files are uploaded once and stay in step.",
+    "For software editions, keep separate licence keys for each edition (BIG organises keys by tags) so a Standard buyer never receives a Pro key.",
+    "Too many variants confuse buyers; if formats naturally go together, deliver them all from one product instead of making people choose."
+  ],
+  "example": "Little Lark Prints sells a nursery wall-art set with three variants: US frame sizes, A-series sizes, and “All sizes”, which delivers both packs as a bundle. Each buyer receives only the files that match their frames.",
+  "faqs": [
+    [
+      "Can one variant deliver several files?",
+      "Yes. A digital product in BIG holds several files and can zip them automatically, and a variant can deliver several digital products as a bundle."
+    ],
+    [
+      "Can a variant be part physical, part digital?",
+      "Yes. A variant can ship a physical item and deliver a digital product with it, such as a printed planner with its PDF edition."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-bundle-upsell-digital-products-shopify",
+  "related": [
+    "can-you-bundle-digital-products-on-shopify",
+    "can-you-sell-digital-and-physical-products-together-on-shopify",
+    "can-you-sell-fonts-on-shopify",
+    "can-you-sell-software-on-shopify"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "does-shopify-deliver-digital-downloads-automatically",
+  "category": "Digital product basics",
+  "question": "Does Shopify deliver digital downloads automatically?",
+  "title": "Does Shopify Deliver Digital Downloads Automatically?",
+  "description": "Yes, with an app. Shopify doesn’t send files; BIG Digital Downloads delivers digital downloads automatically after payment, by email and on the thank-you page.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify takes the payment but sends no file on its own. With a delivery app installed, it’s automatic: BIG Digital Downloads emails a download link after payment, shows a download button on the thank-you and order status pages, and keeps files in the customer’s account. Scheduled files unlock at the time you set; made-to-order files are emailed once you upload them.",
+  "steps": [
+    "Install BIG Digital Downloads and open the Shopify product you want delivered automatically.",
+    "Attach the file, access link or licence keys, and keep standard mode for instant delivery after payment.",
+    "Customise the delivery email and download page with your logo, colours and wording.",
+    "Place a test order and confirm the email arrives, the thank-you page shows a download button and the files appear in the customer account.",
+    "When a buyer says the email never came, open their order in BIG’s Orders screen and resend the delivery email."
+  ],
+  "native": "Shopify itself doesn’t send files: an order for a digital item is just a paid order until an app fulfils it. The free Shopify Digital Products app automates delivery for straightforward files and links, which customers can also reach from their account.",
+  "good_to_know": [
+    "Delivery follows payment: if you accept manual methods such as bank transfers, test what the buyer sees before the order is marked as paid.",
+    "Buyers have three ways back to their files (the email, the order status page and their account), so a deleted email isn’t a dead end.",
+    "Delivery emails can land in spam; a custom sender address on your own domain (paid plans, Settings > General > Custom sender) makes them easier to recognise.",
+    "Made-to-order products aren’t instant by design: state the turnaround on the product page, and BIG emails the buyer when you upload the finished file."
+  ],
+  "example": "Willow Desk Planners sells a 2027 digital planner. A buyer pays at 11 pm, the delivery email arrives straight away and the thank-you page already shows the download button, so nobody waits for the shop owner to wake up.",
+  "faqs": [
+    [
+      "How fast is automatic delivery?",
+      "For standard products, the delivery email goes out right after payment and the download button is already on the thank-you page. Scheduled files wait for their release time, and made-to-order files for your upload."
+    ],
+    [
+      "Does automatic delivery work for licence keys and links?",
+      "Yes. BIG assigns one licence key per order, from your own list or generated at the sale, and delivers access links such as a Notion or Canva template in the same way."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/shopify-s-native-digital-downloads-app-what-it-can-t-do-in-2026",
+  "related": [
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-you-add-a-download-button-to-the-shopify-thank-you-page",
+    "can-you-sell-made-to-order-digital-products-on-shopify",
+    "can-customers-re-download-purchases-on-shopify"
+  ]
+}

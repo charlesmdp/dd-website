@@ -1,0 +1,46 @@
+{
+ "slug": "can-you-sell-software-on-shopify",
+ "category": "Licence keys & software",
+ "question": "Can you sell software on Shopify?",
+ "title": "Can You Sell Software on Shopify?",
+ "description": "Yes, with an app. Sell software on Shopify with BIG: installers per edition or operating system, large files and ZIPs, plus a licence key with every order.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. Shopify handles the checkout, and BIG Digital Downloads delivers the software: installers of any file type, large files and automatic ZIPs, a different file per edition or operating system through variants, and a licence key with each order, imported from your list or generated at the sale. Activation stays with your own software or licensing service.",
+ "steps": [
+  "List the software as a single Shopify product, add a variant for each edition or operating system, and untick “This is a physical product”.",
+  "In BIG, link each variant to a digital product holding the matching installer, plus a PDF install guide if useful.",
+  "Add licence keys: import your own from a .txt or .csv file, or let BIG generate one at each sale.",
+  "Buy each variant once, install the file on a clean machine and activate the key it delivered.",
+  "Write installation and activation steps into the product page and BIG’s delivery email texts."
+ ],
+ "native": "Shopify can list software and take payment, and its free Digital Products app can deliver a straightforward file. Licence keys need a dedicated app, and signing, hosting and activating your software stay outside any store platform.",
+ "good_to_know": [
+  "Code-sign installers before uploading; unsigned apps can trigger security warnings on Windows and macOS that put buyers off.",
+  "Large installers use bandwidth quickly: a 500 MB app downloaded 200 times is about 100 GB, so compare that with your plan’s monthly allowance.",
+  "State supported systems, update policy and licence terms (seats, devices, duration) on the product page before anyone buys.",
+  "For SaaS, BIG can deliver an access link or an activation code, but accounts, billing logic and hosting live in your own app."
+ ],
+ "example": "Pixelcraft sells a photo-batch tool for Windows and macOS. Each variant delivers its own ZIP and a quick-start PDF, and every order receives a key from the batch that Pixelcraft’s licence server issued and the team imported into BIG.",
+ "faqs": [
+  [
+   "Can I deliver updates to people who already bought?",
+   "Yes. Replace the file on the product in BIG and choose to email buyers that their files were updated. Decide first whether the licence includes updates, and for how long."
+  ],
+  [
+   "Is Shopify’s free Digital Products app enough for software?",
+   "For a single installer, it can be. Licence keys, which much paid software relies on, call for a dedicated app such as BIG."
+  ],
+  [
+   "Can customers download again after changing computer?",
+   "Yes, from the delivery email, the order status page or their customer account. If you set a download limit, leave room for a new machine, or reset it from BIG’s Orders screen."
+  ]
+ ],
+ "feature": "/sell-software-on-shopify",
+ "guide": "/blog/electronic-software-distribution-(esd)-on-shopify-complete-guide",
+ "related": [
+  "can-shopify-deliver-license-keys-automatically",
+  "can-you-generate-license-keys-on-shopify",
+  "can-you-update-a-digital-file-after-purchase-on-shopify",
+  "can-you-sell-large-files-on-shopify"
+ ]
+}

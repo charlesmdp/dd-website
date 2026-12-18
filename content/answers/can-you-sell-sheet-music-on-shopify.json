@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-sell-sheet-music-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell sheet music on Shopify?",
+  "title": "Can You Sell Sheet Music on Shopify?",
+  "description": "Yes. Sell sheet music on Shopify with BIG Digital Downloads: PDF scores and parts delivered instantly, stamped with each buyer’s name, plus practice audio.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers PDF scores and parts automatically after checkout, together with MP3 practice tracks if you include them. On paid plans every page can be stamped with the buyer’s name and order number, and Shopify variants let you sell different arrangements, instrumentations or numbers of copies from one product page, each delivering its own files.",
+  "steps": [
+    "Export the full score and each part as separate, unprotected PDFs, and add MP3 rehearsal or demo tracks if you have them.",
+    "Create one Shopify product per piece, with variants for each arrangement, instrumentation or licence size.",
+    "In BIG, link each variant to its own files, so the choir version delivers choir parts and the string-quartet version delivers quartet parts.",
+    "Turn on PDF stamping with {customer-name} and {order-number}, placed bottom-centre in a small size so it stays clear of the staves.",
+    "Place a test order, print a page and check the stamp, the page turns and the part names before going live."
+  ],
+  "native": "Shopify can list the piece and take payment, but delivering the PDF takes an app, such as Shopify’s free Digital Products app for simple files. For scores personalised with each buyer’s name, you need a dedicated app with PDF stamping.",
+  "good_to_know": [
+    "Arranging or transcribing a song still under copyright usually needs the rights holder’s permission; your own compositions and public-domain works are simpler. Check before publishing.",
+    "Choirs and ensembles buy several copies: price variants by number of singers or players, and state in a licence PDF how many copies may be printed.",
+    "Stamping needs an unprotected PDF and deters sharing; it can’t stop anyone photocopying a printed part.",
+    "Name files by part and key, such as “Violin II in D major”, so each player finds their part quickly.",
+    "With streaming and downloads allowed on the product, buyers can also press “Listen online” to play the practice tracks in the browser."
+  ],
+  "example": "Northgate Choral Editions sells a public-domain carol arrangement with three variants: a single copy, a 10-singer licence and a 25-singer licence. Each delivers the full score, the SATB parts and MP3 rehearsal tracks, with the buyer’s name and order number stamped at the foot of every page.",
+  "faqs": [
+    [
+      "Can I sell individual instrument parts?",
+      "Yes. Create a variant per part, or per set of parts, and link each to its own PDF. Buyers receive only the files their variant includes."
+    ],
+    [
+      "Can buyers transpose the music after purchase?",
+      "Not through BIG, which delivers the files you upload. If you offer other keys, export each key as its own PDF and sell it as a variant."
+    ],
+    [
+      "Can I teach the piece as well as sell it?",
+      "Yes. A BIG course can hold video lessons, the score as a PDF block and downloadable practice tracks, with a quiz on the theory if you like."
+    ]
+  ],
+  "feature": "/shopify-pdf-watermark",
+  "guide": "/blog/how-to-sell-a-pdf-on-shopify",
+  "related": [
+    "can-you-sell-music-on-shopify",
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-sell-pdfs-on-shopify"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-add-quizzes-to-a-shopify-course",
+  "category": "Courses & memberships",
+  "question": "Can you add quizzes to a Shopify course?",
+  "title": "Can You Add Quizzes to a Shopify Course?",
+  "description": "Yes. Add graded quizzes to a Shopify course with BIG Digital Downloads: a quiz block in any lesson, AI-drafted questions and results for every student.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. In a BIG Digital Downloads course, a quiz is one of the lesson blocks, so it can sit right after a video, a PDF or a text explanation. Quizzes are graded, each student’s results appear in the Students tab, and AI can draft a quiz from a lesson’s text for you to review, using one AI action from your plan.",
+  "steps": [
+    "Open a lesson in your BIG course and add a quiz block where the check makes sense, usually after the main explanation.",
+    "Write the questions yourself, or ask AI to draft a quiz from the lesson’s text.",
+    "Review every question and answer before publishing; treat an AI draft as a starting point, not a finished test.",
+    "Publish the lesson and take the quiz yourself as a test student.",
+    "Follow scores per student in the Students tab, or send quiz.completed webhooks to your tools on Growth or Enterprise."
+  ],
+  "native": "Shopify has no way to test customers on what they learned. Product-recommendation quiz apps help shoppers choose items, which is a different job from grading a lesson.",
+  "good_to_know": [
+    "Quizzes live inside course lessons; to sell a practice-test pack on its own, build a course of quiz lessons and sell access as a product.",
+    "AI drafts work from a lesson’s text, so add a written summary or transcript to video-only lessons first.",
+    "Each AI request uses one AI action from your plan’s monthly allowance.",
+    "A graded quiz followed by a certificate of completion isn’t an accredited exam, so don’t describe it as one."
+  ],
+  "example": "A wine educator ends each module of ‘Taste Like a Sommelier’ with a short quiz that AI drafted from the lesson notes and she corrected by hand. Before her monthly live Q&A, she checks each student’s results in the Students tab to see who needs a refresher.",
+  "faqs": [
+    [
+      "Can I sell quizzes or practice tests on their own?",
+      "Yes. Make a course whose lessons are quizzes, link it to a Shopify product, and buyers take the tests in the student area. A free sample quiz can be offered as a free course."
+    ],
+    [
+      "Can a quiz lead to a certificate?",
+      "Pair them: end the course with a final quiz and turn on the certificate of completion, which students receive when they complete the course."
+    ],
+    [
+      "Can quiz results trigger something in my other tools?",
+      "On Growth and Enterprise, BIG sends a signed quiz.completed webhook that your CRM or automation tool can act on."
+    ]
+  ],
+  "feature": "/sell-quizzes-on-shopify",
+  "guide": "/blog/how-to-turn-a-pdf-into-an-online-course",
+  "related": [
+    "can-you-give-course-certificates-on-shopify",
+    "can-you-sell-online-courses-on-shopify",
+    "is-there-an-ai-assistant-for-shopify-digital-products",
+    "does-shopify-have-an-lms"
+  ]
+}

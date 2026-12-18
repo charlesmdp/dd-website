@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-give-a-free-download-for-an-email-on-shopify",
+  "category": "Marketing & growth",
+  "question": "Can you give a free download in exchange for an email on Shopify?",
+  "title": "Can You Give a Free Download for an Email on Shopify?",
+  "description": "Yes. BIG’s free download forms send visitors a PDF or file by email in exchange for their address, from a page or pop-up, with sign-ups you export as CSV.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads includes free download forms (lead magnets): you pick the file, title, button and colour, ask for an email plus an optional first name, last name and consent box, and place the form in a page or a pop-up. Visitors receive the file by email, and sign-ups are searchable and exportable as CSV.",
+  "steps": [
+    "Create a free download form in BIG and pick the file visitors will receive.",
+    "Set the title, button and colour so the form looks like the rest of your store.",
+    "Choose what to ask for: the email, plus an optional first name, last name and consent box.",
+    "Place the form in a page, or open it in a pop-up from a menu link using the copyable code.",
+    "Review sign-ups in BIG and export them as CSV for your email marketing tool."
+  ],
+  "native": "Shopify themes include a newsletter sign-up form that saves email addresses as customers, but it doesn’t send a file in return. A workaround is a welcome email with a file link set up in a marketing automation, which works but leaves the link public.",
+  "good_to_know": [
+    "If you plan to send newsletters, word the consent box clearly and check the rules that apply where your visitors live.",
+    "Sign-ups are searchable, so when a visitor says the file never came, you can check what address they actually typed.",
+    "Put the form where interest is high: a blog post on the same topic, a related product page or a menu link that opens the pop-up.",
+    "Give away something that leads to a paid product, such as a sample chapter, one template from a pack or a checklist."
+  ],
+  "example": "Kindred Planners offers a free printable 2027 monthly calendar through a pop-up opened from its menu. Visitors leave a first name and email, the PDF arrives in their inbox, and the shop exports the list as CSV before announcing its full planner.",
+  "faqs": [
+    [
+      "Can I send the sign-ups to my email marketing tool?",
+      "Yes. Export them as CSV and import the file into your tool. On Growth and Enterprise plans, the lead.created webhook can pass each sign-up across automatically."
+    ],
+    [
+      "Is the file sent by email or downloaded on the page?",
+      "By email. Because the file goes to their inbox, visitors have a reason to type an address they actually use."
+    ],
+    [
+      "How is a free download form different from a free course?",
+      "A form sends one file by email. A free course adds a “Start for free” sign-up, then lessons, quizzes and progress in BIG’s student area, which suits a longer taster of a paid course."
+    ]
+  ],
+  "feature": "/shopify-lead-magnet",
+  "guide": "/blog/how-to-sell-a-pdf-online-without-a-website",
+  "related": [
+    "can-you-offer-a-free-course-on-shopify",
+    "can-you-sell-pdfs-on-shopify",
+    "can-you-connect-shopify-digital-downloads-to-zapier",
+    "can-you-use-discount-codes-on-digital-products-on-shopify"
+  ]
+}

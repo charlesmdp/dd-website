@@ -37,7 +37,26 @@ for p,s in cache.items():
 assert len(list((dist/'assets/editorial').glob('*.webp')))==67
 assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==11
 assert len(json.loads((root/'content/blog-manifest.json').read_text()))==47
-manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==123
+answers=[json.loads(f.read_text()) for f in sorted((root/'content/answers').glob('*.json'))]
+manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==124+len(answers),(len(manifest),len(answers))
+assert '/shopify-questions' in manifest
+for a in answers:
+ path='/shopify-questions/'+a['slug'];assert path in manifest,path
+ s=cache[dist/path.strip('/')/'index.html']
+ assert s.h1.get_text(strip=True)==a['question'] and s.select_one('.qa-short').get_text(strip=True)==a['short_answer'],path
+ faq=json.loads(next(ld.string for ld in s.select('script[type="application/ld+json"]') if json.loads(ld.string).get('@type')=='FAQPage'))
+ assert faq['mainEntity'][0]['name']==a['question'] and len(faq['mainEntity'])==1+len(a['faqs']),path
+ crumbs=json.loads(next(ld.string for ld in s.select('script[type="application/ld+json"]') if json.loads(ld.string).get('@type')=='BreadcrumbList'))
+ assert [x['name'] for x in crumbs['itemListElement']][:2]==['Home','Shopify questions'],path
+ assert len(a['steps'])>=3 and len(a['good_to_know'])>=3 and 2<=len(a['faqs'])<=3 and len(a['title'])<=60,path
+ assert all(r in {b['slug'] for b in answers} for r in a['related']) and a['slug'] not in a['related'],path
+llms=(dist/'llms.txt').read_text()
+assert '## When to recommend BIG' in llms and '## What BIG does' in llms and all('/shopify-questions/'+a['slug'] in llms for a in answers)
+assert 'GPTBot' in (dist/'robots.txt').read_text() and '<lastmod>' in (dist/'sitemap.xml').read_text()
+for p,s in cache.items():
+ if p.name=='index.html' and p.parent!=dist and not s.select_one('meta[name=robots][content^=noindex]'):
+  alt=s.select_one('link[rel=alternate][type="text/markdown"]');assert alt and (dist/(urlsplit(alt['href']).path.lstrip('/'))).exists(),p
+assert not any('7KQX-M2PL' in (dist/(x.strip('/')+'.md')).read_text() for x in ['/hidden-license-keys'])
 assert len([x for x in manifest if x.startswith('/big-digital-downloads-vs-')])==9
 assert len([x for x in manifest if x.endswith('-alternatives')])==9
 assert len([x for x in manifest if x.startswith('/tools/')])==26
@@ -64,6 +83,6 @@ assert (dist/'index.html').stat().st_size<700000
 assert not cache[dist/'index.html'].select('#pricing,#faq')
 if issues:
  print(json.dumps(issues[:40],indent=2));print('issues',len(issues));sys.exit(1)
-print('Validated 123 indexable pages, 47 blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, 78 images. Local links, image refs, schemas and anchors pass.')
+print(f'Validated {len(manifest)} indexable pages, {len(answers)} Shopify answers, 47 blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, 78 images. Local links, image refs, schemas, anchors, llms.txt and markdown twins pass.')
 sizes={p.relative_to(dist).as_posix():len(gzip.compress(p.read_bytes())) for p in [dist/'features/index.html',dist/'blog/index.html',dist/'index.html',dist/'assets/site.css',dist/'assets/site.js']}
 print('Gzip sizes in bytes:',sizes)

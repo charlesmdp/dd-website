@@ -1,0 +1,47 @@
+{
+  "slug": "does-shopify-have-an-lms",
+  "category": "Courses & memberships",
+  "question": "Does Shopify have an LMS?",
+  "title": "Does Shopify Have an LMS?",
+  "description": "Shopify has no built-in LMS, but BIG Digital Downloads adds one inside your store: courses, drip modules, graded quizzes, progress tracking and certificates.",
+  "verdict": "no",
+  "short_answer": "No. Shopify has no learning management system built in: it can sell a course but not host or track one. BIG Digital Downloads adds that layer inside your store, with courses made of modules and lessons, graded quizzes, drip release, progress per student, certificates of completion, and enrolment by purchase, customer tag, CSV import or by hand.",
+  "steps": [
+    "Install BIG and create a course, or ask AI for an outline of modules and lessons with the first lesson drafted.",
+    "Decide how learners get in: a product purchase, a customer tag, an access duration or a free sign-up.",
+    "Enrol existing learners by hand or by CSV import, with or without a welcome email.",
+    "Track progress lesson by lesson, quiz results and access status in the Students tab, and export the list as CSV.",
+    "On Growth or Enterprise, send course.enrolled, course.completed and quiz.completed webhooks to your CRM or reporting tools."
+  ],
+  "native": "Shopify itself has no course player, lesson progress, quizzes or certificates. It handles everything around the course: product pages, checkout, payments, discount codes, customer accounts and automation with Shopify Flow.",
+  "good_to_know": [
+    "BIG is built for selling and running courses from a Shopify store; if you need a particular corporate LMS standard or HR integration, check it against BIG’s documentation first.",
+    "Students are matched to your Shopify customers, so learners and shoppers share one customer list.",
+    "Access statuses (active, pending, expired, withdrawn, refunded) show who can enter, and you can change an end date, withdraw or restore access.",
+    "Certificates are certificates of completion, not accredited qualifications.",
+    "The REST API and webhooks are available on the Growth and Enterprise plans only."
+  ],
+  "example": "A bookkeeping firm trains client staff on its expense process: it imports each client’s team by CSV with a welcome email, unlocks one module per week and checks quiz results in the Students tab before each follow-up call.",
+  "faqs": [
+    [
+      "Is BIG a full LMS?",
+      "It covers the core of one for course sellers: content, enrolment, drip, quizzes, progress, comments and certificates, all tied to Shopify orders and customers. It isn’t an accreditation system."
+    ],
+    [
+      "Can I move learners from another course platform?",
+      "Yes for the people: enrol them by CSV import, with or without a welcome email. The content is rebuilt in BIG, where a batch of videos becomes lessons in one go."
+    ],
+    [
+      "Can I enrol people without them buying anything?",
+      "Yes. Enrol them by hand or by CSV, or make the course free so visitors sign up with their email address."
+    ]
+  ],
+  "feature": "/shopify-course-app",
+  "guide": "/blog/how-to-turn-a-pdf-into-an-online-course",
+  "related": [
+    "can-you-sell-online-courses-on-shopify",
+    "can-you-add-quizzes-to-a-shopify-course",
+    "can-you-give-course-certificates-on-shopify",
+    "can-you-drip-course-content-on-shopify"
+  ]
+}

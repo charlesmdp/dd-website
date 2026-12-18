@@ -1,0 +1,42 @@
+{
+  "slug": "how-to-sell-digital-products-on-shopify-without-shipping",
+  "category": "Digital product basics",
+  "question": "How do you sell digital products on Shopify without shipping?",
+  "title": "How to Sell Digital Products on Shopify Without Shipping",
+  "description": "To sell digital products on Shopify without shipping, untick “This is a physical product” so checkout skips shipping, then let BIG Digital Downloads send files.",
+  "verdict": "how",
+  "short_answer": "Untick “This is a physical product” in a product’s Shipping section and checkout stops asking for a shipping address or rate. What Shopify won’t do alone is send the file, so pair it with a delivery app. BIG Digital Downloads then emails the download link, shows a download button after checkout and adds the file to the customer’s account.",
+  "steps": [
+    "Open the product in Shopify, find the Shipping section and untick “This is a physical product”.",
+    "Do the same on every download-only variant, because a single variant left ticked brings the shipping step back.",
+    "Install BIG Digital Downloads and attach the file, access link or licence keys to the product.",
+    "Write “Instant download, nothing is shipped” near the price so buyers know what to expect.",
+    "Place a test order and confirm that checkout skips shipping and the delivery email arrives."
+  ],
+  "native": "Removing shipping is pure Shopify: every product and variant has the “This is a physical product” option, and with it unticked the item needs no weight or shipping rate. Shopify doesn’t send the file, though; that takes the free Shopify Digital Products app or a dedicated app such as BIG.",
+  "good_to_know": [
+    "Checkout may still ask for a billing address, depending on your payment provider and tax setup; that isn’t shipping.",
+    "Digital sales can be taxed according to where the buyer lives (EU VAT on electronically supplied services, for example); check Shopify’s tax settings with a tax adviser.",
+    "Turn off inventory tracking for files that never run out, or keep it on to cap a limited edition.",
+    "A product can stay physical and still deliver a file: keep shipping on for a boxed item and let BIG send its digital part."
+  ],
+  "example": "Quiet Desk sells a printable budget planner. With “This is a physical product” unticked, a buyer in Canada checks out without a shipping address and finds the PDF in the delivery email and on the thank-you page moments later.",
+  "faqs": [
+    [
+      "Why does my checkout still ask for shipping?",
+      "At least one item in the cart is still marked as physical, often a single variant. Untick the option on that variant and test again."
+    ],
+    [
+      "Do I need a shipping profile for digital products?",
+      "No. Items that aren’t physical don’t need shipping rates; shipping profiles only matter for what you actually send."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026",
+  "related": [
+    "can-you-sell-digital-and-physical-products-together-on-shopify",
+    "does-shopify-deliver-digital-downloads-automatically",
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-you-sell-digital-products-on-shopify"
+  ]
+}

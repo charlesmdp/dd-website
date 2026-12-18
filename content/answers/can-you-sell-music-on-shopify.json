@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-sell-music-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell music and beats on Shopify?",
+  "title": "Can You Sell Music and Beats on Shopify?",
+  "description": "Yes. Sell music and beats on Shopify with BIG Digital Downloads: MP3, WAV and stems by licence tier, “Listen online” streaming and scheduled album drops.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers MP3, WAV or FLAC files and stem ZIPs automatically after payment, and each Shopify variant can deliver its own files, which suits beat-lease tiers. Buyers can also press “Listen online” to hear tracks play in sequence on a page in your store’s colours, and a scheduled product unlocks an album at the release time you set.",
+  "steps": [
+    "Create one Shopify product per beat or release, with variants for each licence tier, such as MP3 lease, WAV lease, trackout and exclusive.",
+    "In BIG, link each variant to its own files plus a licence PDF that spells out what that tier allows.",
+    "For albums, number the tracks clearly and choose streaming with downloads allowed, so fans can listen online straight away.",
+    "For a release date, make the product scheduled so the files unlock at the exact day and time you announce.",
+    "In Shopify, track inventory on the exclusive variant with a quantity of one, so it can only sell once."
+  ],
+  "native": "Shopify handles the store and checkout for your releases, but audio delivery needs an app. Its free Digital Products app can attach files to variants for simple downloads; in-browser listening and timed album drops need a dedicated app.",
+  "good_to_know": [
+    "Clear every sample and get permission for covers or remixes before selling; a lease can’t grant rights you don’t hold.",
+    "WAV stems and trackouts are big downloads that count towards your plan’s monthly bandwidth; estimate it with BIG’s free bandwidth calculator.",
+    "Streaming isn’t counted against download limits, but it uses bandwidth just like a download.",
+    "Keep tagged previews for the product page and deliver the untagged files only after purchase.",
+    "Streaming covers music, video and PDF files; ZIPs and project files keep downloading."
+  ],
+  "example": "Lowtide Beats lists each instrumental with four variants: MP3 lease, WAV lease, trackout with stems, and an exclusive tracked at a quantity of one. Every variant delivers its own audio files and licence PDF; buyers can play the tracks with “Listen online” before downloading them as one ZIP.",
+  "faqs": [
+    [
+      "Can fans stream an album without downloading it?",
+      "Yes. Set the product to streaming only: the email and thank-you page show “Listen online” instead of a download, and tracks play one after another on a page in your colours."
+    ],
+    [
+      "Can I take preorders for an album?",
+      "Yes. Make it a scheduled product: buyers pay now and their files unlock at the release date and time you set. Place a test order to check the timezone."
+    ],
+    [
+      "Can I sell drum kits and sample packs too?",
+      "Yes. Any file type works, so one-shots, loops, presets and MIDI files can go in one product, with a readme listing tempo, key and format."
+    ]
+  ],
+  "feature": "/sell-music-on-shopify",
+  "guide": "/blog/how-to-sell-music-on-shopify-mp3-wav-flac-audio-files",
+  "related": [
+    "can-you-sell-audiobooks-on-shopify",
+    "can-you-take-preorders-for-digital-products-on-shopify",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-sell-sheet-music-on-shopify"
+  ]
+}

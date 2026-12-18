@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-import-past-digital-orders-on-shopify",
+  "category": "Automation, AI & migration",
+  "question": "Can you import past digital orders into a Shopify app?",
+  "title": "Can You Import Past Digital Orders into a Shopify App?",
+  "description": "Yes. BIG’s paid plans import your store’s past Shopify orders, so earlier buyers can reach their files after you install or switch apps. Alfred can run it.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. On paid plans, BIG Digital Downloads imports your store’s past Shopify orders, so customers who bought before you installed it, or before you switched apps, can reach their files through BIG. You can also ask Alfred, the AI assistant in the app, to run the import, and course students can be enrolled by CSV.",
+  "steps": [
+    "Back up your original files and export what your current app allows, such as orders and licence keys.",
+    "Attach the same files in BIG to the same Shopify products and variants your past buyers ordered.",
+    "Run the past-order import on a paid plan, or ask Alfred to run it and check his confirmation card first.",
+    "Open a few imported orders in the Orders screen and test their downloads on desktop and mobile.",
+    "Resend the delivery email from the Orders screen for any past order whose buyer should switch to the new links."
+  ],
+  "native": "Shopify keeps your full order history, but a delivery app installed later only serves the orders it knows about. A past-order import brings those earlier orders into the app so their buyers are covered too.",
+  "good_to_know": [
+    "Attach files to the right products and variants before you import, then test, so past buyers find the correct files.",
+    "Don’t let two apps deliver the same product: turn off the old app’s delivery once BIG is tested, or buyers get two emails with different links.",
+    "Review download limits and access durations before importing: a rule written for new orders could shut out a buyer from years ago, so test an old order.",
+    "Expect extra downloads after telling past buyers about the move; they count towards your plan’s monthly bandwidth."
+  ],
+  "example": "Brightfield Patterns moves to BIG after three years on another app. It attaches each pattern PDF to the same Shopify products, imports its past orders, tests five old orders, then switches off the old app’s emails so buyers never get two deliveries.",
+  "faqs": [
+    [
+      "Can I import orders made outside Shopify?",
+      "The import covers your store’s Shopify orders. For buyers from another platform, ask Alfred to create download links for them, or enrol them by CSV if you sold a course."
+    ],
+    [
+      "Do I need a paid plan to import past orders?",
+      "Yes. Past-order import is part of BIG’s paid plans, along with order and licence-key exports; the Free plan doesn’t include it."
+    ],
+    [
+      "Can Alfred import past orders for me?",
+      "Yes. Ask Alfred to import your past orders; he shows a confirmation card describing the action and only proceeds once you confirm."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/best-sendowl-alternatives-for-shopify-in-2026",
+  "related": [
+    "can-you-switch-digital-download-apps-on-shopify",
+    "is-there-an-ai-assistant-for-shopify-digital-products",
+    "can-customers-re-download-purchases-on-shopify",
+    "is-there-a-shopify-digital-downloads-api"
+  ]
+}

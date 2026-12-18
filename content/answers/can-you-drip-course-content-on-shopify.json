@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-drip-course-content-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you drip course content on Shopify?",
+  "title": "Can You Drip Course Content on Shopify?",
+  "description": "Yes. Drip course content on Shopify with BIG Digital Downloads: modules unlock progressively and each student gets one “new module available” email.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify can’t release lessons over time on its own, but BIG Digital Downloads courses support progressive unlocking: modules open step by step instead of all at once, and each student receives one “new module available” email when a module opens, written in your own words. Drip works at module level, so you decide what each release contains.",
+  "steps": [
+    "Group your lessons into modules that match the release rhythm you want, for example one module per week of the programme.",
+    "Turn on progressive unlocking for the course, so modules open step by step rather than all at once.",
+    "Keep the “new module available” email switched on and rewrite its text in your own words.",
+    "Sell access with a Shopify product, or enrol a group by hand or by CSV import.",
+    "Enrol yourself as a test student and check the release order and the email before launch."
+  ],
+  "native": "Shopify has no lessons or modules, so there’s nothing to drip natively. The closest workaround is emailing links on a timetable, but links can be forwarded and you can’t see who watched what.",
+  "good_to_know": [
+    "Unlocking works per module, so a lesson you want released on its own needs its own module.",
+    "Each student receives the new-module email once for each module, not repeatedly.",
+    "Scheduled products are a different tool: they unlock downloads at one date and time for every buyer, which suits launches rather than a per-student drip.",
+    "Answering questions in the lesson comments between releases keeps students engaged while they wait for the next module."
+  ],
+  "example": "A running coach sells a 12-week half-marathon plan as a course: each week is a module with a video briefing, a PDF schedule and a short quiz, and runners get one email as each new week opens, so nobody skips straight to race day.",
+  "faqs": [
+    [
+      "Can I drip single lessons instead of whole modules?",
+      "Unlocking applies to modules. To release one lesson at a time, give each lesson its own module."
+    ],
+    [
+      "Can I drip downloadable files without a course?",
+      "Downloads use a different tool: a scheduled product unlocks its files at one set date and time for every buyer. For a per-student rhythm, put the files in course lessons as downloadable files."
+    ],
+    [
+      "Can buyers see the full curriculum before they pay?",
+      "Yes. BIG’s curriculum block lists the modules and lessons on the product page, and the lessons you choose as free previews open without an account."
+    ]
+  ],
+  "feature": "/sell-training-programs-on-shopify",
+  "guide": "/blog/how-to-turn-a-pdf-into-an-online-course",
+  "related": [
+    "can-you-sell-online-courses-on-shopify",
+    "can-you-sell-memberships-on-shopify",
+    "does-shopify-have-an-lms",
+    "can-you-take-preorders-for-digital-products-on-shopify"
+  ]
+}

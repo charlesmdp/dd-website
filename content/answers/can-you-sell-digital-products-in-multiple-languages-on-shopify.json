@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-digital-products-in-multiple-languages-on-shopify",
+  "category": "Digital product basics",
+  "question": "Can you sell digital products in several languages on Shopify?",
+  "title": "Can You Sell Multilingual Digital Products on Shopify?",
+  "description": "Yes, you can sell digital products in several languages on Shopify: translate the store, use one variant per language; BIG’s delivery texts cover 36 languages.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify lets you publish your store in several languages through markets and its Translate & Adapt app. Delivery is the other half: BIG Digital Downloads has customer-facing texts in 36 languages for emails and download pages, and paid plans add your own multilingual texts. Files aren’t translated, so sell each language edition as its own variant.",
+  "steps": [
+    "Publish your languages in Shopify and translate product pages with Translate & Adapt or your own translations.",
+    "Add a Language option to the product with one variant per edition, such as English, French and German.",
+    "In BIG, attach the matching file to each variant, so the French variant delivers the French PDF.",
+    "Review BIG’s email and download page texts in each language, and write your own wording on a paid plan.",
+    "Place a test order from each language version of your store and read what the buyer receives."
+  ],
+  "native": "Shopify handles the shop side: publishing languages per market, translating product pages and showing checkout in the buyer’s language. The delivery email and download page belong to your delivery app, and nothing in Shopify translates the files you sell.",
+  "good_to_know": [
+    "BIG doesn’t translate PDFs, ebooks or videos; each language edition is a separate file you prepare and proofread.",
+    "Multilingual texts are a paid-plan feature; on the Free plan, check what an international buyer sees before launching abroad.",
+    "If you collect customer files, the “I’ll send my file later” email from BIG’s upload field goes out in the customer’s language.",
+    "Name files with a language code (Guide-FR.pdf, Guide-DE.pdf) so you and your support team can tell editions apart at a glance."
+  ],
+  "example": "Cairnline Guides sells its Pyrenees hiking guide in English, French and Spanish editions. A buyer on the Spanish storefront picks the Spanish variant and receives the Spanish PDF, while the English and French files stay out of their download.",
+  "faqs": [
+    [
+      "Can BIG translate my ebook automatically?",
+      "No. BIG delivers the files you upload, and translating them is up to you or a translator. What BIG provides in 36 languages are its own customer-facing texts, such as emails and download pages."
+    ],
+    [
+      "Can one purchase include every language?",
+      "Yes. Put all editions in one digital product, or add an “All languages” variant that delivers them as a bundle."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "",
+  "related": [
+    "can-you-customise-the-digital-download-email-on-shopify",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-customers-upload-files-on-shopify",
+    "can-you-sell-ebooks-on-shopify"
+  ]
+}

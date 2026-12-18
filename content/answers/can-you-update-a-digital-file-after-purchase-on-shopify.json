@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-update-a-digital-file-after-purchase-on-shopify",
+  "category": "Delivery & emails",
+  "question": "Can you update a digital file after customers bought it?",
+  "title": "Can You Update a Digital File After Customers Bought It?",
+  "description": "Yes. In BIG, replace a product’s file and email past buyers that their files were updated, so fixes and new versions reach everyone who already bought.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. In BIG Digital Downloads, you replace the file on the product and can email the customers who already bought it to say their files were updated. That way a corrected ebook, a new template version or a software update reaches past buyers as well as new ones, without a new order.",
+  "steps": [
+    "Prepare the new version and put a version number in the file name so buyers can tell it apart.",
+    "Open the product in BIG and replace its file with the new version.",
+    "Choose to email existing buyers that their files were updated, and read the message before it goes out.",
+    "Add a short “what’s new” note inside the file or ZIP so the update explains itself.",
+    "Download from an older test order to check it now delivers the new version."
+  ],
+  "native": "Shopify lets you edit a product’s title, description, images and price at any time, but it doesn’t store the downloadable file or contact past buyers about new versions. Updating what earlier customers receive depends on the app that delivers the files.",
+  "good_to_know": [
+    "Decide your update policy before selling (free updates for one version, for a period or for life) and state it on the product page.",
+    "To keep the previous version available, add the new file next to the old one instead of replacing it; a product can carry several files.",
+    "If PDF stamping is on, export the new version as an unprotected PDF, because stamping needs one.",
+    "A big update triggers many downloads at once, and they all count towards your plan’s monthly bandwidth."
+  ],
+  "example": "Pine & Pixel sells a budget spreadsheet template and fixes a formula error in version 1.1. They replace the file in BIG and email past buyers, so everyone who bought version 1.0 learns their files were updated.",
+  "faqs": [
+    [
+      "Do past buyers have to buy again to get the update?",
+      "No. When you replace the file on the product they bought, BIG can email them that their files were updated; no new order is needed."
+    ],
+    [
+      "Can I sell a new edition as a paid upgrade instead?",
+      "Yes. Create a separate Shopify product for the new edition and connect the new file to it; past buyers keep what they bought, and a Shopify discount code can reward them."
+    ],
+    [
+      "Can a download limit block an update?",
+      "It can, if a buyer already used their downloads. Reset the limit for that order from the Orders screen, or keep limits generous if you ship updates often."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/electronic-software-distribution-(esd)-on-shopify-complete-guide",
+  "related": [
+    "can-customers-re-download-purchases-on-shopify",
+    "can-you-sell-software-on-shopify",
+    "can-you-sell-ebooks-on-shopify",
+    "can-you-limit-downloads-on-shopify"
+  ]
+}

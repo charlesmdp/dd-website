@@ -50,7 +50,10 @@ if not seed.exists():
             statements.append('INSERT INTO post_sources(post_slug,position,label,url) VALUES ('+','.join(sql(v) for v in [slug,position,label,url])+');')
     seed.write_text('\n'.join(statements)+'\n')
 
-short_ai = (DIST / 'llms.txt').read_text().split('## Pages')[0]
+import sys
+sys.path.insert(0, str(ROOT/'scripts'))
+import build_geo, build_answers
+llms_core = build_geo.llms_core(g['BASE'], g['APP'], g['DOCS'], g['product'], pages, build_answers.llms_lines(g))
 static_pages = {p: data for p,data in pages.items() if not p.startswith('/blog/')}
 static_files={}
 internal=DIST/'_html'; internal.mkdir(exist_ok=True)
@@ -62,9 +65,10 @@ for path in pages:
 config = {
     'base': g['BASE'], 'version': g['ASSET_VERSION'], 'header': g['header'](),
     'footer': g['footer'](), 'cta': g['cta'](), 'pages': static_pages, 'staticFiles':static_files,
-    'shortAI': short_ai,
+    'llms': llms_core, 'llmsOptional': build_geo.OPTIONAL(g['BASE']), 'robots': build_geo.robots(g['BASE']), 'robotsPreview': build_geo.robots(g['BASE'], production=False),
     'fallbackPosts': [{'slug':d['slug'],'title':d['title'],'description':d['description'],'cover_path':d['cover'],'author':'The BIG team','updated_at':d['updated_at'],
-                       'reading_minutes':next(a['minutes'] for a in manifest if a['slug']==d['slug']),'sort_order':d['sort_order'],'category':d['category']}
+                       'reading_minutes':next(a['minutes'] for a in manifest if a['slug']==d['slug']),'sort_order':d['sort_order'],'category':d['category'],
+                       'markdown':(DIST/'blog'/(d['slug']+'.md')).read_text()}
                       for d in sorted((json.loads(f.read_text()) for f in (CONTENT/'blog-v5').glob('*.json')),key=lambda d:d['sort_order'])],
     'fullStaticText': '\n\n'.join((DIST/(p.strip('/')+'.md')).read_text() for p in static_pages if p not in ['/','/blog'] and (DIST/(p.strip('/')+'.md')).exists()),
 }

@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-printables-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell printables on Shopify?",
+  "title": "Can You Sell Printables on Shopify?",
+  "description": "Yes, you can sell printables on Shopify: planners, worksheets, wall art. BIG Digital Downloads delivers every size and format after payment, zipped if you like.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Printables are files, so Shopify needs a delivery app to send them after checkout. BIG Digital Downloads delivers planners, worksheets, wall art and party printables instantly, with several files per product, so you can include A4 and US Letter versions or every frame ratio and let BIG zip them. Buyers download from the email, the thank-you page or their account.",
+  "steps": [
+    "Export each printable at 300 DPI in the paper sizes you support, usually A4 and US Letter, and print a copy yourself.",
+    "Create the Shopify product with mock-ups and a clear list of pages, sizes and file types.",
+    "In BIG, attach every file and let BIG zip them, or split paper sizes into variants.",
+    "If you use PDF stamping, pick the bottom-centre position at XS size so the buyer’s details stay discreet on printed pages.",
+    "Add a one-page printing guide covering paper choice, printing at “Actual size” and print-shop tips."
+  ],
+  "native": "Shopify can sell a printable as a non-physical product, but it doesn’t send the file. The free Shopify Digital Products app can deliver straightforward printable files; Shopify itself has no PDF stamping.",
+  "good_to_know": [
+    "Printables attract buyers who expect paper, so put “digital file, print at home” in the title or the first line of the description.",
+    "A4 is standard in most of the world and US Letter in the US and Canada; a file sized for one prints with margins or cropping on the other.",
+    "Most printables are sold for personal use; offer commercial use, such as printing for clients, as a separate and pricier variant.",
+    "Free tools on the BIG site help: the printable DPI calculator checks print sizes, and the PDF merger and page numberer tidy multi-page packs."
+  ],
+  "example": "Paper Wren Studio sells a 2027 wall calendar as A4 and US Letter PDFs plus a JPG of each month. The PDF pages carry a discreet XS stamp at the bottom centre, while the JPGs arrive unmarked, ready to frame.",
+  "faqs": [
+    [
+      "What file format is best for printables?",
+      "PDF for multi-page planners and worksheets because it keeps the layout, and high-resolution JPG or PNG for single images such as wall art. Many shops include both."
+    ],
+    [
+      "Can I sell editable printables?",
+      "Yes. Deliver an editable PDF, or a Canva template link next to the PDF, from the same product."
+    ]
+  ],
+  "feature": "/sell-pdfs-on-shopify",
+  "guide": "/blog/how-to-sell-printables-on-shopify-2026-step-by-step",
+  "related": [
+    "can-you-sell-pdfs-on-shopify",
+    "can-you-sell-canva-templates-on-shopify",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-update-a-digital-file-after-purchase-on-shopify"
+  ]
+}

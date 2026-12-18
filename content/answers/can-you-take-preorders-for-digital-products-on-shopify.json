@@ -1,0 +1,46 @@
+{
+ "slug": "can-you-take-preorders-for-digital-products-on-shopify",
+ "category": "Custom & personalised products",
+ "question": "Can you take preorders for digital products on Shopify?",
+ "title": "Can You Take Preorders for Digital Products on Shopify?",
+ "description": "Yes, with an app. Take preorders for digital products on Shopify with BIG: customers buy now and files unlock automatically at the date and time you set.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. In BIG Digital Downloads, set the product to scheduled delivery and choose a release date and time. Customers buy whenever they like through your normal Shopify checkout, and their files unlock automatically at that moment, with nothing to send by hand on launch day. It suits ebook launches, album drops, template collections and seasonal editions.",
+ "steps": [
+  "Set up the product in Shopify at its preorder price, with “This is a physical product” unticked so checkout skips shipping.",
+  "In BIG, connect the product, upload the final files and choose the scheduled mode.",
+  "Set the release date and time, and double-check the time zone before you announce it.",
+  "Put the release date on the product page, so buyers know they pay now and download later.",
+  "Place a test order to see what a buyer receives at purchase and once the files unlock."
+ ],
+ "native": "Shopify will sell a product before release day, but on its own it can’t hold a digital file back and unlock it at a set time. Scheduled releases are one of the specialised jobs that Shopify’s free Digital Products app leaves to dedicated apps.",
+ "good_to_know": [
+  "Scheduling controls access, not payment: buyers are charged at checkout as usual. Charging only on release day is a payment question for a preorder app, not something BIG handles.",
+  "Upload and test the final files well before launch. You can replace a file later and have BIG email buyers that it was updated, but launching with the right version is calmer.",
+  "Everyone downloads at once on release day, so check your plan’s monthly bandwidth: a 100 MB album downloaded 1,000 times is about 100 GB.",
+  "If the date moves, change it in BIG and tell existing buyers yourself; a short, honest email heads off refund requests."
+ ],
+ "example": "Juniper Lane, a folk duo, opens preorders for its new album a month early. Fans who buy in advance can download the WAV and MP3 files at midnight on release day, at the same moment as everyone else, without the band sending a single email.",
+ "faqs": [
+  [
+   "Is a preorder the same as a made-to-order product?",
+   "No. A scheduled product’s files are the same for everyone and unlock together at a set time. A made-to-order product is created for one buyer and delivered when you upload their file."
+  ],
+  [
+   "Is there an equivalent for online courses?",
+   "Yes. BIG’s progressive unlocking releases course modules over time and emails each student once when a module opens for them."
+  ],
+  [
+   "How can I build demand before launch day?",
+   "Offer a free sample with a BIG lead magnet: visitors leave their email to receive a chapter or a track, and, with their consent, you can contact them when preorders open."
+  ]
+ ],
+ "feature": "/sell-music-on-shopify",
+ "guide": "/blog/how-to-sell-music-and-audio-files-on-shopify-in-2026",
+ "related": [
+  "can-you-sell-made-to-order-digital-products-on-shopify",
+  "can-you-sell-music-on-shopify",
+  "can-you-sell-ebooks-on-shopify",
+  "can-you-drip-course-content-on-shopify"
+ ]
+}

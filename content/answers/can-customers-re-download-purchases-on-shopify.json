@@ -1,0 +1,46 @@
+{
+  "slug": "can-customers-re-download-purchases-on-shopify",
+  "category": "Delivery & emails",
+  "question": "Can customers download their purchase again on Shopify?",
+  "title": "Can Customers Download Their Purchase Again on Shopify?",
+  "description": "Yes. With BIG, buyers download again from the email, the order status page or their account, within the download limit and access duration you choose.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. With BIG Digital Downloads, buyers can return to their files from the delivery email, the Shopify order status page or their customer account page. You decide how far that goes: paid plans add download limits, and each product can have an access duration. From the Orders screen you can reset a buyer’s limit or resend the email.",
+  "steps": [
+    "Choose a download limit (paid plans) that leaves room for a failed attempt and a second device.",
+    "Set an access duration on the product only if access should end, for example for a yearly edition.",
+    "Mention in the delivery email that buyers can come back through the order status page or their customer account.",
+    "Allow streaming for video, music or PDF files if it suits them, since online viewing isn’t counted against the download limit.",
+    "Reset the limit or resend the email from BIG’s Orders screen when a buyer runs out of downloads or loses the message."
+  ],
+  "native": "Shopify keeps each order on its order status page and, if customer accounts are on, in the customer’s order history. It doesn’t host or re-serve files itself, so whether buyers can download again depends on the delivery app, such as Shopify’s free Digital Products app with its customer-account access.",
+  "good_to_know": [
+    "Set limits to solve a real sharing problem: too strict, and honest buyers with a broken download or a new laptop end up writing to support.",
+    "Every re-download uses bandwidth: paid plans have unlimited downloads but a monthly bandwidth allowance, so a large file downloaded often adds up.",
+    "Replacing a product’s file lets you email past buyers that their files were updated, which gives them a reason to download again.",
+    "To end access for one order, for example after a refund, disable downloads for it from the Orders screen."
+  ],
+  "example": "A producer buys Harbour Sounds’ drum sample pack, downloads the WAV files on a studio PC, then needs them on a laptop months later. They download again from their customer account page; if they’ve used up their downloads, the shop resets the limit from the Orders screen.",
+  "faqs": [
+    [
+      "What happens when a customer reaches the download limit?",
+      "They can’t download that order again until you reset the limit from BIG’s Orders screen. Streaming, if you’ve enabled it, isn’t counted against the limit."
+    ],
+    [
+      "Can buyers download again on another device?",
+      "Yes, within the limit and access duration you set: they open the email or their customer account page on the new device and download from there."
+    ],
+    [
+      "Can I stop someone from downloading again?",
+      "Yes. Disable downloads for that order, and if links are being shared, block the addresses involved; BIG lists the most active addresses to help you spot them."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+  "related": [
+    "can-you-limit-downloads-on-shopify",
+    "can-download-links-expire-on-shopify",
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-you-update-a-digital-file-after-purchase-on-shopify"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "is-there-a-shopify-digital-downloads-api",
+  "category": "Automation, AI & migration",
+  "question": "Is there an API for Shopify digital downloads?",
+  "title": "Is There an API for Shopify Digital Downloads?",
+  "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on Growth and Enterprise plans.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify’s Admin API covers products, orders and customers but doesn’t document a dedicated resource for delivering files. BIG Digital Downloads adds a REST API, used with tokens you create in the app, and signed outgoing webhooks for events such as digital_order.purchased, file.downloaded, upload.created and course.completed. Both are available on the Growth and Enterprise plans.",
+  "steps": [
+    "Move to BIG’s Growth or Enterprise plan, the plans that include the REST API and outgoing webhooks.",
+    "Create an API token in the app for each integration and keep it in a secrets manager, never in your code.",
+    "Open the API documentation linked from the app and confirm the operations you need before building.",
+    "Point outgoing webhooks to an HTTPS endpoint on your server and decide which events it should act on.",
+    "Verify each request’s X-DD-Signature header and timestamp, and use X-DD-Event-Id to avoid processing an event twice."
+  ],
+  "native": "Shopify provides the Admin API and webhooks for store events such as orders, customers and products, which is where payment and refund data come from. At the time of writing it doesn’t document an API for its own digital downloads app, so files, licence keys and download activity live in your delivery app.",
+  "good_to_know": [
+    "Don’t assume an endpoint exists because another app offers one: the documentation linked from the app is the reference for what BIG’s API can do.",
+    "Each webhook carries an X-DD-Event-Type header, so you can route an event before parsing its body.",
+    "Use Shopify’s data for commercial facts (payments, refunds, discounts) and BIG’s events for fulfilment facts (delivered, downloaded, completed).",
+    "BIG delivers licence keys but isn’t an activation server: if your software checks keys, that validation runs on your side."
+  ],
+  "example": "Patchwork Labs sells a desktop app on Shopify. On digital_order.purchased its server creates the customer’s account, BIG delivers the installer and licence key, and file.downloaded events feed the support team’s dashboard.",
+  "faqs": [
+    [
+      "Which webhook events can BIG send?",
+      "Events include digital_order.purchased, digital_order.delivered, file.downloaded, file.redownloaded, lead.created, upload.created, course.enrolled, course.lesson_completed, course.completed, quiz.completed and course.comment_posted."
+    ],
+    [
+      "How do I check a webhook really came from BIG?",
+      "Requests are signed: verify the X-DD-Signature header and its timestamp as described in the documentation linked from the app, and reject any request that doesn’t match."
+    ],
+    [
+      "Is the API included in every BIG plan?",
+      "No. The REST API and outgoing webhooks are part of the Growth and Enterprise plans only; Free, Starter and Pro don’t include them."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/shopify-digital-downloads-api",
+  "related": [
+    "can-you-connect-shopify-digital-downloads-to-zapier",
+    "can-shopify-deliver-license-keys-automatically",
+    "can-you-import-past-digital-orders-on-shopify",
+    "is-there-an-ai-assistant-for-shopify-digital-products"
+  ]
+}

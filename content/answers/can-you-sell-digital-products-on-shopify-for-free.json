@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-digital-products-on-shopify-for-free",
+  "category": "Digital product basics",
+  "question": "Can you sell digital products on Shopify for free?",
+  "title": "Can You Sell Digital Products on Shopify for Free?",
+  "description": "Partly. BIG’s Free plan and Shopify’s free app let you sell digital products on Shopify with no app fees, but the Shopify plan and payment fees still apply.",
+  "verdict": "partly",
+  "short_answer": "Partly. The delivery side can cost nothing: BIG Digital Downloads has a Free plan with 250 MB of storage, 50 orders and unlimited products and licence keys, and Shopify’s own Digital Products app is free. Shopify itself is still a paid subscription, and payment processing fees apply to each sale, so selling is cheap to start but not entirely free.",
+  "steps": [
+    "Install BIG Digital Downloads and stay on the Free plan while you set up and test your first products.",
+    "Keep the catalogue within 250 MB: PDFs, templates and preset packs are usually small, while video courses rarely fit.",
+    "Untick “This is a physical product” on each product so buyers aren’t asked for shipping.",
+    "Place a test order to check the delivery email and the thank-you page button before you share the product.",
+    "Upgrade when you near 50 orders or need PDF stamping, download limits or a custom sender address."
+  ],
+  "native": "Shopify doesn’t charge extra for listing a digital product, and its free Shopify Digital Products app can deliver simple files and links. What you can’t avoid is the Shopify subscription itself and the payment fees on each order, which depend on your plan and payment provider.",
+  "good_to_know": [
+    "“Free” covers delivery, not the shop: budget for your Shopify plan, payment fees and anything you add, such as a paid theme or a domain.",
+    "BIG’s Free plan doesn’t include PDF stamping, download limits or a custom sender email; those are paid-plan features.",
+    "The Free plan already includes unlimited products and licence keys, so you can test a key-based product before paying anything.",
+    "A small shop isn’t automatically exempt from tax on digital sales: rules vary by country (EU VAT on electronically supplied services, for example), so review Shopify’s tax settings with a tax adviser."
+  ],
+  "example": "Maple Worksheets, a teacher’s side project, opens with ten PDF worksheet packs of a few megabytes each on BIG’s Free plan. Once orders pass the free allowance and she wants every PDF stamped with the buyer’s name, she moves to BIG’s Starter plan.",
+  "faqs": [
+    [
+      "Is there a free trial of BIG’s paid plans?",
+      "Yes, the Starter plan comes with a 7-day free trial. You can also stay on the Free plan and upgrade when you need more."
+    ],
+    [
+      "Do BIG’s paid plans limit the number of orders?",
+      "No. Paid plans include unlimited orders, downloads and licence keys; they differ in storage, monthly bandwidth and features such as the REST API and webhooks on Growth and Enterprise."
+    ]
+  ],
+  "feature": "/#plans",
+  "guide": "/blog/best-free-digital-download-app-shopify-in-2026",
+  "related": [
+    "can-you-sell-digital-products-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-offer-a-free-course-on-shopify",
+    "can-you-sell-large-files-on-shopify"
+  ]
+}

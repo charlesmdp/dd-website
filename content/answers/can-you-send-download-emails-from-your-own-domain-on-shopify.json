@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-send-download-emails-from-your-own-domain-on-shopify",
+  "category": "Delivery & emails",
+  "question": "Can download emails come from your own domain?",
+  "title": "Can Download Emails Come from Your Own Domain on Shopify?",
+  "description": "Yes, on BIG’s paid plans: add a custom sender in Settings > General, verify it by link or DNS records, and your download emails come from your own domain.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. On paid plans, BIG Digital Downloads sends delivery emails from an address on your own domain. Add it under Settings > General > Custom sender, then verify it, either by a link or with DNS records. Buyers then see your store’s address as the sender of their download email.",
+  "steps": [
+    "Make sure you’re on a paid BIG plan, as the custom sender email is a paid-plan feature.",
+    "Open Settings > General > Custom sender and enter the address you want buyers to see.",
+    "Verify the address, either through the verification link or by adding the DNS records requested at your domain provider.",
+    "Copy any DNS records exactly as given, and don’t add a second version of a record your domain already has.",
+    "Send a test order and check the sender name and inbox placement at two or three email providers."
+  ],
+  "native": "Shopify lets you choose the sender email for its own notifications, such as order confirmations, and may ask you to authenticate your domain with DNS records first. That setting covers Shopify’s emails only; download emails sent by an app use the app’s own sender settings.",
+  "good_to_know": [
+    "Verification proves you control the address; inbox placement still depends on your domain’s reputation, the message and each provider’s filters.",
+    "Use an address you actually read: buyers may reply to a delivery email when a download fails.",
+    "This sets the sender of BIG’s delivery emails; Shopify’s order confirmation keeps the sender configured in Shopify.",
+    "DNS changes can take time to apply, so set up the sender well before a launch rather than on release day."
+  ],
+  "example": "Atelier Ondine sells sewing patterns and verifies a patterns address on its own domain with DNS records. Its pattern downloads now arrive from the same domain as its order confirmations, which makes them easier for buyers to recognise.",
+  "faqs": [
+    [
+      "Is a custom sender available on the Free plan?",
+      "No. The custom sender email is part of BIG’s paid plans; the plans section shows which one fits your catalogue."
+    ],
+    [
+      "Will my own domain keep download emails out of spam?",
+      "It helps buyers recognise you, but no setting guarantees the inbox. Keep the email about the purchase, and make sure buyers can also use the order status page or their account."
+    ],
+    [
+      "What do I need to verify the address?",
+      "Either access to that mailbox, to open the verification link, or access to your domain’s DNS settings, to add the records requested."
+    ]
+  ],
+  "feature": "/#plans",
+  "guide": "/blog/why-your-shopify-digital-download-emails-keep-going-to-spam-(and-how-to-fix-it)",
+  "related": [
+    "can-you-customise-the-digital-download-email-on-shopify",
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-customers-re-download-purchases-on-shopify",
+    "can-you-sell-digital-products-on-shopify-for-free"
+  ]
+}

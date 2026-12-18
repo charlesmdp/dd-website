@@ -1,0 +1,46 @@
+{
+ "slug": "can-you-hide-license-keys-from-shopify-emails",
+ "category": "Licence keys & software",
+ "question": "Can you hide licence keys from Shopify delivery emails?",
+ "title": "Can You Hide Licence Keys from Shopify Delivery Emails?",
+ "description": "Yes, with an app. BIG hides licence keys from delivery emails: buyers get a link, reveal the key on a secure page, and you see when it was first viewed.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. BIG Digital Downloads has a hidden licence keys option in Settings > General. When it’s on, the delivery email contains a link instead of the key; the buyer opens a secure page in your store’s colours and language and clicks to reveal it. The first view is dated, and your key list shows which keys were viewed and when.",
+ "steps": [
+  "Add keys to your product in BIG, either from an imported list or generated at each sale.",
+  "Open Settings > General and switch on hidden licence keys.",
+  "Place a test order and check that the email shows a link rather than the key.",
+  "Open the link, reveal the key, then confirm your key list marks it as viewed, with the date.",
+  "Add a line to the product description, such as “Your key is revealed on a secure page after purchase”."
+ ],
+ "native": "Shopify doesn’t deliver licence keys itself, so its own emails have no key to hide. Whether a key is printed in an email or kept behind a link depends entirely on the app that delivers it.",
+ "good_to_know": [
+  "Hiding keeps the code out of inboxes, forwarded emails and message previews; it doesn’t stop the buyer from sharing a key once revealed.",
+  "The dated first view records when the key was displayed; it shows the buyer opened the page, not that the key was activated.",
+  "It’s a single option in Settings > General, not a change you make product by product.",
+  "The reveal page uses your store’s colours and the customer’s language, so it feels like part of your shop rather than a third-party site."
+ ],
+ "example": "When a buyer of KeyHaven’s software codes writes “I never got my key”, the owner checks the key list. It shows the key was first viewed ten minutes after purchase, so she resends the delivery email rather than handing out a second key.",
+ "faqs": [
+  [
+   "Does it work for game keys and vouchers?",
+   "Yes. Any code BIG delivers as a licence key can be hidden, whether it’s a software licence, a game key or a voucher you’re authorised to sell."
+  ],
+  [
+   "Is a hidden key more secure?",
+   "It’s more discreet: the key no longer sits in plain text in an inbox or a forwarded email. Real protection against misuse still comes from the activation system that checks each key."
+  ],
+  [
+   "Will the extra click confuse buyers?",
+   "Gamers and software buyers are used to revealing a key on a dedicated page. A line in your product description and a page in your own colours make the step feel expected."
+  ]
+ ],
+ "feature": "/hidden-license-keys",
+ "guide": "/blog/how-to-sell-game-codes-and-gift-cards-on-shopify-(2026)",
+ "related": [
+  "can-you-sell-game-keys-on-shopify",
+  "can-shopify-deliver-license-keys-automatically",
+  "can-you-generate-license-keys-on-shopify",
+  "can-you-customise-the-digital-download-email-on-shopify"
+ ]
+}

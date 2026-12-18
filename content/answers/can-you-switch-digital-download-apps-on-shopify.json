@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-switch-digital-download-apps-on-shopify",
+  "category": "Automation, AI & migration",
+  "question": "Can you switch digital download apps on Shopify?",
+  "title": "Can You Switch Digital Download Apps on Shopify?",
+  "description": "Yes. You can switch Shopify digital download apps and keep past buyers’ access: move your files, import past orders and unsold keys into BIG, then test first.",
+  "verdict": "yes",
+  "short_answer": "Yes. Shopify lets you install and remove apps whenever you like, so you can move from one digital download app to another. The work is in the migration: re-attaching files, keeping past buyers’ access and avoiding double emails. BIG Digital Downloads supports this with a past-order import on paid plans and licence-key import from .txt or .csv files.",
+  "steps": [
+    "List what your current app does for you: files, links, licence keys, stamping, limits, and any custom or scheduled products.",
+    "Back up your original files and export orders and licence keys from your current app where it allows.",
+    "Install BIG Digital Downloads, attach the files to the same Shopify products and variants, and import your unsold licence keys under a tag.",
+    "Import past orders on a paid plan, then test a new order and a few old ones on desktop and mobile.",
+    "Turn off delivery in the old app once the tests pass, so buyers never get two emails with different links."
+  ],
+  "native": "Shopify lets you install and uninstall apps at any time, and your products, customers and order history stay in Shopify when you do. Files, licence keys and download links live in the delivery app, so they have to be moved and reconnected.",
+  "good_to_know": [
+    "Links sent by your previous app may stop working once it’s uninstalled; keep it until imported orders are tested, then resend deliveries from BIG where needed.",
+    "Import only keys that haven’t been sold yet, or a new buyer could receive a key someone else already has.",
+    "Compare plans on your real workload: BIG’s paid plans have unlimited orders, but storage and monthly bandwidth still apply.",
+    "If your old app fed other tools through an API or webhooks, rebuild those connections with BIG’s, available on Growth and Enterprise."
+  ],
+  "example": "Willowmere Software outgrew Shopify’s free Digital Products app once it began selling licence keys. It attached its installers in BIG, imported unsold keys from a .csv file under a “v3” tag, imported past orders and tested several before turning the old delivery off.",
+  "faqs": [
+    [
+      "Will past customers lose access when I switch?",
+      "Not if you plan it: attach the same files in BIG, import past orders on a paid plan and test old orders before removing the previous app."
+    ],
+    [
+      "Can I run both apps for a while?",
+      "Yes, but not on the same products, or buyers receive two delivery emails. Move product by product if your old app allows it, or switch everything at once after testing."
+    ],
+    [
+      "Is there help with the move?",
+      "Yes. BIG’s live chat inside the app is open 24/7, and Alfred, the in-app AI assistant, can import past orders once you confirm."
+    ]
+  ],
+  "feature": "/alternatives",
+  "guide": "/blog/big-digital-downloads-vs-shopify-digital-downloads-why-merchants-switch",
+  "related": [
+    "can-you-import-past-digital-orders-on-shopify",
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-shopify-deliver-license-keys-automatically",
+    "is-there-a-shopify-digital-downloads-api"
+  ]
+}

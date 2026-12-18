@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-lightroom-presets-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell Lightroom presets on Shopify?",
+  "title": "Can You Sell Lightroom Presets on Shopify?",
+  "description": "Yes, you can sell Lightroom presets on Shopify. BIG Digital Downloads delivers XMP and DNG files with an install guide right after checkout, zipped if you like.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Presets are small files, usually XMP for Lightroom on desktop and DNG for the mobile app, so a delivery app sends them after checkout. BIG Digital Downloads delivers the presets, an install guide and sample images in one product and can zip them automatically, so buyers grab the XMP pack on a computer and the DNGs on their phone.",
+  "steps": [
+    "Export your presets as XMP files and save a DNG version of each for buyers on Lightroom mobile.",
+    "Write a one-page install guide for desktop and mobile, noting that results depend on light and exposure.",
+    "Create the Shopify product with honest before-and-after images edited only with the presets.",
+    "In BIG, attach the XMP ZIP, the DNG files and the guide, or offer Desktop and Mobile variants.",
+    "Create a free download form with one sample preset for photographers who want to try before buying."
+  ],
+  "native": "Shopify lists a preset pack like any non-physical product and shows your before-and-after images in the gallery, but it doesn’t deliver files. The free Shopify Digital Products app can send a preset ZIP, which covers a basic launch.",
+  "good_to_know": [
+    "Older Lightroom Classic versions used .lrtemplate files instead of XMP, so state which versions you tested.",
+    "Presets don’t transfer rights in your sample photos; sell them under a licence that allows client work but forbids sharing or reselling the files.",
+    "When you add presets or fix one, replace the ZIP in BIG and let past buyers know by email that an update is ready.",
+    "An editing course built in BIG, with video lessons showing the presets on real photos, can sit next to the pack in your store."
+  ],
+  "example": "Slow Shutter Studio sells 12 film-look presets as one product: an XMP ZIP, 12 DNG files and a PDF install guide. A free download form gives one preset away in exchange for an email, and the exported sign-ups hear about the launch first.",
+  "faqs": [
+    [
+      "Do presets work on Lightroom mobile?",
+      "Yes. Many mobile users install presets from DNG files: they open the DNG and save its settings as a preset, which is why packs often include DNGs next to the XMP files."
+    ],
+    [
+      "Can I sell presets and an editing course together?",
+      "Yes. Sell the course as its own product, or open it with the preset purchase; buyers reach it through “Access my course” after checkout."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-lightroom-presets-on-shopify-in-2026",
+  "related": [
+    "can-you-sell-procreate-brushes-on-shopify",
+    "can-you-sell-stock-photos-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

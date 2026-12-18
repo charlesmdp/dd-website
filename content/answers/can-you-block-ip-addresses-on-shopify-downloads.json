@@ -1,0 +1,45 @@
+{
+ "slug": "can-you-block-ip-addresses-on-shopify-downloads",
+ "category": "Protection & access",
+ "question": "Can you block IP addresses from downloading your files?",
+ "title": "Can You Block IP Addresses from Downloading Your Files?",
+ "description": "Yes, with an app. BIG lets you block IP addresses from downloading your files or streaming your content, and lists the most active ones to spot shared links.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. BIG Digital Downloads lets you ban chosen IP addresses: downloads and content access from them are refused, streaming included. To spot abuse, BIG lists the most active addresses, a quick way to notice a link that has been posted or shared. Shopify itself has no setting for blocking downloads of the files you sell by IP address.",
+ "steps": [
+  "Open BIG’s list of the most active IP addresses and look for one downloading far more than a normal buyer would.",
+  "Pause before acting: an office, a school or a mobile network can put many honest buyers behind one address.",
+  "Add the address to your IP bans; downloads and content access from it are then refused.",
+  "If one order’s link is clearly circulating, also disable downloads for that order from the Orders screen."
+ ],
+ "native": "Shopify has no built-in setting for blocking an IP address from downloading the files you sell, because file delivery is handled by apps. Any IP rules for downloads depend on the app that serves them.",
+ "good_to_know": [
+  "IP addresses change: mobile networks and home connections reassign them and VPNs hide them, so a ban slows abuse down rather than ending it.",
+  "Banning a shared address can lock out honest buyers too, so ban only when the pattern is clear.",
+  "A ban is about access to your files and content, not about browsing your Shopify store.",
+  "IP addresses can count as personal data in many countries, including in the EU; keep bans to genuine abuse and mention them in your privacy policy."
+ ],
+ "example": "When the owner of Velvet Loops, a sample-pack shop, sees an unfamiliar address at the top of the most-active list with far more downloads than any buyer needs, she bans it; honest buyers carry on downloading as normal.",
+ "faqs": [
+  [
+   "Can a banned person get around it with a VPN?",
+   "Possibly. A VPN or another network gives them a new address, which is why bans work best alongside download limits, access durations and PDF stamping."
+  ],
+  [
+   "Does a ban also block streaming?",
+   "Yes. Streamed videos, music and PDFs follow the same rules as downloads in BIG, so a banned address can’t play them either."
+  ],
+  [
+   "IP ban or disabling an order: which should I use?",
+   "Disabling an order stops that purchase’s downloads from anywhere; an IP ban stops one address, whatever order it uses. Use the first for a leaked link, the second for a persistent downloader."
+  ]
+ ],
+ "feature": "/shopify-pdf-watermark",
+ "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+ "related": [
+  "can-you-stop-people-sharing-digital-downloads-on-shopify",
+  "can-you-limit-downloads-on-shopify",
+  "can-download-links-expire-on-shopify",
+  "can-you-stream-videos-on-shopify-without-downloads"
+ ]
+}

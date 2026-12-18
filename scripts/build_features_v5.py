@@ -111,7 +111,7 @@ def build(g):
                 f'<a class="selling-rating" href="{review["url"]}"><span>★★★★★</span> {review["rating"]}/5 from {review["count"]} Shopify reviews</a></div>'
                 f'<img src="/assets/editorial/v5/{f["art"]}.webp" width="1536" height="1024" alt="Illustration: {e(f["short"].lower())} with BIG Digital Downloads" fetchpriority="high"></div></div></section>')
         steps = ''.join(f'<li><span>0{i+1}</span><p>{e(s)}</p></li>' for i, s in enumerate(f['steps']))
-        demo = (f'<div class="fx-demo"><div class="fx-stage">{mock(f["mock"], icon)}</div><div><span class="site-kicker">How it works</span><ol class="delivery-steps">{steps}</ol>'
+        demo = (f'<div class="fx-demo"><div class="fx-stage" data-md="skip">{mock(f["mock"], icon)}</div><div><span class="site-kicker">How it works</span><ol class="delivery-steps">{steps}</ol>'
                 f'<p class="site-note">Illustrative preview. Names, files and figures are examples.</p></div></div>')
         body = hero + g['section']('See it in action', e(f['short']) + ', step by step.', demo, id='demo')
         items = ''.join(f'<li><span class="fx-num">{i+1:02d}</span><div><h3>{e(h)}</h3><p>{e(p)}</p></div></li>' for i, (h, p) in enumerate(f['list']))
@@ -128,11 +128,11 @@ def build(g):
         body += g['section']('Good questions', 'Questions about ' + e(f['short'].lower()) + '.', g['faq_html'](f['faqs']), id='questions')
         related = ''.join(f'<a class="fx-related" href="{r}"><span class="feature-icon">{icon(by_path[r]["icon"])}</span><strong>{e(by_path[r]["short"])}</strong><small>{e(by_path[r]["card"])}</small><span class="read">Explore {icon("arrow")}</span></a>' for r in f['related'])
         guides = ''.join(f'<a href="/blog/{s}">{icon("files")} {e(g["guide_titles"].get(s, s))} {icon("arrow")}</a>' for s in f['guides'] if s in g['guide_titles'])
-        body += g['section']('Keep exploring', 'More new ways to sell.', f'<div class="fx-related-grid">{related}</div>' + (f'<div class="selling-next fx-guides">{guides}</div>' if guides else ''))
+        body += g['section']('Keep exploring', 'More new ways to sell.', f'<div class="fx-related-grid">{related}</div>' + (f'<div class="selling-next fx-guides">{guides}</div>' if guides else '') + g['answer_links'](f['path']))
         body += g['cta']()
         faq_ld = g['schema']({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in f['faqs']]})
         app_ld = g['schema']({'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'BIG Digital Downloads', 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Shopify', 'url': g['BASE'] + f['path'], 'featureList': [h for h, _ in f['list']], 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD', 'url': g['APP']}})
-        g['page'](f['path'], f['title'], f['description'], body, faq_ld + app_ld)
+        g['page'](f['path'], f['title'], f['description'], body, faq_ld + app_ld, trail=[('Features', g['BASE'] + '/features')], updated='2026-12-18', image=f'/assets/editorial/v5/{f["art"]}.webp')
     return features
 
 

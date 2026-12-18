@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-use-discount-codes-on-digital-products-on-shopify",
+  "category": "Marketing & growth",
+  "question": "Can you use discount codes on digital products on Shopify?",
+  "title": "Can You Use Discount Codes on Digital Products on Shopify?",
+  "description": "Yes. Shopify discount codes and automatic discounts work on digital products, and BIG delivers discounted orders like full-price ones. Set-up and pitfalls.",
+  "verdict": "yes",
+  "short_answer": "Yes. Discount codes are a native Shopify feature, so they work on digital products like on any other item: percentage or fixed-amount codes, automatic discounts, eligibility and usage limits are all set in Shopify. BIG Digital Downloads then delivers the discounted order as usual, with the same files, links or licence keys as a full-price sale.",
+  "steps": [
+    "Create the code in Shopify’s Discounts section and limit it to the digital products or collection it’s meant for.",
+    "Set an end date and usage limits so a launch offer doesn’t quietly become your permanent price.",
+    "Check the combination settings if the code could stack with another discount or a bundle price.",
+    "Place a test order with the code and confirm BIG delivers the files and any licence key.",
+    "Share the code with your list, for example the sign-ups exported from a BIG free download form."
+  ],
+  "native": "Shopify creates and applies discount codes and automatic discounts at checkout for any product, digital or physical, with options for eligibility, minimum purchase, usage limits and dates. The delivery app isn’t involved in the discount; it receives the paid order and delivers what was bought.",
+  "good_to_know": [
+    "Limit codes to the right products: a store-wide code can also cut the price of a bundle that’s already discounted.",
+    "Do the maths first: 20% off a $25 product brings in $20 before fees, so check your margin with BIG’s free pricing or break-even calculator.",
+    "Show a saving only against a price you really charge; invented ‘was’ prices undermine trust.",
+    "Course access bought with a discounted order opens just like a full-price one, because access follows the Shopify product purchase."
+  ],
+  "example": "Paperlark Press launches a writing-prompts ebook with a 20% code valid for its first week, limited to that product and one use per customer. Buyers who use it receive the same PDF, straight after checkout, as anyone paying full price.",
+  "faqs": [
+    [
+      "Can I give a free copy with a 100% discount code?",
+      "Yes, Shopify lets you create a 100% discount. Test it with an order first to confirm the delivery email and download arrive as expected for a zero-total order."
+    ],
+    [
+      "Do discount codes work with licence keys?",
+      "Yes. The code changes the price only; BIG assigns the licence key to the order exactly as it would at full price."
+    ],
+    [
+      "Can I discount automatically, without a code?",
+      "Yes. Shopify’s automatic discounts apply at checkout without a code, for example during a launch week; you create them in the same Discounts section."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-use-coupon-codes-to-scale-digital-product-sales-on-shopify",
+  "related": [
+    "can-you-bundle-digital-products-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-digital-products-on-shopify",
+    "can-shopify-deliver-license-keys-automatically"
+  ]
+}

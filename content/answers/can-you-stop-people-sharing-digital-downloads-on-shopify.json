@@ -1,0 +1,46 @@
+{
+ "slug": "can-you-stop-people-sharing-digital-downloads-on-shopify",
+ "category": "Protection & access",
+ "question": "Can you stop people sharing your digital downloads?",
+ "title": "Can You Stop People Sharing Your Digital Downloads?",
+ "description": "Partly. No digital download is impossible to copy, but BIG makes sharing awkward on Shopify: buyer-stamped PDFs, download limits, IP bans and streaming.",
+ "verdict": "partly",
+ "short_answer": "Partly. Nothing can make a downloaded file impossible to copy, but you can make sharing awkward and traceable. BIG Digital Downloads stamps PDFs with the buyer’s details and your logo, and lets you limit downloads and access time, block IP addresses that abuse a link, stream video, music and PDFs without a download, and hide licence keys behind a reveal page.",
+ "steps": [
+  "Stamp your PDFs with {customer-name} and {order-number}, and add a logo watermark, so every copy is personal and branded.",
+  "Set a sensible download limit and, where it makes sense, an access duration on each product.",
+  "Choose “streaming only” for video, audio or PDF products that buyers don’t need to keep.",
+  "Check BIG’s list of most active IP addresses from time to time and ban those that look like a shared link.",
+  "If you find your file shared online, read the stamp to identify the order, then disable that order’s downloads from the Orders screen."
+ ],
+ "native": "Shopify protects your checkout, not what happens to a file after delivery; that depends on the controls in your delivery app. Shopify has no built-in PDF stamping, and no platform can stop a buyer copying a file they’ve downloaded.",
+ "good_to_know": [
+  "Screenshots and screen recordings get around every system, streaming included, so aim to discourage casual sharing rather than stop a determined copier.",
+  "Overly strict limits create support work for honest buyers, who often re-download on a new device.",
+  "A clear licence on the product page (personal use, no redistribution) makes it easier to ask websites to take down copies you find.",
+  "PDF stamping and download limits are paid-plan features."
+ ],
+ "example": "Margin Notes sells a printable budget-planner pack and a short video course on using it. Each PDF carries a small “Licensed to {customer-name}” stamp and allows five downloads, while the videos are set to streaming only, so there’s no video file to forward.",
+ "faqs": [
+  [
+   "Is there DRM for Shopify digital products?",
+   "BIG doesn’t offer DRM and doesn’t claim to make files uncopyable. It relies on deterrents that keep files easy to use for honest buyers: stamps, limits, IP bans and streaming."
+  ],
+  [
+   "Does streaming-only stop sharing?",
+   "It removes the download option, and with the secure-link option streamed files play from signed, temporary addresses, so there’s no download link to pass around. It can’t stop someone recording their screen."
+  ],
+  [
+   "Should I password-protect my PDFs instead?",
+   "Not if you want stamping: BIG needs an unprotected PDF to write on. A password also travels easily with the file it protects."
+  ]
+ ],
+ "feature": "/shopify-pdf-watermark",
+ "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+ "related": [
+  "can-you-watermark-pdfs-on-shopify",
+  "can-you-limit-downloads-on-shopify",
+  "can-you-block-ip-addresses-on-shopify-downloads",
+  "can-you-stream-videos-on-shopify-without-downloads"
+ ]
+}

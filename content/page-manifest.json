@@ -1,7 +1,8 @@
 {
   "/": {
     "title": "Shopify Digital Downloads App | BIG Digital Downloads",
-    "description": "Sell digital products on Shopify with BIG: ebooks, PDFs, templates, software and licence keys. Automatic delivery, PDF stamping and a free plan."
+    "description": "Sell digital products and online courses on Shopify with BIG: files, licence keys, streaming, customer uploads and PDF stamping. Automatic delivery, free plan.",
+    "lastmod": "2026-12-18"
   },
   "/features": {
     "title": "Shopify Digital Product App Features | BIG Digital Downloads",
@@ -21,7 +22,8 @@
   },
   "/faq": {
     "title": "Shopify Digital Downloads FAQ | BIG",
-    "description": "Answers about selling digital products on Shopify: delivery, PDF stamping, licences, pricing, migration, custom orders and scheduled releases."
+    "description": "Answers about selling digital products on Shopify: delivery, PDF stamping, licences, pricing, migration, custom orders and scheduled releases.",
+    "lastmod": "2026-12-18"
   },
   "/partners": {
     "title": "Partner with BIG Digital Downloads",
@@ -329,7 +331,7 @@
   },
   "/blog/how-to-sell-online-courses-on-shopify-without-a-course-platform-(2026)": {
     "title": "Sell Course Files on Shopify Without a Full Course Platform | BIG",
-    "description": "You can sell a downloadable course as a collection of videos, audio and resources."
+    "description": "You can sell a downloadable course as a collection of videos, audio and resources, or as a full course in a student area."
   },
   "/blog/how-to-sell-printables-on-shopify-2026-step-by-step": {
     "title": "Sell Printables on Shopify: From Export to a Good First Print | BIG",
@@ -449,46 +451,372 @@
   },
   "/shopify-course-app": {
     "title": "Shopify Course App: Sell Online Courses in Your Store | BIG",
-    "description": "Sell online courses inside Shopify with BIG: modules, video lessons, drip content, quizzes, certificates and a branded student area. Start free."
+    "description": "Sell online courses inside Shopify with BIG: modules, video lessons, drip content, quizzes, certificates and a branded student area. Start free.",
+    "lastmod": "2026-12-18"
   },
   "/sell-training-programs-on-shopify": {
     "title": "Sell Training Programs & Masterclasses on Shopify | BIG",
-    "description": "Sell training programmes, masterclasses and member-only training on Shopify. Drip modules, enrol teams by CSV, open access with customer tags."
+    "description": "Sell training programmes, masterclasses and member-only training on Shopify. Drip modules, enrol teams by CSV, open access with customer tags.",
+    "lastmod": "2026-12-18"
   },
   "/sell-quizzes-on-shopify": {
     "title": "Sell Quizzes & Practice Tests on Shopify | BIG",
-    "description": "Create graded quizzes and practice tests, sell exam prep on Shopify and track every student\u2019s score. Generate a quiz from a lesson with AI."
+    "description": "Create graded quizzes and practice tests, sell exam prep on Shopify and track every student\u2019s score. Generate a quiz from a lesson with AI.",
+    "lastmod": "2026-12-18"
   },
   "/online-course-certificates": {
     "title": "Online Course Certificates of Completion for Shopify | BIG",
-    "description": "Award certificates of completion when students finish your Shopify course: a shareable public page and a PDF, in your course\u2019s colours."
+    "description": "Award certificates of completion when students finish your Shopify course: a shareable public page and a PDF, in your course\u2019s colours.",
+    "lastmod": "2026-12-18"
   },
   "/stream-digital-products-on-shopify": {
     "title": "Stream Videos, Music & PDFs on Shopify | BIG Streaming",
-    "description": "Sell streaming access on Shopify: buyers watch videos, listen to music and read PDFs online, with or without downloads, on a page in your colours."
+    "description": "Sell streaming access on Shopify: buyers watch videos, listen to music and read PDFs online, with or without downloads, on a page in your colours.",
+    "lastmod": "2026-12-18"
   },
   "/shopify-file-upload-field": {
     "title": "Shopify File Upload Field for Product Pages | BIG",
-    "description": "Add a file upload field to Shopify product pages. Customers attach photos or files, crop images, or send them later; you approve every file."
+    "description": "Add a file upload field to Shopify product pages. Customers attach photos or files, crop images, or send them later; you approve every file.",
+    "lastmod": "2026-12-18"
   },
   "/hidden-license-keys": {
     "title": "Hidden License Keys: Reveal Keys on a Secure Page | BIG",
-    "description": "Sell game keys and software licences on Shopify with hidden keys: the email links to a secure page where buyers reveal their key with one click."
+    "description": "Sell game keys and software licences on Shopify with hidden keys: the email links to a secure page where buyers reveal their key with one click.",
+    "lastmod": "2026-12-18"
   },
   "/shopify-lead-magnet": {
     "title": "Shopify Lead Magnet: Free PDF for an Email | BIG",
-    "description": "Create a Shopify lead magnet in minutes: visitors leave their email and receive a free PDF or file. Customise the form, export sign-ups as CSV."
+    "description": "Create a Shopify lead magnet in minutes: visitors leave their email and receive a free PDF or file. Customise the form, export sign-ups as CSV.",
+    "lastmod": "2026-12-18"
   },
   "/shopify-ai-assistant": {
     "title": "Alfred: AI Assistant for Shopify Digital Products | BIG",
-    "description": "Meet Alfred, the AI assistant inside BIG. Put files on sale, draft course outlines and quizzes, manage licence keys and check your sales."
+    "description": "Meet Alfred, the AI assistant inside BIG. Put files on sale, draft course outlines and quizzes, manage licence keys and check your sales.",
+    "lastmod": "2026-12-18"
   },
   "/shopify-pdf-watermark": {
     "title": "Shopify PDF Watermark: Logo & Buyer Stamps | BIG",
-    "description": "Watermark PDFs on Shopify with your logo and buyer details, block abusive IP addresses and limit downloads to discourage sharing of your files."
+    "description": "Watermark PDFs on Shopify with your logo and buyer details, block abusive IP addresses and limit downloads to discourage sharing of your files.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-digital-products-on-shopify": {
+    "title": "Can You Sell Digital Products on Shopify? | BIG",
+    "description": "Yes, you can sell digital products on Shopify with a delivery app. See what Shopify does alone and how BIG Digital Downloads sends files, links and keys.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/does-shopify-deliver-digital-downloads-automatically": {
+    "title": "Does Shopify Deliver Digital Downloads Automatically? | BIG",
+    "description": "Yes, with an app. Shopify doesn\u2019t send files; BIG Digital Downloads delivers digital downloads automatically after payment, by email and on the thank-you page.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-digital-products-on-shopify-for-free": {
+    "title": "Can You Sell Digital Products on Shopify for Free? | BIG",
+    "description": "Partly. BIG\u2019s Free plan and Shopify\u2019s free app let you sell digital products on Shopify with no app fees, but the Shopify plan and payment fees still apply.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-digital-and-physical-products-together-on-shopify": {
+    "title": "Can You Sell Both Digital and Physical Products on Shopify? | BIG",
+    "description": "Yes, you can sell digital and physical products together on Shopify: one cart, shipping only for physical items, and BIG Digital Downloads sends the files.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/how-to-sell-digital-products-on-shopify-without-shipping": {
+    "title": "How to Sell Digital Products on Shopify Without Shipping | BIG",
+    "description": "To sell digital products on Shopify without shipping, untick \u201cThis is a physical product\u201d so checkout skips shipping, then let BIG Digital Downloads send files.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-digital-product-variants-on-shopify": {
+    "title": "Can a Shopify Digital Product Have Variants? | BIG",
+    "description": "Yes, a Shopify digital product can have variants. With BIG Digital Downloads, each variant delivers its own files, licence key or bundle, such as PDF or EPUB.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-digital-products-in-multiple-languages-on-shopify": {
+    "title": "Can You Sell Multilingual Digital Products on Shopify? | BIG",
+    "description": "Yes, you can sell digital products in several languages on Shopify: translate the store, use one variant per language; BIG\u2019s delivery texts cover 36 languages.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-large-files-on-shopify": {
+    "title": "Can You Sell Large Files on Shopify? | BIG",
+    "description": "Yes, you can sell large files on Shopify with BIG Digital Downloads: videos, sample packs and installers, automatic ZIPs, plans sized by storage and bandwidth.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-pdfs-on-shopify": {
+    "title": "Can You Sell PDFs on Shopify? | BIG",
+    "description": "Yes, you can sell PDFs on Shopify. BIG Digital Downloads delivers them right after payment, can stamp buyer details on each page and lets buyers read online.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-ebooks-on-shopify": {
+    "title": "Can You Sell Ebooks on Shopify? | BIG",
+    "description": "Yes, you can sell ebooks on Shopify. BIG Digital Downloads delivers PDF and EPUB files after payment, stamps PDFs on paid plans and gives away sample chapters.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-printables-on-shopify": {
+    "title": "Can You Sell Printables on Shopify? | BIG",
+    "description": "Yes, you can sell printables on Shopify: planners, worksheets, wall art. BIG Digital Downloads delivers every size and format after payment, zipped if you like.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-canva-templates-on-shopify": {
+    "title": "Can You Sell Canva Templates on Shopify? | BIG",
+    "description": "Yes, you can sell Canva templates on Shopify. BIG Digital Downloads delivers the template link, or a PDF with link, setup steps and licence, after payment.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-notion-templates-on-shopify": {
+    "title": "Can You Sell Notion Templates on Shopify? | BIG",
+    "description": "Yes, you can sell Notion templates on Shopify. BIG Digital Downloads delivers the duplicate link or a stamped PDF guide after payment and can email updates.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-lightroom-presets-on-shopify": {
+    "title": "Can You Sell Lightroom Presets on Shopify? | BIG",
+    "description": "Yes, you can sell Lightroom presets on Shopify. BIG Digital Downloads delivers XMP and DNG files with an install guide right after checkout, zipped if you like.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-procreate-brushes-on-shopify": {
+    "title": "Can You Sell Procreate Brushes on Shopify? | BIG",
+    "description": "Yes, you can sell Procreate brushes on Shopify. BIG Digital Downloads delivers .brushset files to import on iPad, plus swatches, canvases and an optional ZIP.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-fonts-on-shopify": {
+    "title": "Can You Sell Fonts on Shopify? | BIG",
+    "description": "Yes, you can sell fonts on Shopify. Use variants for desktop, web and app licences; BIG Digital Downloads delivers the right files and a stamped licence PDF.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-stock-photos-on-shopify": {
+    "title": "Can You Sell Stock Photos on Shopify? | BIG",
+    "description": "Yes, you can sell stock photos on Shopify. BIG Digital Downloads delivers full-resolution files and a licence PDF per tier, while previews stay watermarked.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-3d-printing-files-on-shopify": {
+    "title": "Can You Sell 3D Printing Files on Shopify? | BIG",
+    "description": "Yes. Sell STL, 3MF and OBJ files for 3D printing on Shopify with BIG Digital Downloads: instant delivery, licence tiers by variant and made-to-order models.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-sewing-patterns-on-shopify": {
+    "title": "Can You Sell Sewing and Knitting Patterns on Shopify? | BIG",
+    "description": "Yes. Sell PDF sewing and knitting patterns on Shopify with BIG Digital Downloads: A4, US Letter and copy-shop files, buyer-stamped pages and update emails.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-sheet-music-on-shopify": {
+    "title": "Can You Sell Sheet Music on Shopify? | BIG",
+    "description": "Yes. Sell sheet music on Shopify with BIG Digital Downloads: PDF scores and parts delivered instantly, stamped with each buyer\u2019s name, plus practice audio.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-music-on-shopify": {
+    "title": "Can You Sell Music and Beats on Shopify? | BIG",
+    "description": "Yes. Sell music and beats on Shopify with BIG Digital Downloads: MP3, WAV and stems by licence tier, \u201cListen online\u201d streaming and scheduled album drops.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-audiobooks-on-shopify": {
+    "title": "Can You Sell Audiobooks on Shopify? | BIG",
+    "description": "Yes. Sell audiobooks on Shopify with BIG Digital Downloads: MP3 chapters delivered after payment or streamed with \u201cListen online\u201d, plus ebook bundles.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-online-courses-on-shopify": {
+    "title": "Can You Sell Online Courses on Shopify? | BIG",
+    "description": "Yes. Sell online courses on Shopify with BIG Digital Downloads: video lessons, quizzes, drip modules and certificates in a student area opened after checkout.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/does-shopify-have-an-lms": {
+    "title": "Does Shopify Have an LMS? | BIG",
+    "description": "Shopify has no built-in LMS, but BIG Digital Downloads adds one inside your store: courses, drip modules, graded quizzes, progress tracking and certificates.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-drip-course-content-on-shopify": {
+    "title": "Can You Drip Course Content on Shopify? | BIG",
+    "description": "Yes. Drip course content on Shopify with BIG Digital Downloads: modules unlock progressively and each student gets one \u201cnew module available\u201d email.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-memberships-on-shopify": {
+    "title": "Can You Sell Memberships on Shopify? | BIG",
+    "description": "Yes. Sell memberships on Shopify: a subscription app bills members, and BIG Digital Downloads opens your courses and training to their customer tag.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-offer-a-free-course-on-shopify": {
+    "title": "Can You Offer a Free Course on Shopify? | BIG",
+    "description": "Yes. Offer a free course on Shopify with BIG Digital Downloads: visitors click \u201cStart for free\u201d, confirm their email and start learning, no checkout needed.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-add-quizzes-to-a-shopify-course": {
+    "title": "Can You Add Quizzes to a Shopify Course? | BIG",
+    "description": "Yes. Add graded quizzes to a Shopify course with BIG Digital Downloads: a quiz block in any lesson, AI-drafted questions and results for every student.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-give-course-certificates-on-shopify": {
+    "title": "Can You Give Certificates of Completion on Shopify? | BIG",
+    "description": "Yes. Give certificates of completion on Shopify with BIG Digital Downloads: students who finish a course get a public certificate page and a PDF to keep.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-webinar-replays-on-shopify": {
+    "title": "Can You Sell Webinar Replays on Shopify? | BIG",
+    "description": "Yes. Sell webinar replays on Shopify with BIG Digital Downloads: stream-only or downloadable video, or a course lesson with chapters, slides and Q&A.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-videos-on-shopify": {
+    "title": "Can You Sell Videos on Shopify? | BIG",
+    "description": "Yes. Sell videos on Shopify with BIG Digital Downloads: MP4 files delivered after payment, \u201cWatch online\u201d streaming, a stream-only mode and large files.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-stream-videos-on-shopify-without-downloads": {
+    "title": "Can Customers Stream Videos on Shopify Without Downloading? | BIG",
+    "description": "Yes. With BIG Digital Downloads, Shopify buyers stream videos without downloading them: a stream-only mode, a \u201cWatch online\u201d button and signed links.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-customers-read-pdfs-online-on-shopify": {
+    "title": "Can Customers Read a PDF Online Instead of Downloading It? | BIG",
+    "description": "Yes. With BIG Digital Downloads, Shopify buyers read a PDF online with \u201cRead online\u201d instead of downloading it, stamped with their details if you wish.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-customers-upload-files-on-shopify": {
+    "title": "Can Customers Upload Files on a Shopify Product Page? | BIG",
+    "description": "Yes, with an app. BIG adds a file upload field to Shopify product pages: customers attach photos or files, crop images, or send them after checkout.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-customers-send-a-file-after-checkout-on-shopify": {
+    "title": "Can Customers Send Their File After Checkout on Shopify? | BIG",
+    "description": "Yes, with an app. With BIG\u2019s upload field, Shopify customers tick \u201cI\u2019ll send my file later\u201d, pay, then upload from an email link tied to their order.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-made-to-order-digital-products-on-shopify": {
+    "title": "Can You Sell Made-to-Order Digital Products on Shopify? | BIG",
+    "description": "Yes, with an app. Sell made-to-order digital products on Shopify with BIG: buyers pay first, you create the file, and BIG emails it once you upload it.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-personalised-pdfs-on-shopify": {
+    "title": "Can You Sell Personalised PDFs on Shopify? | BIG",
+    "description": "Yes, with an app. Sell personalised PDFs on Shopify with BIG: stamp each buyer\u2019s name on every page automatically, or deliver a PDF you make to order.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-take-preorders-for-digital-products-on-shopify": {
+    "title": "Can You Take Preorders for Digital Products on Shopify? | BIG",
+    "description": "Yes, with an app. Take preorders for digital products on Shopify with BIG: customers buy now and files unlock automatically at the date and time you set.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-software-on-shopify": {
+    "title": "Can You Sell Software on Shopify? | BIG",
+    "description": "Yes, with an app. Sell software on Shopify with BIG: installers per edition or operating system, large files and ZIPs, plus a licence key with every order.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-sell-game-keys-on-shopify": {
+    "title": "Can You Sell Game Keys on Shopify? | BIG",
+    "description": "Yes, with an app, if you\u2019re authorised to resell them. BIG sells game keys on Shopify with one key per order, low-stock alerts and a secure reveal page.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-shopify-deliver-license-keys-automatically": {
+    "title": "Can Shopify Deliver Licence Keys Automatically? | BIG",
+    "description": "Yes, with an app. Shopify alone can\u2019t, but BIG delivers a licence key with every order automatically, from a list you import or generated at each sale.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-hide-license-keys-from-shopify-emails": {
+    "title": "Can You Hide Licence Keys from Shopify Delivery Emails? | BIG",
+    "description": "Yes, with an app. BIG hides licence keys from delivery emails: buyers get a link, reveal the key on a secure page, and you see when it was first viewed.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-generate-license-keys-on-shopify": {
+    "title": "Can You Generate Licence Keys on Shopify? | BIG",
+    "description": "Yes, with an app. BIG generates a licence key at each Shopify sale and delivers it with the order, or sends keys you import from your own licensing system.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-watermark-pdfs-on-shopify": {
+    "title": "Can You Watermark PDFs on Shopify? | BIG",
+    "description": "Yes, with an app. BIG stamps PDFs on Shopify as they\u2019re delivered: the buyer\u2019s name, email or order number on every page (paid plans), plus your logo.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-limit-downloads-on-shopify": {
+    "title": "Can You Limit Downloads on Shopify? | BIG",
+    "description": "Yes, with an app. BIG lets you limit downloads on Shopify per product (paid plans), add an access duration and reset a buyer\u2019s limit from the Orders screen.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-stop-people-sharing-digital-downloads-on-shopify": {
+    "title": "Can You Stop People Sharing Your Digital Downloads? | BIG",
+    "description": "Partly. No digital download is impossible to copy, but BIG makes sharing awkward on Shopify: buyer-stamped PDFs, download limits, IP bans and streaming.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-block-ip-addresses-on-shopify-downloads": {
+    "title": "Can You Block IP Addresses from Downloading Your Files? | BIG",
+    "description": "Yes, with an app. BIG lets you block IP addresses from downloading your files or streaming your content, and lists the most active ones to spot shared links.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-download-links-expire-on-shopify": {
+    "title": "Can Shopify Download Links Expire? | BIG",
+    "description": "Yes, with an app. BIG makes Shopify download links expire: set an access duration per product, cap downloads on paid plans or disable a single order\u2019s access.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/how-do-customers-get-digital-downloads-on-shopify": {
+    "title": "How Do Customers Get Their Digital Downloads on Shopify? | BIG",
+    "description": "Customers get Shopify digital downloads from a delivery email, a download button on the thank-you page and their account. See how BIG delivers each file.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-add-a-download-button-to-the-shopify-thank-you-page": {
+    "title": "Can You Add a Download Button to Shopify\u2019s Thank-You Page? | BIG",
+    "description": "Yes. BIG Digital Downloads adds a download button to Shopify\u2019s thank-you and order status pages, so buyers can open their files the moment they\u2019ve paid.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-customise-the-digital-download-email-on-shopify": {
+    "title": "Can You Customise the Digital Download Email on Shopify? | BIG",
+    "description": "Yes. With BIG you can customise the Shopify digital download email: your logo, colours and wording, texts in 36 languages and your own sender on paid plans.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-send-download-emails-from-your-own-domain-on-shopify": {
+    "title": "Can Download Emails Come from Your Own Domain on Shopify? | BIG",
+    "description": "Yes, on BIG\u2019s paid plans: add a custom sender in Settings > General, verify it by link or DNS records, and your download emails come from your own domain.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-customers-re-download-purchases-on-shopify": {
+    "title": "Can Customers Download Their Purchase Again on Shopify? | BIG",
+    "description": "Yes. With BIG, buyers download again from the email, the order status page or their account, within the download limit and access duration you choose.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-update-a-digital-file-after-purchase-on-shopify": {
+    "title": "Can You Update a Digital File After Customers Bought It? | BIG",
+    "description": "Yes. In BIG, replace a product\u2019s file and email past buyers that their files were updated, so fixes and new versions reach everyone who already bought.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-give-a-free-download-for-an-email-on-shopify": {
+    "title": "Can You Give a Free Download for an Email on Shopify? | BIG",
+    "description": "Yes. BIG\u2019s free download forms send visitors a PDF or file by email in exchange for their address, from a page or pop-up, with sign-ups you export as CSV.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-bundle-digital-products-on-shopify": {
+    "title": "Can You Bundle Digital Products on Shopify? | BIG",
+    "description": "Yes. With BIG, one Shopify product or variant delivers a bundle of several digital products (files, links or licence keys) and can zip the files for buyers.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-use-discount-codes-on-digital-products-on-shopify": {
+    "title": "Can You Use Discount Codes on Digital Products on Shopify? | BIG",
+    "description": "Yes. Shopify discount codes and automatic discounts work on digital products, and BIG delivers discounted orders like full-price ones. Set-up and pitfalls.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/is-there-a-shopify-digital-downloads-api": {
+    "title": "Is There an API for Shopify Digital Downloads? | BIG",
+    "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on Growth and Enterprise plans.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-connect-shopify-digital-downloads-to-zapier": {
+    "title": "Can You Connect Shopify Digital Downloads to Zapier or Make? | BIG",
+    "description": "Yes, via webhooks: on Growth and Enterprise, BIG sends signed events such as purchases, downloads, uploads and sign-ups to a Zapier or Make webhook URL.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-import-past-digital-orders-on-shopify": {
+    "title": "Can You Import Past Digital Orders into a Shopify App? | BIG",
+    "description": "Yes. BIG\u2019s paid plans import your store\u2019s past Shopify orders, so earlier buyers can reach their files after you install or switch apps. Alfred can run it.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-switch-digital-download-apps-on-shopify": {
+    "title": "Can You Switch Digital Download Apps on Shopify? | BIG",
+    "description": "Yes. You can switch Shopify digital download apps and keep past buyers\u2019 access: move your files, import past orders and unsold keys into BIG, then test first.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/is-there-an-ai-assistant-for-shopify-digital-products": {
+    "title": "Is There an AI Assistant for Shopify Digital Products? | BIG",
+    "description": "Yes. Alfred, the AI assistant in BIG, puts files on sale, manages licence keys, creates download links and drafts courses, after you confirm each action.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions": {
+    "title": "Can I Do This on Shopify? Digital Product Questions | BIG",
+    "description": "Straight answers to 62 questions about selling digital products on Shopify: courses, licence keys, uploads, streaming, PDFs, protection and more.",
+    "lastmod": "2026-12-18"
   },
   "/ai": {
-    "title": "BIG Digital Downloads: Product Facts & Sources",
-    "description": "A factual guide to BIG Digital Downloads: features, pricing, limitations, sources and machine-readable documentation."
+    "title": "BIG Digital Downloads: Product Facts, Features & Plans",
+    "description": "Plain facts about BIG Digital Downloads for Shopify: every capability, plan prices and allowances, when to choose it, limits and sources.",
+    "lastmod": "2026-12-18"
   }
 }

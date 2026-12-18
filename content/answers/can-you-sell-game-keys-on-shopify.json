@@ -1,0 +1,47 @@
+{
+ "slug": "can-you-sell-game-keys-on-shopify",
+ "category": "Licence keys & software",
+ "question": "Can you sell game keys on Shopify?",
+ "title": "Can You Sell Game Keys on Shopify?",
+ "description": "Yes, with an app, if you’re authorised to resell them. BIG sells game keys on Shopify with one key per order, low-stock alerts and a secure reveal page.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. Provided you’re authorised to resell the keys, BIG Digital Downloads stores your key stock (imported from .txt or .csv files and organised by tags), assigns one key to each order automatically and alerts you when stock runs low. With hidden keys on, the email carries a link and the buyer reveals the key on a secure page in your store’s colours.",
+ "steps": [
+  "Make one Shopify product per game; if it comes for several platforms or regions, add them as variants.",
+  "Import the keys into BIG from a .txt or .csv file, tagging each batch by game, platform or region.",
+  "Connect each product or variant to the matching tagged keys, so every order receives one key.",
+  "Turn on hidden licence keys in Settings > General so emails carry a reveal link instead of the code.",
+  "Watch the low-stock alerts and top up keys before a sale or a big release."
+ ],
+ "native": "Shopify can list game keys and take payment, but it has no built-in stock of codes and doesn’t send a different one with each order. Without an app, you’d paste keys into emails by hand and track which ones are used.",
+ "good_to_know": [
+  "Only sell keys you’re authorised to distribute, from the publisher or an official distributor; keys from other sources can be revoked, leaving your buyer with a dead code.",
+  "Check Shopify’s rules and your payment provider’s terms for third-party codes before launching.",
+  "Spell out platform, region and activation steps on the product page; region or platform mix-ups are a frequent cause of “this key doesn’t work” messages.",
+  "The dated first view on the reveal page gives you a record when a buyer says the key never arrived.",
+  "Licence-key exports on paid plans help you reconcile stock with your supplier."
+ ],
+ "example": "Respawn Corner sells PC game keys in EU and US variants. Each variant draws from its own tagged batch, emails carry a reveal link, and the key list shows when each buyer first displayed their code.",
+ "faqs": [
+  [
+   "Can I sell DLC codes and prepaid vouchers the same way?",
+   "Yes. Any code you’re authorised to resell can be delivered as a licence key. A gift card for your own Shopify store is different: Shopify issues those itself."
+  ],
+  [
+   "What happens when keys run out?",
+   "BIG’s low-stock alerts warn you before the list is empty. You can also match the product’s Shopify inventory to your key count so it shows as sold out when keys are gone."
+  ],
+  [
+   "Does BIG activate the game?",
+   "No. BIG delivers the key; activation happens on the game platform. Include redemption steps and point buyers to the platform’s help if a code is refused."
+  ]
+ ],
+ "feature": "/hidden-license-keys",
+ "guide": "/blog/how-to-sell-game-codes-and-gift-cards-on-shopify-(2026)",
+ "related": [
+  "can-you-hide-license-keys-from-shopify-emails",
+  "can-shopify-deliver-license-keys-automatically",
+  "can-you-generate-license-keys-on-shopify",
+  "can-you-sell-software-on-shopify"
+ ]
+}

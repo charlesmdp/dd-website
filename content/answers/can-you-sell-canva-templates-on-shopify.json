@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-canva-templates-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell Canva templates on Shopify?",
+  "title": "Can You Sell Canva Templates on Shopify?",
+  "description": "Yes, you can sell Canva templates on Shopify. BIG Digital Downloads delivers the template link, or a PDF with link, setup steps and licence, after payment.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. A Canva template is sold as a link, not a file, so an app has to deliver that link after payment. BIG Digital Downloads sends the template link automatically, on its own or inside a PDF with setup steps and your licence. Buyers open the link in their own Canva account, which creates their own copy to edit while your original stays untouched.",
+  "steps": [
+    "In Canva, create a template link for the design rather than sharing edit access, so buyers copy it and never touch your original.",
+    "Make a one-page delivery PDF with the link, setup steps and licence; BIG’s free Canva template delivery PDF tool builds one quickly.",
+    "Create the Shopify product with previews of every page, the formats included and whether Canva Pro is needed.",
+    "In BIG, attach the PDF or add the template as an access link, then place a test order.",
+    "On a paid plan, stamp the delivery PDF with the buyer’s email so a forwarded copy points back to its order."
+  ],
+  "native": "Shopify can sell the template as a non-physical product, but it has no built-in way to send a link after payment. The free Shopify Digital Products app can deliver links and files, which covers a basic template shop.",
+  "good_to_know": [
+    "A template link can be forwarded like any link; a stamped PDF discourages sharing but can’t prevent it.",
+    "Check Canva’s content licence for the photos, graphics and fonts inside your template before you sell it.",
+    "If a template uses Pro elements, buyers on a free Canva account may not be able to use them freely, so say so or stick to free elements.",
+    "Publishing a new version under a new link? Replace the delivery PDF in BIG and email past buyers that it’s been updated."
+  ],
+  "example": "Petal Post Studio sells a 30-post Instagram kit for florists. Buyers receive a PDF with the Canva template link, a link to a short setup video and a commercial-use licence, stamped with their order number.",
+  "faqs": [
+    [
+      "Do buyers need a Canva account?",
+      "Yes. They open the template link in their own Canva account; a free account works for templates built with free elements."
+    ],
+    [
+      "Can I deliver several templates in one purchase?",
+      "Yes. List several links in the delivery PDF, or let one variant deliver a bundle of digital products."
+    ]
+  ],
+  "feature": "/sell-canva-templates-on-shopify",
+  "guide": "/blog/how-to-sell-canva-templates-on-shopify-2026-step-by-step",
+  "related": [
+    "can-you-sell-notion-templates-on-shopify",
+    "can-you-sell-printables-on-shopify",
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-bundle-digital-products-on-shopify"
+  ]
+}

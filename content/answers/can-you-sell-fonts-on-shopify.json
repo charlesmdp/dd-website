@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-fonts-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell fonts on Shopify?",
+  "title": "Can You Sell Fonts on Shopify?",
+  "description": "Yes, you can sell fonts on Shopify. Use variants for desktop, web and app licences; BIG Digital Downloads delivers the right files and a stamped licence PDF.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Fonts are usually sold with licence tiers, so each Shopify variant should deliver the right package: OTF and TTF files for a desktop licence, WOFF2 web fonts for a web licence. BIG Digital Downloads delivers a different digital product per variant, zips multi-weight families and can stamp the licence PDF with the buyer’s name and order number on paid plans.",
+  "steps": [
+    "Decide your licence tiers, such as Desktop, Web and App, and write each as a short PDF.",
+    "Create the font product in Shopify with a Licence option and one variant per tier, each with its own price.",
+    "In BIG, give each variant its own digital product: the right font files plus the matching licence PDF.",
+    "On a paid plan, turn on PDF stamping so every licence PDF names the buyer and the order, a handy proof of licence.",
+    "Offer a free demo weight or specimen through a free download form so designers can test before buying."
+  ],
+  "native": "Shopify’s variants handle licence tiers and prices natively, but Shopify doesn’t deliver font files on its own. The free Shopify Digital Products app can attach files to each variant; buyer-stamped licence PDFs need a dedicated app such as BIG.",
+  "good_to_know": [
+    "If your typeface is based on an open-source font, read its licence first: the SIL Open Font License, for example, doesn’t allow the font to be sold by itself.",
+    "Define desktop, web and app use in plain words (number of computers, websites, apps), and consider legal advice for large commercial licences.",
+    "If you sell self-hosted web licences, BIG delivers the WOFF2 files and the buyer installs them on their own site.",
+    "When you add weights, glyphs or language support, replace the files in BIG and email past buyers about the update."
+  ],
+  "example": "Brackenfield Type sells a serif family in three variants. Desktop delivers OTF and TTF files, Web delivers WOFF2 files, and Desktop + Web delivers both as a bundle, each with a licence PDF that names the buyer and the order number.",
+  "faqs": [
+    [
+      "Which font formats should I include?",
+      "OTF for desktop use, often with TTF for compatibility, and WOFF2 for websites. Variable fonts can come as an extra file in the same package."
+    ],
+    [
+      "Can I sell custom licences to agencies?",
+      "Yes. Sell a made-to-order product: the client pays, you prepare their licence and files, and BIG emails them once you upload the finished package."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+  "related": [
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-sell-procreate-brushes-on-shopify",
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-sell-made-to-order-digital-products-on-shopify"
+  ]
+}

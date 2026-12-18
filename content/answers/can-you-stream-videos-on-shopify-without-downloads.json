@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-stream-videos-on-shopify-without-downloads",
+  "category": "Video, audio & streaming",
+  "question": "Can customers stream videos on Shopify without downloading them?",
+  "title": "Can Customers Stream Videos on Shopify Without Downloading?",
+  "description": "Yes. With BIG Digital Downloads, Shopify buyers stream videos without downloading them: a stream-only mode, a “Watch online” button and signed links.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads has a “streaming only” setting per product: buyers press “Watch online” in the delivery email or on the thank-you page, and the video plays on a page in your store’s colours with no download link. Access durations, disabled access and blocked IP addresses still apply, and the secure-link option plays files from signed, temporary addresses.",
+  "steps": [
+    "Attach the video to the product in BIG, exactly as you would for a download.",
+    "In the product’s download options, choose “streaming only”.",
+    "Turn on the secure-link option so the video plays from signed, temporary addresses.",
+    "Optionally set an access duration, for example 90 days of viewing.",
+    "Place a test order and press “Watch online” from the email on a laptop and on a phone."
+  ],
+  "native": "Shopify can show a video on a product page for anyone to watch, and apps such as its free Digital Products app deliver files to download. There’s no built-in way to sell a video that buyers can watch but not download.",
+  "good_to_know": [
+    "Stream-only removes the easy download, not every way to copy: nothing can stop screen recording.",
+    "Streaming isn’t counted against the download limit, but it does count towards your plan’s monthly bandwidth.",
+    "Only video, music and PDF files stream; anything else in the product, like a ZIP of project files, still downloads.",
+    "If a link is being shared, the list of most active IP addresses helps you spot it, and blocked addresses can’t stream either."
+  ],
+  "example": "A yoga studio sells ‘Morning Flow’, twelve recorded classes, as stream-only with six months of access. Members press “Watch online” from their email, and when one link starts circulating, the studio blocks the addresses involved.",
+  "faqs": [
+    [
+      "Can I offer both a stream-only and a download version?",
+      "Yes. Sell two editions, such as “Watch online” and “Watch and download”, each with its own streaming setting, and price them differently."
+    ],
+    [
+      "How is this different from a video course?",
+      "Course videos play in the student area with chapters, subtitles, speed control, resume and progress tracking. Streaming products suit standalone videos; courses suit structured learning."
+    ],
+    [
+      "Does streaming work for audio and PDFs too?",
+      "Yes. Music plays track after track with “Listen online”, and PDFs open in the page with “Read online”, stamped if PDF stamping is on."
+    ]
+  ],
+  "feature": "/stream-digital-products-on-shopify",
+  "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+  "related": [
+    "can-you-sell-videos-on-shopify",
+    "can-customers-read-pdfs-online-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-you-block-ip-addresses-on-shopify-downloads"
+  ]
+}

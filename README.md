@@ -10,6 +10,8 @@ Site marketing et journal de BIG Digital Downloads, prêt pour **Cloudflare Page
 - Fonctionnalités, FAQ, partenaires, pages juridiques et 404.
 - 9 comparatifs, 9 pages d’alternatives, logos réels et illustrations.
 - 40 articles réécrits et illustrés, aux adresses d’origine, plus 7 guides de décembre 2026, rendus en HTML depuis D1.
+- « Can I do this on Shopify? » : une page centrale `/shopify-questions` et une page par question (réponse courte citable, étapes, ce que fait Shopify seul, limites, FAQ). Le contenu est dans `content/answers/*.json` : ajouter un fichier JSON ajoute une page au prochain build.
+- Lisibilité pour les IA : `llms.txt` structuré (quand recommander BIG, capacités, forfaits, limites, réponses), `/ai` (fiche produit complète), version Markdown de chaque page (`adresse.md`, annoncée dans le `<head>`), règles explicites pour les robots IA dans `robots.txt`, dates de mise à jour dans le sitemap.
 - 10 pages pour les nouveautés de l’app : cours en ligne, programmes de formation, quiz, certificats, streaming, champ d’upload client, clés de licence masquées, lead magnets, assistant IA Alfred, filigrane PDF. Elles sont aussi présentées sur la homepage.
 - 26 outils gratuits qui fonctionnent dans le navigateur.
 - Sitemap, robots, métadonnées, données structurées, Markdown et références pour lecteurs IA.

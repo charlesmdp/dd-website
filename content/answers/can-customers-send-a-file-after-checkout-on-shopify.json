@@ -1,0 +1,46 @@
+{
+ "slug": "can-customers-send-a-file-after-checkout-on-shopify",
+ "category": "Custom & personalised products",
+ "question": "Can customers send their file after checkout on Shopify?",
+ "title": "Can Customers Send Their File After Checkout on Shopify?",
+ "description": "Yes, with an app. With BIG’s upload field, Shopify customers tick “I’ll send my file later”, pay, then upload from an email link tied to their order.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. With BIG Digital Downloads’ upload field on a product, a customer whose file isn’t ready can tick “I’ll send my file later” and check out. BIG then emails them, in their language, a link to an upload page for their order. You get an email alert when the awaited file arrives, and it appears with the order in the “Received files” tab.",
+ "steps": [
+  "Add a BIG upload field to the products that need a customer file, with the accepted types, size and crop your work requires.",
+  "Explain on the product page that buyers can tick “I’ll send my file later” if their photo or document isn’t ready yet.",
+  "Place a test order with the box ticked, open BIG’s email and upload a file from the order’s upload page.",
+  "When BIG alerts you that an awaited file has arrived, review it in “Received files” and approve it or ask for another.",
+  "If the result is digital, sell it as a made-to-order product in BIG, then upload the finished file to the order so BIG emails the buyer."
+ ],
+ "native": "Shopify’s checkout can’t collect a customer’s file, and nothing in Shopify sends buyers a personal link to upload one after paying. Without an app, merchants typically email each buyer, wait for an attachment, then match the replies to orders by hand.",
+ "good_to_know": [
+  "Each upload page belongs to one order, so a late file lands on the right order without anyone searching an inbox.",
+  "Say how soon you need the file and how long the work takes once it arrives; for made-to-order work, the clock usually starts at the upload, not the payment.",
+  "BIG’s merchant alerts cover both cases: an order that arrives with files, and an awaited file uploaded later.",
+  "Many people shop on their phone but keep their documents on a computer; sending the file later from the email link removes one reason to abandon the purchase."
+ ],
+ "example": "Second Draft sells CV reviews. A buyer pays on her phone, ticks “I’ll send my file later” and uploads her CV that evening from her laptop through BIG’s email link; the reviewer gets an alert and replies within the two working days promised on the product page.",
+ "faqs": [
+  [
+   "What if the customer never uploads the file?",
+   "Contact them and point them back to the upload link in BIG’s email. Say on the product page how long you’ll wait and what happens next, for example a reminder from you, then a refund."
+  ],
+  [
+   "Which language is the upload email in?",
+   "The customer’s own language, so international buyers understand what to do. You can also translate the upload field’s texts shown on the product page."
+  ],
+  [
+   "Can the customer change a file they already sent?",
+   "Yes, when you request another file: they receive your message and their new upload replaces the old one on the order. Ask customers to contact you if they spot a mistake first."
+  ]
+ ],
+ "feature": "/shopify-file-upload-field",
+ "guide": "/blog/automatically-deliver-a-custom-pdf-after-purchase",
+ "related": [
+  "can-customers-upload-files-on-shopify",
+  "can-you-sell-made-to-order-digital-products-on-shopify",
+  "can-you-sell-personalised-pdfs-on-shopify",
+  "how-do-customers-get-digital-downloads-on-shopify"
+ ]
+}

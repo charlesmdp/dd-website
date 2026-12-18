@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-customise-the-digital-download-email-on-shopify",
+  "category": "Delivery & emails",
+  "question": "Can you customise the digital download email on Shopify?",
+  "title": "Can You Customise the Digital Download Email on Shopify?",
+  "description": "Yes. With BIG you can customise the Shopify digital download email: your logo, colours and wording, texts in 36 languages and your own sender on paid plans.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads lets you brand the delivery email with your logo, colours and your own texts, and applies the same look to the download pages buyers land on. Customer-facing texts are available in 36 languages, and on paid plans the email can come from your own sender address.",
+  "steps": [
+    "Add your logo and brand colours in BIG so the delivery email and download pages match your store.",
+    "Rewrite the email texts in your own words: what the buyer bought, how to open the files and where to get help.",
+    "Review the texts in each language you sell in; multilingual texts are part of the paid plans.",
+    "Set your own sender address in Settings > General > Custom sender on a paid plan, and verify it.",
+    "Place a test order and read the email on a phone and a computer before launch."
+  ],
+  "native": "Shopify lets you edit its own notification templates, such as the order confirmation, in its notification settings. The email that carries the files is sent by whichever app delivers them, so how much you can change depends on that app.",
+  "good_to_know": [
+    "Keep the email about the purchase: unrelated promotions make a delivery email look like marketing and harder for buyers to spot.",
+    "Your branding carries over to the download pages, so the page buyers reach after clicking looks like the email.",
+    "When you rewrite a text, check its version in every language you sell in, so buyers don’t get a mix of old and new wording.",
+    "Stuck on wording? BIG’s free delivery email generator drafts a subject and message with opening instructions and a support address."
+  ],
+  "example": "Fernhill Prints sells wall-art printables in English and German. Its delivery email carries the shop’s logo and sage-green colours, explains which file fits which frame size, and reaches German buyers in German.",
+  "faqs": [
+    [
+      "Can I write the email in my own words?",
+      "Yes. The texts in BIG’s delivery emails and download pages are yours to edit, so you can explain how to open the files, add licence terms or point to support."
+    ],
+    [
+      "Can course emails be customised too?",
+      "Yes. BIG’s course emails, such as welcome, sign-in link, new module and course completed, are written in your own words as well."
+    ],
+    [
+      "Can the email come from my own address?",
+      "Yes, on paid plans. Add a custom sender in Settings > General > Custom sender and verify it by a link or with DNS records."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/why-your-shopify-digital-download-emails-keep-going-to-spam-(and-how-to-fix-it)",
+  "related": [
+    "can-you-send-download-emails-from-your-own-domain-on-shopify",
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-you-sell-digital-products-in-multiple-languages-on-shopify",
+    "can-you-hide-license-keys-from-shopify-emails"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-sell-digital-products-on-shopify",
+  "category": "Digital product basics",
+  "question": "Can you sell digital products on Shopify?",
+  "title": "Can You Sell Digital Products on Shopify?",
+  "description": "Yes, you can sell digital products on Shopify with a delivery app. See what Shopify does alone and how BIG Digital Downloads sends files, links and keys.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify handles the product page, checkout, payments and tax settings, but it doesn’t attach a file to an order by itself. A delivery app does that: the free Shopify Digital Products app covers simple files and links, while BIG Digital Downloads delivers files instantly after payment and adds licence keys, made-to-order and scheduled releases, streaming, online courses and stamped PDFs.",
+  "steps": [
+    "Add BIG Digital Downloads to your store from the Shopify App Store, then create the product in Shopify with its price, description and images.",
+    "In the product’s Shipping section, untick “This is a physical product”, which removes the shipping step from checkout.",
+    "In BIG, attach what the buyer receives: files of any type, an access link such as a Notion page, or licence keys.",
+    "Choose standard mode for instant delivery, custom mode for made-to-order work, or scheduled mode for a release date.",
+    "Place a test order and check the delivery email, the download button on the thank-you page and the customer account page."
+  ],
+  "native": "Shopify can sell a non-physical product on its own: untick “This is a physical product” and checkout skips shipping. Sending the file needs an app; the free Shopify Digital Products app handles straightforward files and links, variants and customer-account access, which is enough for many simple shops.",
+  "good_to_know": [
+    "Start on BIG’s Free plan (250 MB of storage, 50 orders) to test the whole flow, and move to a paid plan when you need stamping, download limits or your own sender address.",
+    "Write a short licence for each product (personal or commercial use): buying a file doesn’t give the buyer your copyright.",
+    "Tax on digital goods varies by country, for example EU VAT on electronically supplied services; set it up in Shopify’s tax settings and confirm with a tax adviser.",
+    "Files, licence keys and courses can live in the same store and the same cart, so you don’t need a separate platform for each format."
+  ],
+  "example": "Studio Fern, an illustrator’s shop, sells a colouring book as an instant PDF, a Procreate brush set as a ZIP and a lettering course whose buyers start from the “Access my course” button after checkout. All three are ordinary Shopify products.",
+  "faqs": [
+    [
+      "Do I need Shopify’s Digital Products app if I use BIG?",
+      "No. BIG handles delivery itself; use one delivery app per product so buyers don’t receive two different emails."
+    ],
+    [
+      "What can I sell as a digital product?",
+      "Anything you can deliver as a file, a link, a key or a course: ebooks, printables, Canva and Notion templates, presets, music, video, software, fonts and online courses."
+    ],
+    [
+      "Can buyers download their files again later?",
+      "Yes. With BIG, files stay available from the delivery email, the order status page and the customer account, within any download limit or access duration you set."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026",
+  "related": [
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-you-sell-digital-products-on-shopify-for-free",
+    "how-to-sell-digital-products-on-shopify-without-shipping",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

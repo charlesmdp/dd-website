@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-procreate-brushes-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell Procreate brushes on Shopify?",
+  "title": "Can You Sell Procreate Brushes on Shopify?",
+  "description": "Yes, you can sell Procreate brushes on Shopify. BIG Digital Downloads delivers .brushset files to import on iPad, plus swatches, canvases and an optional ZIP.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Procreate brushes are .brush or .brushset files that buyers import on their iPad, and Shopify needs an app to hand them over after payment. BIG Digital Downloads delivers brush sets, colour swatches and canvas files instantly, several files per product or one automatic ZIP, and buyers can download them straight onto the iPad from the delivery email or their account.",
+  "steps": [
+    "Export each set as a .brushset file with a clear name, such as Gouache-Texture-Set-v1.",
+    "Add a stroke preview sheet and a short PDF explaining how to import the files through the iPad Files app.",
+    "Create the Shopify product with stroke previews, artwork made with the brushes and the Procreate version you tested.",
+    "In BIG, attach the .brushset files individually so iPad buyers can open them directly, plus an optional ZIP of everything.",
+    "Place a test order on an iPad and import the set from the delivery email before launch."
+  ],
+  "native": "Shopify has nothing iPad-specific: it sells the brush pack as a non-physical product and leaves delivery to an app. The free Shopify Digital Products app can send .brushset files for a simple shop.",
+  "good_to_know": [
+    "Name the app and version you tested, so buyers using other drawing apps don’t buy files they can’t open.",
+    "A common licence lets buyers sell art made with the brushes but not share or resell the brushes; state yours clearly.",
+    "Safari on iPad usually saves downloads to the Downloads folder in the Files app, so tell buyers where to look.",
+    "Brush sets are usually small, so the Free plan’s 250 MB goes a long way; canvases and texture packs take more space."
+  ],
+  "example": "Inkwell Atelier sells a gouache set with 24 brushes, a colour swatch file and three practice canvases. iPad buyers download the .brushset from the delivery email and open it in Procreate, while the full ZIP remains available from their account for backups.",
+  "faqs": [
+    [
+      "How do buyers install Procreate brushes?",
+      "On iPad, they download the .brushset file and tap it in the Files app or choose to open it in Procreate; the set then appears in the brush library."
+    ],
+    [
+      "Can I give a free brush to grow my list?",
+      "Yes. A BIG free download form sends one brush in exchange for an email address, and you can export the sign-ups as a CSV."
+    ]
+  ],
+  "feature": "/sell-digital-art-on-shopify",
+  "guide": "/blog/how-to-sell-art-online-from-digital-prints-to-licenses",
+  "related": [
+    "can-you-sell-lightroom-presets-on-shopify",
+    "can-you-sell-fonts-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

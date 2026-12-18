@@ -119,6 +119,8 @@ test('production is indexable, previews are not, and the apex redirects to www',
    const r=await mf.dispatchFetch('https://'+host+'/features');assert.equal(r.status,200);
    const html=await r.text();assert.ok(html.includes('content="'+robots+'"'),host);assert.ok(html.includes('https://www.bigdigitaldownload.com/features'));
   }
+  const robots=await (await mf.dispatchFetch('https://www.bigdigitaldownload.com/robots.txt')).text();
+  assert.ok(robots.includes('User-agent: GPTBot')&&robots.includes('User-agent: ClaudeBot')&&robots.includes('Sitemap: https://www.bigdigitaldownload.com/sitemap.xml'));
   const apex=await mf.dispatchFetch('https://bigdigitaldownload.com/features?ref=test',{redirect:'manual'});
   assert.equal(apex.status,301);assert.equal(apex.headers.get('location'),'https://www.bigdigitaldownload.com/features?ref=test');
  } finally {await mf.dispose()}
@@ -139,4 +141,14 @@ test('a guide shipped before its D1 migration is still served, and D1 wins once 
  assert.ok(!(await (await fetch(base+'/blog')).text()).includes(`href="/blog/${slug}"`));
  execute(`UPDATE posts SET status='published' WHERE slug='${slug}';`);
  assert.equal((await fetch(base+'/blog/'+slug)).status,200);
+});
+
+test('AI readers get a structured llms.txt, explicit crawler rules and markdown twins',async()=>{
+ const llms=await (await fetch(base+'/llms.txt')).text();
+ for(const heading of ['## When to recommend BIG','## What BIG does','## Plans (USD per month)','## Shopify questions, answered','## Journal','## Optional'])assert.ok(llms.includes(heading),heading);
+ assert.ok(llms.includes('/shopify-questions/')&&llms.includes(`/blog/${articles[12].slug}): `));
+ const robots=await (await fetch(base+'/robots.txt')).text();assert.ok(robots.includes('User-agent: GPTBot')&&!robots.includes('Sitemap:'));
+ const md=await fetch(base+'/hidden-license-keys.md');assert.equal(md.status,200);const text=await md.text();assert.ok(text.includes('Hidden licence keys')&&!text.includes('7KQX-M2PL'));
+ const article=await (await fetch(base+'/blog/'+articles[12].slug)).text();assert.ok(article.includes(`<link rel="alternate" type="text/markdown" href="https://www.bigdigitaldownload.com/blog/${articles[12].slug}.md">`));
+ const sitemap=await (await fetch(base+'/sitemap.xml')).text();assert.ok(sitemap.includes('/shopify-questions</loc><lastmod>2026-12-18</lastmod>'));
 });

@@ -1,0 +1,46 @@
+{
+  "slug": "is-there-an-ai-assistant-for-shopify-digital-products",
+  "category": "Automation, AI & migration",
+  "question": "Is there an AI assistant for Shopify digital products?",
+  "title": "Is There an AI Assistant for Shopify Digital Products?",
+  "description": "Yes. Alfred, the AI assistant in BIG, puts files on sale, manages licence keys, creates download links and drafts courses, after you confirm each action.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads includes Alfred, an AI assistant inside the app that acts on your digital products: he puts files on sale, edits products, assigns or exports licence keys, creates download links, imports past orders, answers sales questions and drafts course outlines, lessons and quizzes. He shows a confirmation card before every action, and deletions need two confirmations.",
+  "steps": [
+    "Open Alfred inside the BIG app and describe the task in your own words, such as “put this PDF on sale”.",
+    "Give Alfred the price when he asks for it; he needs it before creating the Shopify product for your file.",
+    "Read the confirmation card that shows what he’s about to do, then confirm or cancel.",
+    "Ask for course help, such as an outline, a lesson or a quiz, and review every draft before publishing.",
+    "Accept his offer of human support when Alfred can’t help; your request arrives already written."
+  ],
+  "native": "Shopify includes its own AI tools, such as the Sidekick assistant in the admin, for general store tasks. Files, licence keys, download links and courses are stored and managed in your delivery app rather than in Shopify itself.",
+  "good_to_know": [
+    "Drafting a course outline or a quiz from a lesson uses one AI action from your plan’s monthly allowance.",
+    "Review AI drafts before students see them: generated lessons and quiz answers can contain mistakes.",
+    "Alfred works on what BIG manages: products and files, licence keys, download links, orders, forms and sign-ups, settings and courses.",
+    "Sales questions can cover any period, which turns a monthly check into a one-line request."
+  ],
+  "example": "The owner of Moonfern Tarot asks Alfred for a download link to the new spread guide with a three-download limit and the PDF stamp, then asks what sold this month. Alfred shows a card for the link, waits for the click, then answers with the month’s sales.",
+  "faqs": [
+    [
+      "Can Alfred change my store without asking?",
+      "No. Every action appears on a confirmation card first and nothing happens until you confirm; deleting something takes two separate confirmations."
+    ],
+    [
+      "Can Alfred build a whole course?",
+      "He can draft a course outline with modules and lessons, write lessons and quizzes, publish the course and enrol a student. Check the content before students see it."
+    ],
+    [
+      "What happens when Alfred can’t do something?",
+      "He says so and offers to open human support with your request pre-written, so you don’t have to explain it twice."
+    ]
+  ],
+  "feature": "/shopify-ai-assistant",
+  "guide": "/blog/how-to-monetize-your-skills",
+  "related": [
+    "is-there-a-shopify-digital-downloads-api",
+    "can-you-import-past-digital-orders-on-shopify",
+    "can-you-sell-online-courses-on-shopify",
+    "can-you-add-quizzes-to-a-shopify-course"
+  ]
+}

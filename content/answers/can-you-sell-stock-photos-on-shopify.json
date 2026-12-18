@@ -1,0 +1,42 @@
+{
+  "slug": "can-you-sell-stock-photos-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell stock photos on Shopify?",
+  "title": "Can You Sell Stock Photos on Shopify?",
+  "description": "Yes, you can sell stock photos on Shopify. BIG Digital Downloads delivers full-resolution files and a licence PDF per tier, while previews stay watermarked.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify sells the licence and BIG Digital Downloads delivers the full-resolution files after payment, one photo or a whole collection per product, with automatic ZIPs for big sets. Use variants for licence tiers such as Standard and Extended, each with its own licence PDF, and keep watermarks on your product-page previews, not on the files buyers receive.",
+  "steps": [
+    "Prepare downsized, watermarked previews for the product page; BIG’s free image watermark maker and image resizer help.",
+    "Create a Licence option with variants such as Standard and Extended, and price each one.",
+    "In BIG, attach the full-resolution files and the matching licence PDF to each variant.",
+    "Leave BIG’s logo watermark for delivered images switched off, so buyers receive clean files.",
+    "Keep model and property releases with your originals, and say on the product page which photos have them."
+  ],
+  "native": "Shopify can sell photo licences with variants and show watermarked previews in the product gallery, but full-resolution files need a delivery app; for a simple setup, the free Shopify Digital Products app can send image files.",
+  "good_to_know": [
+    "Photos with recognisable people or private property usually need signed releases for commercial licences; without them, limit the licence to editorial use.",
+    "Collections get heavy: a 500 MB pack bought 200 times is roughly 100 GB of downloads, and BIG’s free bandwidth calculator runs the numbers for you.",
+    "Your licence should say where photos may be used, whether prints or merchandise are allowed, and that the files can’t be redistributed.",
+    "Selling exclusive rights to one image? Track inventory with a stock of one and remove the photo from the shop after the sale."
+  ],
+  "example": "Harbour Light Images sells a 40-photo Atlantic coast collection. The Standard variant delivers JPGs and a web-and-social licence; the Extended variant adds TIFFs and a print-and-merchandise licence, all zipped automatically by BIG.",
+  "faqs": [
+    [
+      "Can I sell single photos and collections in the same shop?",
+      "Yes. Make each photo its own product and each collection a bundle, or let one variant deliver several digital products at once."
+    ],
+    [
+      "Can clients order a custom shoot or edit?",
+      "Yes. Sell it as a made-to-order product: the client pays, you upload the finished photos later, and BIG emails them."
+    ]
+  ],
+  "feature": "/sell-digital-art-on-shopify",
+  "guide": "/blog/how-to-sell-art-online-from-digital-prints-to-licenses",
+  "related": [
+    "can-you-sell-lightroom-presets-on-shopify",
+    "can-you-sell-large-files-on-shopify",
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-bundle-digital-products-on-shopify"
+  ]
+}

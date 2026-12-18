@@ -1,0 +1,47 @@
+{
+  "slug": "how-do-customers-get-digital-downloads-on-shopify",
+  "category": "Delivery & emails",
+  "question": "How do customers get their digital downloads on Shopify?",
+  "title": "How Do Customers Get Their Digital Downloads on Shopify?",
+  "description": "Customers get Shopify digital downloads from a delivery email, a download button on the thank-you page and their account. See how BIG delivers each file.",
+  "verdict": "how",
+  "short_answer": "Through a delivery app: Shopify doesn’t send files on its own. With BIG Digital Downloads, buyers get their files in three places: a branded delivery email, a download button on the Shopify thank-you and order status pages, and their customer account page. Standard products arrive instantly after payment, custom ones when you upload the finished file, scheduled ones on their release date.",
+  "steps": [
+    "Install BIG Digital Downloads and attach your files, access links or licence keys to the Shopify product or variant.",
+    "Choose the product mode: standard for instant delivery, custom for files you finish after the order, or scheduled for a release date and time.",
+    "Untick “This is a physical product” in the product’s Shipping section so checkout doesn’t ask for shipping.",
+    "Decide whether video, music or PDF files should also open online, and pick the streaming option on the product.",
+    "Place a test order and check all three routes: the email, the thank-you page button and the customer account page."
+  ],
+  "native": "Shopify’s checkout takes the payment but doesn’t attach files to an order by itself. Its free Shopify Digital Products app covers straightforward files and links, with access from the customer account; licence keys, made-to-order files, scheduled releases, courses and streaming need a dedicated app.",
+  "good_to_know": [
+    "A custom (made-to-order) product is emailed when you upload the finished file, and a scheduled product unlocks at the date and time you set, so neither is an instant download.",
+    "Access links, such as a Canva or Notion template link, are delivered alongside files, so buyers receive them in the delivery email too.",
+    "Courses aren’t downloaded: the thank-you and order status pages show “Access my course”, which signs the buyer in without a password.",
+    "Licence keys appear in the email, or behind a link to a secure reveal page if you turn on hidden keys in Settings > General.",
+    "Paid plans include unlimited downloads, but storage and monthly bandwidth still apply: a 100 MB file downloaded 1,000 times is about 100 GB."
+  ],
+  "example": "Stillwater Yoga sells a 30-day PDF programme with a set of MP3 meditations. A buyer taps the download button on the thank-you page, finds the same links in the shop’s branded email, and months later downloads the audio again from their customer account page on a new phone.",
+  "faqs": [
+    [
+      "What if a customer says the email never arrived?",
+      "Check the address on the order, then resend the delivery email from BIG’s Orders screen. Meanwhile, the buyer can download from the order status page or their customer account page."
+    ],
+    [
+      "Can buyers watch or read online instead of downloading?",
+      "Yes, for video, music and PDF files. In the product’s settings in BIG, choose streaming with downloads allowed, or streaming only if you don’t want a download at all."
+    ],
+    [
+      "Can one order deliver several files?",
+      "Yes. A product can carry several files, which BIG can put into a ZIP automatically, and the same order can include physical items that ship as usual."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026",
+  "related": [
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-you-add-a-download-button-to-the-shopify-thank-you-page",
+    "can-customers-re-download-purchases-on-shopify",
+    "can-you-customise-the-digital-download-email-on-shopify"
+  ]
+}

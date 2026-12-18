@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-add-a-download-button-to-the-shopify-thank-you-page",
+  "category": "Delivery & emails",
+  "question": "Can you add a download button to the Shopify thank-you page?",
+  "title": "Can You Add a Download Button to Shopify’s Thank-You Page?",
+  "description": "Yes. BIG Digital Downloads adds a download button to Shopify’s thank-you and order status pages, so buyers can open their files the moment they’ve paid.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads shows a download button on the Shopify thank-you page and the order status page, so buyers can open their files as soon as they’ve paid, without waiting for the email. On the thank-you page, streamed products show “Watch online”, “Listen online” or “Read online”, and courses show “Access my course”, which signs the buyer in without a password.",
+  "steps": [
+    "Install BIG Digital Downloads from the Shopify App Store and attach the files to the product or variant whose buyers should see the button.",
+    "Keep the product in standard mode so its files are ready the moment payment goes through.",
+    "Place a test order and check that the download button appears on the thank-you page.",
+    "Open the order status page from Shopify’s order confirmation email and check the button is there too.",
+    "Repeat the test on a phone and, if the button doesn’t show, ask BIG’s 24/7 live chat inside the app."
+  ],
+  "native": "Shopify’s thank-you and order status pages show the order summary and shipping details, but Shopify doesn’t attach files to orders by itself. A download button on these pages therefore comes from the app that delivers your files.",
+  "good_to_know": [
+    "The button complements the delivery email rather than replacing it: buyers who close the tab or pay on another device still get their links by email.",
+    "Don’t put a public file link on the thank-you page or in an email template: anyone who gets the link can download without buying.",
+    "Custom (made-to-order) products have nothing to download at checkout, and scheduled files stay locked until their release date, so test what those buyers see.",
+    "In a cart that mixes digital and physical items, check the page makes clear what downloads now and what ships later."
+  ],
+  "example": "Northlight Type sells a font family as a ZIP. A designer pays, clicks the download button on the thank-you page and has the fonts installed before the delivery email reaches their inbox.",
+  "faqs": [
+    [
+      "Does the button also appear on the order status page?",
+      "Yes. The order status page, which buyers reach from Shopify’s order confirmation email, shows the same download button, so they can return to their files later."
+    ],
+    [
+      "Do customers still receive a delivery email?",
+      "Yes. BIG still sends the branded delivery email, and buyers can also find their files on their customer account page."
+    ],
+    [
+      "Why might a buyer not see the button?",
+      "It can happen when the product is custom or scheduled, the payment is still pending, or the variant bought has no file connected. A test order for each product type catches this before launch."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/add-download-button-thank-you-page-shopify",
+  "related": [
+    "how-do-customers-get-digital-downloads-on-shopify",
+    "can-customers-re-download-purchases-on-shopify",
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

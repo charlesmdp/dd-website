@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-sell-online-courses-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you sell online courses on Shopify?",
+  "title": "Can You Sell Online Courses on Shopify?",
+  "description": "Yes. Sell online courses on Shopify with BIG Digital Downloads: video lessons, quizzes, drip modules and certificates in a student area opened after checkout.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify has no course player, but BIG Digital Downloads lets you build courses inside Shopify, with modules and lessons made of video, audio, text, PDFs and quizzes, and sell access as a normal product. After checkout, buyers click “Access my course” on the thank-you page and are signed in to a student area in your course’s colour, without a password.",
+  "steps": [
+    "In BIG, create a course with modules and lessons; drop in a batch of videos to create lessons in one go, or let AI suggest an outline.",
+    "Build each lesson from blocks: video with chapters and subtitles, audio, text, images, PDFs, downloadable files, quizzes, embeds and buttons.",
+    "Choose access: link the course to a Shopify product, open it to a customer tag, set an access duration, or make it free.",
+    "Add BIG’s theme blocks: the curriculum on the product page, where free preview lessons open without an account, and a “My courses” link.",
+    "Publish, buy the course yourself and click “Access my course” to check the student experience on desktop and mobile."
+  ],
+  "native": "Shopify covers the selling side: product pages, checkout, payments, discount codes and customer accounts. It has no course player or LMS, so without an app you could only sell files or a link to a course hosted somewhere else.",
+  "good_to_know": [
+    "Uploaded video counts towards your plan’s monthly bandwidth when students watch; videos embedded from YouTube, Vimeo or Loom don’t.",
+    "If the plan’s bandwidth runs out, course media pause while text, quizzes and progress stay open, so check the plans before a big launch.",
+    "Each AI outline or quiz draft uses one AI action from your plan’s monthly allowance; review every draft before publishing.",
+    "Tax on digital services depends on where buyers live (EU VAT, for example); set it up in Shopify’s tax settings and check with a tax adviser."
+  ],
+  "example": "A ceramicist sells ‘Wheel Throwing Basics’: six modules of short videos with chapters, a glaze-recipe PDF in each module and a quiz at the end. Buyers land in the student area straight from the thank-you page, ask questions under each lesson and receive a certificate when they finish.",
+  "faqs": [
+    [
+      "Do students need a separate account or password?",
+      "No. The thank-you and order status pages sign buyers in without a password. Later they use the “My courses” link in your store or ask for a sign-in link by email."
+    ],
+    [
+      "Can I see each student’s progress?",
+      "Yes. The Students tab shows progress lesson by lesson, quiz results and access status, with search, filters and CSV export. You can also enrol people by hand or by CSV import."
+    ],
+    [
+      "Can a course be part of a membership?",
+      "Yes. Open the course to a Shopify customer tag: customers keep access while they carry it, which works with subscription apps that tag active members."
+    ]
+  ],
+  "feature": "/shopify-course-app",
+  "guide": "/blog/how-to-turn-a-pdf-into-an-online-course",
+  "related": [
+    "does-shopify-have-an-lms",
+    "can-you-drip-course-content-on-shopify",
+    "can-you-sell-memberships-on-shopify",
+    "can-you-add-quizzes-to-a-shopify-course"
+  ]
+}

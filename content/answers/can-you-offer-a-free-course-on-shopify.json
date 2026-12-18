@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-offer-a-free-course-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you offer a free course on Shopify?",
+  "title": "Can You Offer a Free Course on Shopify?",
+  "description": "Yes. Offer a free course on Shopify with BIG Digital Downloads: visitors click “Start for free”, confirm their email and start learning, no checkout needed.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. In BIG Digital Downloads, set a course’s access to free and it gets a “Start for free” button: visitors enter their email address, receive a link and are enrolled as soon as they open it, without going through checkout. Free students appear in the Students tab with their progress, and you can export the list as CSV.",
+  "steps": [
+    "Create a short course in BIG, such as the first module of your paid programme rebuilt as a mini-course.",
+    "Set the course’s access to free, so visitors see a “Start for free” button.",
+    "Rewrite the welcome and sign-in emails in your own words, including what to do next.",
+    "End the last lesson with a button block that points to your paid course or product.",
+    "Show the course in your store with BIG’s course catalogue block, and link to it from your menu, newsletter and social posts."
+  ],
+  "native": "Shopify can list a free product and run it through checkout, but it has no course player, so a free ‘course’ would only be a file or a link sent after a zero-price order.",
+  "good_to_know": [
+    "Free preview lessons are a different tool: on a paid course, the lessons you choose can be opened from the product page without an account.",
+    "Signing up for a course isn’t automatically consent to marketing emails; ask clearly and check the rules where your students live.",
+    "Free students watching uploaded videos still use your plan’s bandwidth; embedding videos from YouTube, Vimeo or Loom avoids that.",
+    "For a single file rather than a course, a BIG lead magnet form emails the file in exchange for an address."
+  ],
+  "example": "A watercolour teacher offers ‘Five-Minute Skies’, a free three-lesson course: visitors click “Start for free”, confirm their email and start painting, and the last lesson ends with a button to her paid eight-module course.",
+  "faqs": [
+    [
+      "Do free students need a Shopify customer account?",
+      "No. They only enter an email address and open the link they receive. If they come back later, they can ask for a new sign-in link."
+    ],
+    [
+      "Can I make part of a paid course free instead?",
+      "Yes. Choose free preview lessons in the curriculum shown on the product page, or build a separate free mini-course that leads to the paid one."
+    ],
+    [
+      "Can a free course work as a lead magnet?",
+      "Yes. Every sign-up is a student with an email address, and the Students tab exports them as CSV for your email tool, within the consent they gave."
+    ]
+  ],
+  "feature": "/shopify-course-app",
+  "guide": "/blog/how-to-monetize-your-skills",
+  "related": [
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-online-courses-on-shopify",
+    "can-you-add-quizzes-to-a-shopify-course",
+    "can-you-sell-memberships-on-shopify"
+  ]
+}

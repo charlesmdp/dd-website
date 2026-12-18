@@ -1,0 +1,46 @@
+{
+  "slug": "can-customers-read-pdfs-online-on-shopify",
+  "category": "Video, audio & streaming",
+  "question": "Can customers read a PDF online instead of downloading it?",
+  "title": "Can Customers Read a PDF Online Instead of Downloading It?",
+  "description": "Yes. With BIG Digital Downloads, Shopify buyers read a PDF online with “Read online” instead of downloading it, stamped with their details if you wish.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. With BIG Digital Downloads, a PDF product can be set to streaming: buyers click “Read online” in the delivery email or on the thank-you page and the PDF opens in the page, in your store’s colours. Choose “streaming only” to hide the download, or keep downloads allowed. If PDF stamping is on, readers see their stamped copy.",
+  "steps": [
+    "Upload the PDF to the product in BIG, unprotected if you plan to stamp it.",
+    "In the product’s download options, choose streaming with downloads allowed, or streaming only.",
+    "On a paid plan, turn on PDF stamping so the online copy shows the buyer’s email or order number.",
+    "Turn on the secure-link option so the PDF loads from signed, temporary addresses.",
+    "Place a test order and click “Read online” on a phone to check the pages are comfortable to read."
+  ],
+  "native": "Shopify on its own has no reader for purchased PDFs; an app such as its free Digital Products app delivers them as files to download. Showing a PDF in the browser while hiding the file takes a dedicated app.",
+  "good_to_know": [
+    "Reading online removes the easy download, but screenshots are still possible; a stamp with the buyer’s email discourages sharing them.",
+    "Online reading counts towards your plan’s monthly bandwidth but not against the download limit.",
+    "Workbooks that people print or fill in need the file, so keep downloads allowed for those and use stream-only for reference material.",
+    "Access duration and IP bans apply to reading just as they do to downloads."
+  ],
+  "example": "A nutritionist sells a ‘Low-FODMAP Food Guide’ as read-online only, stamped with each buyer’s email. When she replaces the file with the new season’s edition, buyers can be emailed that their guide was updated.",
+  "faqs": [
+    [
+      "Can buyers read online and download as well?",
+      "Yes. Choose streaming with downloads allowed: buyers get “Read online” and can still download the file for offline use."
+    ],
+    [
+      "Can visitors read a sample before buying?",
+      "BIG’s online reader is for buyers. For a free sample, offer the first chapter as a separate PDF through a BIG lead magnet form, which emails it in exchange for an address."
+    ],
+    [
+      "Does the online reader show the stamped copy?",
+      "Yes. If PDF stamping is on, the PDF displayed in the page is the stamped version, with the buyer details you chose."
+    ]
+  ],
+  "feature": "/stream-digital-products-on-shopify",
+  "guide": "/blog/how-to-sell-a-pdf-on-shopify",
+  "related": [
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-stream-videos-on-shopify-without-downloads",
+    "can-you-sell-pdfs-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-sell-audiobooks-on-shopify",
+  "category": "What you can sell",
+  "question": "Can you sell audiobooks on Shopify?",
+  "title": "Can You Sell Audiobooks on Shopify?",
+  "description": "Yes. Sell audiobooks on Shopify with BIG Digital Downloads: MP3 chapters delivered after payment or streamed with “Listen online”, plus ebook bundles.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers your audiobook files automatically after payment and can also stream them: buyers press “Listen online” in the email or on the thank-you page, and the chapters play in sequence on a page in your store’s colours. You choose per product whether listeners download, stream or both, and a bundle variant can add the ebook.",
+  "steps": [
+    "Export the audiobook as numbered MP3 chapters, plus a single-file version if you offer one, and keep the cover artwork ready.",
+    "Create the Shopify product with variants for the audiobook, the ebook and a bundle of both, and untick “This is a physical product”.",
+    "In BIG, link each variant to its files; the bundle variant delivers both digital products in one order.",
+    "In the audiobook’s download options, pick a streaming mode; streaming with downloads allowed suits most listeners.",
+    "Buy it yourself and press “Listen online” on your phone to check the chapter order and the sound before launch."
+  ],
+  "native": "Shopify sells the audiobook like any product, but it has no audio player for buyers; an app such as its free Digital Products app delivers the files as downloads. Listening in the browser, chapters in order and timed release days take a dedicated app.",
+  "good_to_know": [
+    "Check your rights first: if a publisher or an exclusive distribution agreement covers the audio edition, confirm that direct sales are allowed.",
+    "A full-length audiobook is a big download, and listening online counts towards your plan’s monthly bandwidth too, so estimate it before launch.",
+    "You can keep a tight download limit and still let people listen online, because streaming isn’t counted against it.",
+    "“Streaming only” hides the download, but nothing stops someone recording the audio as it plays.",
+    "If the narration is AI-generated, say so on the product page and check the terms of the voice tool you used."
+  ],
+  "example": "An author sells ‘The Salt Road’ as an ebook, an audiobook and a bundle of both. The audiobook delivers 24 MP3 chapters that play in order behind a “Listen online” button, and listeners who prefer their own app can download the files instead.",
+  "faqs": [
+    [
+      "MP3 chapters or a single M4B file?",
+      "MP3 chapters play on almost any device and stream in order in the browser; a single M4B suits people who use a dedicated audiobook app. You can attach both to the same product."
+    ],
+    [
+      "Can I take preorders for an audiobook?",
+      "Yes. A scheduled product takes payment now and unlocks the files at the release date and time you set, so every preorder gets access at the same moment."
+    ],
+    [
+      "Can I sell the ebook and audiobook together?",
+      "Yes. A variant can deliver a bundle of several digital products, so an ‘ebook + audiobook’ variant sends both. PDF stamping applies to the PDF edition only."
+    ]
+  ],
+  "feature": "/stream-digital-products-on-shopify",
+  "guide": "/blog/how-to-sell-music-and-audio-files-on-shopify-in-2026",
+  "related": [
+    "can-you-sell-ebooks-on-shopify",
+    "can-you-bundle-digital-products-on-shopify",
+    "can-you-take-preorders-for-digital-products-on-shopify",
+    "can-you-sell-music-on-shopify"
+  ]
+}

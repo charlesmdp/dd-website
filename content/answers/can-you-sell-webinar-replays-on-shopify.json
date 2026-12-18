@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-sell-webinar-replays-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you sell webinar replays on Shopify?",
+  "title": "Can You Sell Webinar Replays on Shopify?",
+  "description": "Yes. Sell webinar replays on Shopify with BIG Digital Downloads: stream-only or downloadable video, or a course lesson with chapters, slides and Q&A.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads can sell a webinar recording as a video product that buyers open with “Watch online”, with or without a download, or as a course lesson with chapters, subtitles, the slides as a PDF and comments for follow-up questions. To sell before the live session, a scheduled product unlocks at the date and time you set.",
+  "steps": [
+    "Export the recording as MP4, trim the waiting-room minutes and save the slides as a PDF.",
+    "For a simple replay, attach the video to a Shopify product in BIG and choose streaming only, or streaming with downloads allowed.",
+    "For a richer replay, make it a course lesson with chapters, subtitles, the slides PDF and a comment thread for questions.",
+    "To sell before the event, make the product scheduled with an unlock time after the session, and upload the recording before then.",
+    "Optionally set an access duration, such as 60 days of replay access, then place a test order."
+  ],
+  "native": "Shopify can sell the replay as a product, but it has no video player for buyers and needs an app to deliver the file. Its free Digital Products app can send the recording as a download or a link; streaming and course-style replays need a dedicated app.",
+  "good_to_know": [
+    "Recordings are long and heavy: streams and downloads count towards your plan’s monthly bandwidth, but a video embedded from YouTube, Vimeo or Loom in a course lesson doesn’t.",
+    "Stream-only hides the download link; it can’t stop someone screen-recording the session.",
+    "Ask permission before selling a recording that shows attendees’ faces, names or questions, and check the privacy rules where they live.",
+    "Running a series? Put one session per module in a course, or use a variant that delivers several replays as a bundle."
+  ],
+  "example": "After a live pricing masterclass, a consultant sells the replay as a one-lesson course: the video has chapters for each topic, the slide deck sits below it as a PDF, and buyers post follow-up questions in the lesson comments, which she answers and pins.",
+  "faqs": [
+    [
+      "Can people buy the replay before the webinar happens?",
+      "Yes. Use a scheduled product: buyers pay in advance and the files unlock at the date and time you set, so upload the recording before that moment."
+    ],
+    [
+      "Can buyers watch without downloading?",
+      "Yes. Set the product to streaming only: the delivery email and thank-you page show “Watch online” and no download link."
+    ],
+    [
+      "Should I upload the replay or embed it from YouTube or Vimeo?",
+      "Uploading to BIG gives you the streaming modes, plus chapters and subtitles in a course lesson, and uses your bandwidth. Embedding saves bandwidth, but the video’s privacy then depends on the hosting platform’s settings."
+    ]
+  ],
+  "feature": "/sell-training-programs-on-shopify",
+  "guide": "/blog/how-to-monetize-your-skills",
+  "related": [
+    "can-you-sell-videos-on-shopify",
+    "can-you-stream-videos-on-shopify-without-downloads",
+    "can-you-take-preorders-for-digital-products-on-shopify",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "can-download-links-expire-on-shopify",
+ "category": "Protection & access",
+ "question": "Can Shopify download links expire?",
+ "title": "Can Shopify Download Links Expire?",
+ "description": "Yes, with an app. BIG makes Shopify download links expire: set an access duration per product, cap downloads on paid plans or disable a single order’s access.",
+ "verdict": "yes-with-app",
+ "short_answer": "Yes, with an app. BIG Digital Downloads lets you set an access duration on each product, so downloads stop after the period you choose, and on paid plans a download limit closes access after a set number of downloads. You can also disable downloads for a single order. With the secure-link option, streamed files play from signed, temporary addresses.",
+ "steps": [
+  "Decide how long buyers really need: a short window suits an event replay, while buyers of ebooks and software usually expect lasting access.",
+  "Set that access duration on the product in BIG.",
+  "Add a download limit on paid plans if you also want to cap how many times the files can be downloaded.",
+  "Say on the product page and in the delivery email how long access lasts, so buyers save their files in time.",
+  "If a genuine buyer misses the window, ask Alfred, BIG’s assistant, to create a fresh download link, with its own limit if you like."
+ ],
+ "native": "Shopify doesn’t put expiry dates on download links itself; whether a link expires, and when, is up to the app that delivers the file. Check that app’s settings rather than assuming links last forever or vanish after a day.",
+ "good_to_know": [
+  "Expiry doesn’t protect a file that’s already downloaded: it stays on the buyer’s device after access ends.",
+  "Course access has its own end dates: an access duration on the course, or an end date you change for one student in the Students tab.",
+  "Streaming follows the same access duration as downloads, so a video sold for online viewing stops playing when access ends.",
+  "Disabling downloads for one order, from the Orders screen, works whatever the product’s access duration, which is handy for a leaked link."
+ ],
+ "example": "Studio Kin sells the replay of a live masterclass with 60 days of access. Buyers get the video and slides straight away, the delivery email says when access ends, and after day 60 their links stop working.",
+ "faqs": [
+  [
+   "Can I give one customer more time?",
+   "For a course, change the student’s end date in the Students tab. For files, the simplest route is a fresh download link, which Alfred can create for you after a confirmation."
+  ],
+  [
+   "What’s the difference between an access duration and a download limit?",
+   "An access duration ends access after a period of time; a download limit ends it after a number of downloads. You can use either, or both together."
+  ],
+  [
+   "Should every product expire?",
+   "No. Expiry suits time-bound offers such as replays, event packs or rentals. For products people keep, like ebooks or templates, generous access usually means fewer support requests."
+  ]
+ ],
+ "feature": "/shopify-pdf-watermark",
+ "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+ "related": [
+  "can-you-limit-downloads-on-shopify",
+  "can-customers-re-download-purchases-on-shopify",
+  "can-you-block-ip-addresses-on-shopify-downloads",
+  "can-you-sell-webinar-replays-on-shopify"
+ ]
+}

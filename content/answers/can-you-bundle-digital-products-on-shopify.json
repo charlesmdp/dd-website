@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-bundle-digital-products-on-shopify",
+  "category": "Marketing & growth",
+  "question": "Can you bundle digital products on Shopify?",
+  "title": "Can You Bundle Digital Products on Shopify?",
+  "description": "Yes. With BIG, one Shopify product or variant delivers a bundle of several digital products (files, links or licence keys) and can zip the files for buyers.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. With BIG Digital Downloads, one Shopify product or variant can deliver a bundle of several digital products, so a single purchase sends every file, access link or licence key in the set. Several files can be delivered as an automatic ZIP, and a variant can also pair digital files with a physical product.",
+  "steps": [
+    "Create a Shopify product for the bundle, with its own title, price and a clear list of what’s inside.",
+    "In BIG, set the bundle product, or each of its variants, to deliver a bundle of the digital products it includes.",
+    "Use variants for tiers, such as Essentials and Complete, each delivering its own set of products.",
+    "Untick “This is a physical product” in the Shipping section, unless the bundle includes a physical item.",
+    "Place a test order for every variant and check that each item in the bundle arrives."
+  ],
+  "native": "Shopify lets you create a product for the bundle with its own price, and its discounts can reward buying several items. What it doesn’t do by itself is attach a set of files to that product and deliver them after payment.",
+  "good_to_know": [
+    "Price honestly: compare the bundle with what the items really cost separately; BIG’s free bundle discount calculator shows the buyer’s saving and effective discount.",
+    "After adding or replacing an item, place another test order to check the bundle delivers the current set.",
+    "Large bundles transfer a lot of data: each full download of a multi-file ZIP counts towards your monthly bandwidth.",
+    "Promoting the bundle in the cart or after checkout is a job for your theme or a dedicated upsell app; BIG handles the delivery."
+  ],
+  "example": "Linework Studio sells three Procreate brush sets individually and a Complete Kit variant that delivers all three plus a colour palette pack. Kit buyers receive every set from one purchase, and the product page shows the saving against the individual prices.",
+  "faqs": [
+    [
+      "Can a bundle mix digital and physical items?",
+      "Yes. A variant can be paired with a physical product, such as a printed workbook with its PDF: the book ships as usual and BIG delivers the files."
+    ],
+    [
+      "Should I use variants or a separate bundle product?",
+      "Variants suit tiers of the same offer, such as Basic and Complete. A separate product works better when the bundle needs its own description, images and reviews."
+    ],
+    [
+      "Can buyers get the whole bundle as one ZIP?",
+      "Yes. BIG can zip several files automatically, which suits desktop buyers; on a phone, separate files with a short contents list are often easier to open."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-bundle-upsell-digital-products-shopify",
+  "related": [
+    "can-you-sell-digital-product-variants-on-shopify",
+    "can-you-sell-digital-and-physical-products-together-on-shopify",
+    "can-you-use-discount-codes-on-digital-products-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify"
+  ]
+}

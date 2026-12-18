@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-give-course-certificates-on-shopify",
+  "category": "Courses & memberships",
+  "question": "Can you give certificates of completion on Shopify?",
+  "title": "Can You Give Certificates of Completion on Shopify?",
+  "description": "Yes. Give certificates of completion on Shopify with BIG Digital Downloads: students who finish a course get a public certificate page and a PDF to keep.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify has no certificate feature, but BIG Digital Downloads courses can award a certificate of completion when a student finishes: each certificate has its own public page the student can share and a PDF they can download. The “course completed” email is written in your own words, and you follow who finished in the Students tab.",
+  "steps": [
+    "Build your course in BIG; ending it with a final quiz makes the certificate mean more than a finished playlist.",
+    "Turn on the certificate of completion in the course’s settings.",
+    "Write the “course completed” email in your own words, with a line on how to share the certificate.",
+    "Complete the course as a test student to see the public certificate page and the PDF.",
+    "On Growth or Enterprise, use the course.completed webhook to start a follow-up in your CRM, such as an offer for the next course."
+  ],
+  "native": "Shopify doesn’t track whether a customer finished a course, so it can’t issue certificates. Without a course app you would make and email each certificate by hand or wire up a separate certificate tool.",
+  "good_to_know": [
+    "A certificate of completion shows someone finished your course; it isn’t an accredited qualification, so only call it accredited if an accrediting body has approved the course.",
+    "If you promise CPD hours or continuing-education credits, check the requirements of the body that recognises them before you sell.",
+    "Each shared public page shows your course to new people, which makes certificates a quiet source of word of mouth.",
+    "Completion shows in each student’s progress in the Students tab, which you can export as CSV."
+  ],
+  "example": "A barista trainer’s ‘Latte Art Foundations’ course ends with a graded quiz; students who finish receive a certificate with a public page they can link from their CV and a PDF to print for the café wall.",
+  "faqs": [
+    [
+      "Can students share their certificate?",
+      "Yes. Each certificate has its own public page they can link to, and a PDF they can download and keep."
+    ],
+    [
+      "Do certificates work for team training?",
+      "Yes. Enrol the team by CSV import; each person who completes the course gets their own certificate, and you follow everyone’s progress in the Students tab."
+    ],
+    [
+      "Will employers recognise the certificate?",
+      "It records that the student completed your course. Whether an employer or professional body gives it weight is their decision, so describe it plainly."
+    ]
+  ],
+  "feature": "/online-course-certificates",
+  "guide": "/blog/how-to-turn-a-pdf-into-an-online-course",
+  "related": [
+    "can-you-add-quizzes-to-a-shopify-course",
+    "can-you-sell-online-courses-on-shopify",
+    "does-shopify-have-an-lms",
+    "can-you-drip-course-content-on-shopify"
+  ]
+}
