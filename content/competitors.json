@@ -54,7 +54,7 @@
     "source": "https://apps.shopify.com/filemonk",
     "focus": "Simple delivery with a low-cost unlimited-storage tier",
     "intro": "Filemonk and BIG both serve Shopify merchants selling files, personalised digital content and protected PDFs. The useful distinction is how their plan capacity and your workflow fit together, rather than a long checklist of features both provide.",
-    "big": "BIG Starter includes 15 GB storage for $9.99, compared with Filemonk Lite’s 10 GB for $10. BIG also documents three delivery modes, order and licence-key exports, and API plus webhooks on Growth and Enterprise.",
+    "big": "BIG Starter includes 15 GB storage for $9.99, compared with Filemonk Lite’s 10 GB for $10. BIG also documents three delivery modes, order and licence-key exports, and a REST API plus webhooks on every plan.",
     "other": "Filemonk Plus advertises unlimited storage for $25/month and all features. It deserves a close look if storage is your main cost driver; BIG is not the cheaper unlimited-storage option.",
     "caution": "Filemonk’s listing advertises unlimited downloads but does not publish a separate numeric bandwidth allowance. Ask about transfer and fair-use terms for a large-file store; do not treat an absent limit as a verified promise.",
     "plans": [
@@ -100,7 +100,7 @@
     "intro": "Fileflare has a clear strength: its published plans include unlimited bandwidth. BIG offers a lower-priced paid entry tier and a workflow covering standard, custom and scheduled products, but it should not be presented as the lowest-cost option for every large-file business.",
     "big": "BIG Starter pairs 15 GB storage with PDF stamping and unlimited paid-plan orders for $9.99. It is a practical option for a store that needs protection and a modest catalogue without moving to Fileflare Basic at $19.",
     "other": "Choose Fileflare when transfer volume dominates your costs, or when its in-store media streaming and own-storage options are important. Premium includes 1 TB storage and unlimited bandwidth at $39/month.",
-    "caution": "Fileflare’s own S3 integration starts on Growth; its API is listed on Basic. BIG’s API and webhooks start on Growth. Do not compare API access as though BIG’s cheapest plan includes it.",
+    "caution": "Fileflare’s own S3 integration starts on Growth; its API is listed on Basic. BIG’s REST API and webhooks are included on every plan, including Free.",
     "plans": [
       [
         "Free",
@@ -148,7 +148,7 @@
     "focus": "Large storage allowances and API access",
     "intro": "EDP is a capable choice for files and licence keys, with generous storage at its paid entry price. Its current paid plans include 100 digital orders per month, then charge per additional order. That is the key calculation for a high-volume Shopify store.",
     "big": "BIG’s paid plans have no order-count surcharge. When a compact catalogue sells frequently, paying for storage and transfer rather than each extra digital order can make the monthly app cost easier to plan.",
-    "other": "Choose EDP if you need a large catalogue on a lower-priced tier or API access at a small budget. Its $14.99 plan includes 100 GB and its free plan lists API access, while BIG reserves API access for Growth and Enterprise.",
+    "other": "Choose EDP if you need a large catalogue on a lower-priced tier or API access at a small budget. Its $14.99 plan includes 100 GB and its free plan lists API access; BIG also includes its API and webhooks on every plan.",
     "caution": "Each extra digital order beyond the 100 included in an EDP paid plan costs $0.15. Its listing does not state a numeric monthly bandwidth limit, so the examples below calculate published storage and order charges only.",
     "plans": [
       [

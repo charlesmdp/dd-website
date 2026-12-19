@@ -5,16 +5,23 @@
       "price": 9.99,
       "storage": "15 GB",
       "bandwidth": "50 GB / month",
-      "api": false,
-      "tag": "Launch your digital business"
+      "api": true,
+      "tag": "Launch your digital business",
+      "annual": 8.49,
+      "ai_actions": 200,
+      "uploads": "1,000 customer uploads / month, up to 250 MB each",
+      "trial_days": 7
     },
     {
       "name": "Pro",
       "price": 19.99,
       "storage": "50 GB",
       "bandwidth": "500 GB / month",
-      "api": false,
-      "tag": "Room for your growing catalogue"
+      "api": true,
+      "tag": "Room for your growing catalogue",
+      "annual": 16.99,
+      "ai_actions": 600,
+      "uploads": "5,000 customer uploads / month, up to 1 GB each"
     },
     {
       "name": "Growth",
@@ -22,7 +29,10 @@
       "storage": "1 TB",
       "bandwidth": "1 TB / month",
       "api": true,
-      "tag": "Built for ambitious digital stores"
+      "tag": "Built for ambitious digital stores",
+      "annual": 42.49,
+      "ai_actions": 2000,
+      "uploads": "Unlimited customer uploads, up to 5 GB each"
     },
     {
       "name": "Enterprise",
@@ -30,7 +40,10 @@
       "storage": "Unlimited",
       "bandwidth": "1 TB / month + $0.023 / extra GB",
       "api": true,
-      "tag": "For your largest digital catalogue"
+      "tag": "For your largest digital catalogue",
+      "annual": null,
+      "ai_actions": 6000,
+      "uploads": "Unlimited customer uploads, up to 10 GB each"
     }
   ],
   "faq": [
@@ -56,27 +69,27 @@
     ],
     [
       "Does BIG support software licence keys?",
-      "Yes. BIG supports licence-key delivery. Paid plans include unlimited licence keys and exports. Delivering a key is different from running an activation server: your software must validate its own licences."
+      "Yes. Upload your keys or generate one at each sale, deliver one key per order automatically, get an alert when keys run low and export them. Delivering a key is different from running an activation server: your software must validate its own licences."
     ],
     [
       "Can I watermark PDFs automatically?",
-      "Yes. PDF stamping is available on paid plans. It helps discourage sharing by personalising a buyer’s PDF. Use an unprotected PDF and test the result. No watermark can prevent every copy or screenshot."
+      "Yes. BIG stamps each buyer’s PDF with their details and can add your logo as a watermark. It can also mark every PDF invisibly, so you can trace a leaked copy back to its order, and lock PDFs against editing. Use an unprotected PDF and test the result. No watermark can prevent every copy or screenshot."
     ],
     [
       "Can I limit the number of downloads?",
-      "Yes. Download limits let you control access to a purchase. Use a sensible allowance so a legitimate customer can retry a failed download or use another device."
+      "Yes. Set a download limit and an access duration per product. Use a sensible allowance so a legitimate customer can retry a failed download or use another device; you can reset a buyer’s limit from the Orders screen."
     ],
     [
       "Can my emails and download pages match my brand?",
-      "Yes. Customise the download experience, colours and messaging. Paid plans include a custom sender email and multilingual support. Follow the app’s sender setup steps and send a test email."
+      "Yes. Customise the download experience, colours and messaging, in any of 36 languages for customer-facing texts. Paid plans add a custom sender email and your own texts in several languages. Follow the app’s sender setup steps and send a test email."
     ],
     [
       "Can I import existing orders or move from another app?",
-      "Yes. Paid plans include past-order imports and exports of orders and licence keys. Keep your source export, map files to the right products and test previous buyers’ access before switching off your former app."
+      "Yes. Paid plans import your past Shopify orders, and you can export orders and licence keys at any time. Keep your source export, map files to the right products and test previous buyers’ access before switching off your former app."
     ],
     [
       "Are products, orders and downloads unlimited?",
-      "Paid plans include unlimited products, orders, downloads and licence keys. Storage and monthly bandwidth are still plan-specific. Unlimited download count does not mean unlimited data transfer."
+      "Products are unlimited on every plan. Paid plans include unlimited orders, downloads and licence keys, while storage and monthly bandwidth stay plan-specific. The Free plan includes 10 orders a month (stores that installed BIG before 15 December 2026 keep 50)."
     ],
     [
       "What is the difference between storage and bandwidth?",
@@ -84,11 +97,11 @@
     ],
     [
       "Is there a free plan?",
-      "Yes. The free plan includes 250 MB of storage, 50 orders, unlimited products and unlimited licence keys. Check the Shopify listing and the in-app billing screen for the current limits and billing period before installing."
+      "Yes. The Free plan includes 2 GB of storage, 500 MB of monthly bandwidth, 10 orders a month, one course with up to 10 new students a month, 30 AI actions and the REST API and webhooks. Stores that installed BIG before 15 December 2026 keep 50 orders a month. Live chat support comes with the paid plans; the help centre is open to everyone."
     ],
     [
       "Which plans include the REST API and outgoing webhooks?",
-      "Growth and Enterprise include the REST API and outgoing webhooks. Starter and Pro do not. These features connect digital fulfilment to your existing workflow."
+      "Every plan, including Free. Create an API token in the app and add webhook endpoints to connect digital delivery, uploads, leads and course events to your own tools."
     ],
     [
       "Can I sell video courses with BIG?",
@@ -100,11 +113,11 @@
     ],
     [
       "How can I get help?",
-      "Contact the team through the support interface inside the app. You can also read the public documentation or find support details on our Shopify App Store listing."
+      "Paid plans include 24/7 live chat with the BIG team inside the app. Everyone can use the help centre, which is open around the clock, and the public documentation."
     ],
     [
       "How should I choose a plan?",
-      "Start with the size of your catalogue, expected monthly downloads and whether you need API access or webhooks. Our free bandwidth calculator estimates transfer needs. Review actual usage after launch and before a large promotion."
+      "Start with the size of your catalogue, expected monthly downloads, how many orders you take and how much you will use courses, customer uploads and AI. Our free bandwidth calculator estimates transfer needs. Annual billing saves 15% on Starter, Pro and Growth."
     ],
     [
       "Can customers upload a file with their order?",
@@ -117,6 +130,14 @@
     [
       "Can customers stream instead of downloading?",
       "Yes. Product by product, choose downloads, streaming with downloads, or streaming only. Video, music and PDF files then open in a branded player from the email and the thank-you page."
+    ],
+    [
+      "Can I stop delivery for fraudulent orders?",
+      "Yes. Turn on the fraud check: orders that Shopify rates as high risk are held, and the buyer receives nothing until you accept the order. Downloads also close automatically when an order is cancelled, if you enable that option."
+    ],
+    [
+      "Can I find out who leaked my PDF?",
+      "Often, yes. With invisible marking on, every delivered PDF carries its order invisibly. Add a copy found online to “Trace a leaked file” and BIG shows the order and customer it came from, as long as the file was not re-saved, printed or stripped of its metadata."
     ]
   ],
   "reviews": {
@@ -124,5 +145,28 @@
     "count": 884,
     "verified_at": "2026-12-18",
     "url": "https://apps.shopify.com/digital-download-products/reviews"
+  },
+  "free": {
+    "name": "Free",
+    "price": 0,
+    "storage": "2 GB",
+    "bandwidth": "500 MB / month",
+    "orders": "10 orders / month",
+    "legacy_orders": "Stores that installed BIG before 15 December 2026 keep 50 orders / month",
+    "ai_actions": 30,
+    "courses": "1 course, 10 new students a month",
+    "uploads": "100 customer uploads / month, up to 25 MB each",
+    "support": "Help centre, open 24/7"
+  },
+  "billing": {
+    "annual_saving": "15%",
+    "annual_note": "Annual billing saves 15% on Starter, Pro and Growth. Enterprise is billed monthly.",
+    "paid_only": [
+      "24/7 live chat with the support team",
+      "Custom sender address",
+      "Texts in several languages",
+      "Past-order import"
+    ],
+    "version": "December 2026 release"
   }
 }

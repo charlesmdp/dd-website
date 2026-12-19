@@ -11,7 +11,7 @@
     "Make a one-page delivery PDF with the link, setup steps and licence; BIG’s free Canva template delivery PDF tool builds one quickly.",
     "Create the Shopify product with previews of every page, the formats included and whether Canva Pro is needed.",
     "In BIG, attach the PDF or add the template as an access link, then place a test order.",
-    "On a paid plan, stamp the delivery PDF with the buyer’s email so a forwarded copy points back to its order."
+    "Stamp the delivery PDF with the buyer’s email so a forwarded copy points back to its order."
   ],
   "native": "Shopify can sell the template as a non-physical product, but it has no built-in way to send a link after payment. The free Shopify Digital Products app can deliver links and files, which covers a basic template shop.",
   "good_to_know": [

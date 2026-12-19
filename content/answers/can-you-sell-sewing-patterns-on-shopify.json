@@ -5,7 +5,7 @@
   "title": "Can You Sell Sewing and Knitting Patterns on Shopify?",
   "description": "Yes. Sell PDF sewing and knitting patterns on Shopify with BIG Digital Downloads: A4, US Letter and copy-shop files, buyer-stamped pages and update emails.",
   "verdict": "yes-with-app",
-  "short_answer": "Yes, with an app. BIG Digital Downloads delivers PDF patterns automatically after payment: print-at-home A4 and US Letter files, copy-shop and projector versions, charts and instructions, all in one product. On paid plans it can stamp each page with the buyer’s name or order number, and when you correct a pattern, past buyers can be emailed that their files were updated.",
+  "short_answer": "Yes, with an app. BIG Digital Downloads delivers PDF patterns automatically after payment: print-at-home A4 and US Letter files, copy-shop and projector versions, charts and instructions, all in one product. It can stamp each page with the buyer’s name or order number, and when you correct a pattern, past buyers can be emailed that their files were updated.",
   "steps": [
     "Export each pattern as unprotected PDFs: A4 and US Letter for home printing, an A0 copy-shop file, and a projector file if you make one.",
     "Create the Shopify product, untick “This is a physical product”, and attach the PDFs in BIG as separate files, not a ZIP you made, because stamping works on PDFs.",
@@ -25,7 +25,7 @@
   "faqs": [
     [
       "Will the stamp cover my pattern pieces?",
-      "Not if you place it carefully. Choose the bottom-centre position rather than diagonal, pick a small size, and print a page to check the text sits in the margin."
+      "Not if you place it carefully. Choose a bottom or top position rather than the middle and a small size, or stamp only the instruction pages, then print a page to check the text sits in the margin."
     ],
     [
       "Can I run a sew-along or knit-along?",

@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-hold-digital-delivery-for-high-risk-orders-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you hold digital delivery for high-risk orders on Shopify?",
+  "title": "Can You Hold Digital Delivery for High-Risk Shopify Orders?",
+  "description": "Yes, with an app. BIG can hold digital delivery for high-risk orders on Shopify: the buyer gets no download until you review the order and send it yourself.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify rates each order’s fraud risk, and BIG Digital Downloads can act on it: turn on “Don’t deliver to high-risk customers” in Settings > General and orders rated high risk are held. The buyer receives no download until you review the order and send the delivery email yourself from the Orders screen, or cancel it in Shopify.",
+  "steps": [
+    "Open Settings > General in BIG and turn on “Don’t deliver to high-risk customers”, the app’s fraud check.",
+    "Place a test order to confirm that normal orders still arrive at once; the risk check can add a few seconds to delivery.",
+    "Check BIG’s dashboard, which lists each held order as “Held by the fraud check (high risk)” with a View order button.",
+    "Open the held order in Shopify and read the reasons behind its risk rating before you decide.",
+    "If the order looks genuine, send the delivery email from BIG’s Orders screen, which delivers it despite the rating; if not, cancel and refund it in Shopify."
+  ],
+  "native": "Shopify runs a fraud analysis on each order and shows its risk rating in the admin, but it doesn’t control what a delivery app sends. Unless your app checks that rating, the download usually goes out as soon as the order is paid.",
+  "good_to_know": [
+    "Only orders Shopify rates as high risk are held; medium- and low-risk orders are delivered as usual.",
+    "A held buyer receives no download email at all, so reply quickly if they get in touch, or mention manual checks in your order confirmation.",
+    "Products that can be resold within minutes, such as game keys and software licences, are frequent targets of card fraud, so the setting matters most for them.",
+    "Course access follows the same rule: a course bought in a held order stays pending, shown as “Order on hold” in the Students tab.",
+    "If downloads go out when the order is paid, an order whose payment is only authorised waits until it’s captured, manually or automatically, which gives you another chance to review it."
+  ],
+  "example": "Pixel Harbour sells game keys, which buyers with stolen cards like to resell quickly. With the fraud check on, a high-risk order placed overnight is held instead of receiving a key; in the morning the owner reads Shopify’s risk analysis, sees the warning signs and cancels the order.",
+  "faqs": [
+    [
+      "Does the fraud check slow down delivery for genuine buyers?",
+      "Only slightly. BIG waits for Shopify’s risk analysis before delivering, which can add a few seconds, and orders that aren’t rated high risk then go out as usual."
+    ],
+    [
+      "Can I check every order by hand instead?",
+      "Yes. Set “Deliver the download(s)…” to Manually in Settings > General; nothing is sent until you use “Send email” on the Orders page for each order."
+    ],
+    [
+      "Is this the same as Shopify’s fraud protection?",
+      "No. Shopify’s fraud analysis rates each order; BIG reads that rating and, with the option on, holds delivery of high-risk orders. Chargebacks and refunds are still handled in Shopify."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-game-codes-and-gift-cards-on-shopify-(2026)",
+  "related": [
+    "can-you-sell-game-keys-on-shopify",
+    "can-shopify-deliver-license-keys-automatically",
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-you-block-ip-addresses-on-shopify-downloads"
+  ]
+}

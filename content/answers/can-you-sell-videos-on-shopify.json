@@ -11,7 +11,7 @@
     "Create the Shopify product, untick “This is a physical product”, and add variants if you sell editions such as HD and 4K.",
     "In BIG, attach the files; a multi-part series can sit in one product and download as a single ZIP.",
     "Pick a streaming mode in the product’s download options, and turn on the secure-link option for signed, temporary addresses.",
-    "On a paid plan, set a download limit or access duration, then test the order on a phone and a laptop."
+    "Set a download limit or access duration if you need one, then test the order on a phone and a laptop."
   ],
   "native": "Shopify lets you add videos to a product’s media, but those are previews anyone can watch, not purchases. Delivering a paid video takes an app: Shopify’s free Digital Products app sends files, while streaming and stream-only access need a dedicated app.",
   "good_to_know": [

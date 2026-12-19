@@ -331,3 +331,6 @@ body:not(.home-updated){padding-top:132px}.site-header.original-header{position:
 .faq-intro .text-link{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 @media(max-width:1000px){.qa-layout{grid-template-columns:1fr}.qa-aside{position:static}.qa-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.qa-hero{padding-top:96px}.qa-answer{padding:20px}.qa-tiles,.qa-links ul{grid-template-columns:1fr}.qa-steps li{padding:14px 14px 14px 52px}.qa-steps li:before{left:14px}.qa-search{flex-direction:column;align-items:stretch}}
+
+.price-free{display:flex;align-items:center;justify-content:space-between;gap:28px;border:1px dashed #f1cdb8;background:#fffaf6;border-radius:22px;padding:22px 26px;margin:0 0 22px}.price-free strong{display:block;font-size:22px;letter-spacing:-.03em;margin-bottom:4px}.price-free p{margin:0 0 4px;color:#5b5653;font-size:15px}.price-free small{color:#8a817a;font-size:12.5px}.price-free .site-kicker{margin-bottom:6px}.price-free .site-button{flex:none}
+@media(max-width:760px){.price-free{flex-direction:column;align-items:flex-start}}

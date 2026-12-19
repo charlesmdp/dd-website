@@ -24,7 +24,7 @@
   "faqs": [
     [
       "Can I send the sign-ups to my email marketing tool?",
-      "Yes. Export them as CSV and import the file into your tool. On Growth and Enterprise plans, the lead.created webhook can pass each sign-up across automatically."
+      "Yes. Export them as CSV and import the file into your tool, or let the lead.created webhook, included on every plan, pass each sign-up across automatically."
     ],
     [
       "Is the file sent by email or downloaded on the page?",

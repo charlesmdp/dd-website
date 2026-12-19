@@ -1,0 +1,46 @@
+{
+  "slug": "can-shopify-fulfil-digital-orders-automatically",
+  "category": "Delivery & emails",
+  "question": "Can Shopify mark digital orders as fulfilled automatically?",
+  "title": "Can Shopify Mark Digital Orders as Fulfilled Automatically?",
+  "description": "Yes. Shopify can fulfil whole orders automatically, and BIG marks only the digital items as fulfilled, at once or after a delay, leaving parcels open to ship.",
+  "verdict": "yes",
+  "short_answer": "Yes. Shopify’s order-processing settings can fulfil every item of a paid order automatically, which suits stores with nothing to ship. If you also send parcels, BIG Digital Downloads marks only the digital items as fulfilled, immediately or after a delay of up to four hours, and Shopify shows the order as partially fulfilled until the physical items ship.",
+  "steps": [
+    "In BIG, open Settings > General and turn on “Auto-fulfill digital products”.",
+    "Choose the delay before fulfilment: immediately, or 15 minutes, 30 minutes, 1, 2 or 4 hours after the order is paid.",
+    "If you also ship physical products, leave Shopify’s own automatic fulfilment off so parcels are marked fulfilled only when they leave.",
+    "Place a mixed test order and check that the digital line shows as fulfilled while the physical item waits.",
+    "Fulfil physical items from Shopify as usual; the order becomes fulfilled once the last parcel ships."
+  ],
+  "native": "Shopify can fulfil a paid order automatically, but the option applies to every line item: in a store that packs its own parcels, new orders would show as fulfilled before anything ships. It suits stores that sell only digital products.",
+  "good_to_know": [
+    "Fulfilment status is bookkeeping: BIG delivers the downloads whatever you choose, so this setting never stops a buyer getting their files.",
+    "In an order with physical items, only the digital line is marked fulfilled, so Shopify shows the order as partially fulfilled until you ship the rest.",
+    "A delay keeps a fresh order unfulfilled for a while, which leaves time to cancel one placed by mistake before it looks finished.",
+    "Clearing digital orders from the unfulfilled list helps whoever packs parcels see at a glance what still needs shipping."
+  ],
+  "example": "Inkwell & Co sells printed notebooks alongside downloadable planner inserts. With auto-fulfilment set to 30 minutes, the PDF line of each order is marked fulfilled shortly after payment, while the notebook stays unfulfilled until it’s packed and shipped.",
+  "faqs": [
+    [
+      "Do customers get their files if auto-fulfilment is off?",
+      "Yes. BIG delivers downloads whether or not the digital items are marked as fulfilled; the setting only changes the order’s status in Shopify."
+    ],
+    [
+      "Why wait before marking an order as fulfilled?",
+      "A short delay leaves room to cancel an order placed by mistake before it shows as done. Choose Immediately if you prefer your order list cleared at once."
+    ],
+    [
+      "Should I use Shopify’s automatic fulfilment or BIG’s?",
+      "If you sell only digital products, either works. If some orders contain parcels, use BIG’s option, which marks only the digital items and leaves the rest for shipping."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026",
+  "related": [
+    "does-shopify-deliver-digital-downloads-automatically",
+    "can-you-sell-digital-and-physical-products-together-on-shopify",
+    "how-to-sell-digital-products-on-shopify-without-shipping",
+    "how-do-customers-get-digital-downloads-on-shopify"
+  ]
+}

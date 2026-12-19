@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-trace-who-leaked-a-pdf-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you find out who leaked your PDF?",
+  "title": "Can You Find Out Who Leaked Your PDF?",
+  "description": "Yes, with an app. BIG invisibly marks every PDF it delivers on Shopify, so you can find out who leaked your PDF: check the copy to see its order and buyer.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads can invisibly mark every PDF it delivers with the buyer’s order. When a copy turns up online, drop it into “Trace a leaked file” (Settings > Stamping & tracing) to see the order, customer and email it went to. It only works on an unaltered copy: not one that was re-saved, printed or stripped of its metadata.",
+  "steps": [
+    "In Settings > Stamping & tracing, turn on “Invisibly mark delivered PDFs” before your next sales, because only copies delivered afterwards carry the mark.",
+    "Keep or add a visible stamp with {customer-name} or {order-number} if you also want to discourage sharing; the invisible mark works with or without it.",
+    "When you spot your PDF on a forum or file-sharing site, download that exact file and don’t open and re-save it in an editor.",
+    "Drop it into “Trace a leaked file” and click “Check file” to see the order, the customer’s name and the email address it went to.",
+    "Disable downloads for that order from the Orders screen, then ask the site hosting the copy to take it down, citing the licence on your product page."
+  ],
+  "native": "Shopify doesn’t mark or track the files you sell: it records who paid, but once a PDF is downloaded it can’t tell which order a copy came from. Without an app that marks each delivery, every buyer gets an identical file, so a leaked copy points to nobody.",
+  "good_to_know": [
+    "Marking starts when you switch it on: PDFs delivered earlier carry no mark, so a leak of an older download can’t be traced.",
+    "“No match found” means no mark could be read, not that the copy came from outside your store: re-saving, printing or stripping the metadata removes the mark.",
+    "If the copy came from a download link you created by hand, the result says so instead of naming a customer, a good reason to keep those links’ download limits low.",
+    "Treat a match as a lead rather than proof of intent: accounts and devices get shared, so contact the buyer before taking further steps."
+  ],
+  "example": "Northwind Study Notes finds its exam-revision PDF shared in a student forum, posted straight from a buyer’s download. “Trace a leaked file” returns the order and the buyer’s name and email, so the shop switches off that order’s downloads and asks the forum to remove the file.",
+  "faqs": [
+    [
+      "Does invisible marking change how my PDF looks?",
+      "No. The mark is embedded invisibly, so the pages look as you designed them, and it works with or without a visible stamp."
+    ],
+    [
+      "Can I trace leaked EPUB files, videos or images?",
+      "No. Invisible marking and “Trace a leaked file” work on PDFs only. For other formats, rely on download limits, IP bans and streaming without downloads."
+    ],
+    [
+      "Is leak tracing only on paid plans?",
+      "No. Invisible marking and “Trace a leaked file” are part of BIG on every plan, the Free plan included."
+    ]
+  ],
+  "feature": "/shopify-pdf-watermark",
+  "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+  "related": [
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-you-block-ip-addresses-on-shopify-downloads",
+    "can-you-sell-pdfs-on-shopify"
+  ]
+}

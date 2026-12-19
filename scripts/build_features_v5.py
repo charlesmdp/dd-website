@@ -96,6 +96,8 @@ def mock(kind, icon):
                 f'<div class="fx-settings"><small>Logo watermark</small><div class="fx-seg"><span>Corner</span><span>Centre</span><span class="on">Tiled</span></div>'
                 f'<label>Opacity <i style="--v:22%"></i></label><label>Size <i style="--v:48%"></i></label><label>Angle <i style="--v:62%"></i></label>'
                 f'<label class="fx-check on"><span>{check}</span>Also on JPG &amp; PNG</label>'
+                f'<label class="fx-check on"><span>{check}</span>Invisibly mark delivered PDFs</label>'
+                f'<div class="fx-ip"><small>Trace a leaked file</small><div><code>guide-copy.pdf</code><span class="fx-pill green">Match found</span></div><div><em>Order #1042 · jamie@example.com</em></div></div>'
                 f'<div class="fx-ip"><small>Most active addresses</small><div><code>203.0.113.24</code><em>41 downloads</em><span class="fx-pill red">Blocked</span></div><div><code>198.51.100.7</code><em>6 downloads</em><span class="fx-pill">Block</span></div></div></div></div>')
         return window('Stamping & tracing', page, 'wide')
     return ''

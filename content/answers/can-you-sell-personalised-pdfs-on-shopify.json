@@ -1,42 +1,42 @@
 {
- "slug": "can-you-sell-personalised-pdfs-on-shopify",
- "category": "Custom & personalised products",
- "question": "Can you sell personalised PDFs on Shopify?",
- "title": "Can You Sell Personalised PDFs on Shopify?",
- "description": "Yes, with an app. Sell personalised PDFs on Shopify with BIG: stamp each buyer’s name on every page automatically, or deliver a PDF you make to order.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. BIG Digital Downloads personalises PDFs in two ways. On paid plans, PDF stamping writes each buyer’s name, email or order number on every page of their copy, automatically. For documents built around one customer, use the made-to-order mode: collect their details with an upload field, create the PDF, then upload it to the order for BIG to deliver.",
- "steps": [
-  "Decide what you’re selling: the buyer’s name on a ready-made PDF (stamping) or a document created for them (made to order).",
-  "For stamped copies, give BIG an unprotected master PDF and a friendly stamp such as “Prepared for {customer-name}”, sized from XS to XL.",
-  "Order your own product and read your name on the pages: it should feel like a dedication, not a warning.",
-  "For one-off documents, set the product to made-to-order and add an upload field with a note for the buyer’s details.",
-  "Upload the finished PDF to the order when it’s ready; BIG emails the buyer their copy."
- ],
- "native": "Shopify has no built-in PDF stamping, so on its own every buyer downloads an identical file. Variants let you offer a choice of versions, such as language or paper size, but not a copy made for one person.",
- "good_to_know": [
-  "Stamping personalises the copy, not the content: a planner filled with the buyer’s own dates or a story starring their child has to be made to order.",
-  "The stamp variables are {shop}, {order-number}, {customer-email} and {customer-name}; think twice before printing an email address on pages people may print or pass on.",
-  "PDF stamping is a paid-plan feature. Tell buyers their name will appear on the file, so it reads as a personal touch rather than a surprise.",
-  "Variants and stamping work together: one Shopify variant per language or paper size, each delivering its own PDF with the buyer’s name stamped on it."
- ],
- "example": "Planner Lane sells a yearly planner stamped “Prepared for {customer-name}” on every page, plus a bespoke edition: buyers upload their logo with a note about their brand colours, and the designer delivers a one-off branded PDF to the order within five working days.",
- "faqs": [
-  [
-   "Can BIG build a fully custom PDF from a form automatically?",
-   "No. BIG stamps PDFs you’ve made and delivers files you upload; it doesn’t write new documents. If your own software generates PDFs, Growth and Enterprise plans offer webhooks and a REST API to connect it to your orders."
+  "slug": "can-you-sell-personalised-pdfs-on-shopify",
+  "category": "Custom & personalised products",
+  "question": "Can you sell personalised PDFs on Shopify?",
+  "title": "Can You Sell Personalised PDFs on Shopify?",
+  "description": "Yes, with an app. Sell personalised PDFs on Shopify with BIG: stamp each buyer’s name on every page automatically, or deliver a PDF you make to order.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads personalises PDFs in two ways. PDF stamping writes each buyer’s name, email or order number on their copy, on every page or only the pages you choose, automatically. For documents built around one customer, use the made-to-order mode: collect their details with an upload field, create the PDF, then upload it to the order for BIG to deliver.",
+  "steps": [
+    "Decide what you’re selling: the buyer’s name on a ready-made PDF (stamping) or a document created for them (made to order).",
+    "For stamped copies, give BIG an unprotected master PDF and a friendly stamp such as “Prepared for {customer-name}”, sized from S to XL.",
+    "Order your own product and read your name on the pages: it should feel like a dedication, not a warning.",
+    "For one-off documents, set the product to made-to-order and add an upload field with a note for the buyer’s details.",
+    "Upload the finished PDF to the order when it’s ready; BIG emails the buyer their copy."
   ],
-  [
-   "Can I personalise an EPUB edition the same way?",
-   "Stamping is designed for PDFs, so personalise the PDF edition and don’t promise a personalised EPUB."
+  "native": "Shopify has no built-in PDF stamping, so on its own every buyer downloads an identical file. Variants let you offer a choice of versions, such as language or paper size, but not a copy made for one person.",
+  "good_to_know": [
+    "Stamping personalises the copy, not the content: a planner filled with the buyer’s own dates or a story starring their child has to be made to order.",
+    "The stamp variables are {shop}, {order-number}, {customer-email} and {customer-name}; think twice before printing an email address on pages people may print or pass on.",
+    "Tell buyers their name will appear on the file, so it reads as a personal touch rather than a surprise; a dedication-style stamp can go on the first page only.",
+    "Variants and stamping work together: one Shopify variant per language or paper size, each delivering its own PDF with the buyer’s name stamped on it."
+  ],
+  "example": "Planner Lane sells a yearly planner stamped “Prepared for {customer-name}” on every page, plus a bespoke edition: buyers upload their logo with a note about their brand colours, and the designer delivers a one-off branded PDF to the order within five working days.",
+  "faqs": [
+    [
+      "Can BIG build a fully custom PDF from a form automatically?",
+      "No. BIG stamps PDFs you’ve made and delivers files you upload; it doesn’t write new documents. If your own software generates PDFs, BIG’s webhooks and REST API, included on every plan, can connect it to your orders."
+    ],
+    [
+      "Can I personalise an EPUB edition the same way?",
+      "Stamping is designed for PDFs, so personalise the PDF edition and don’t promise a personalised EPUB."
+    ]
+  ],
+  "feature": "/sell-pdfs-on-shopify",
+  "guide": "/blog/automatically-deliver-a-custom-pdf-after-purchase",
+  "related": [
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-sell-made-to-order-digital-products-on-shopify",
+    "can-customers-upload-files-on-shopify",
+    "can-you-sell-pdfs-on-shopify"
   ]
- ],
- "feature": "/sell-pdfs-on-shopify",
- "guide": "/blog/automatically-deliver-a-custom-pdf-after-purchase",
- "related": [
-  "can-you-watermark-pdfs-on-shopify",
-  "can-you-sell-made-to-order-digital-products-on-shopify",
-  "can-customers-upload-files-on-shopify",
-  "can-you-sell-pdfs-on-shopify"
- ]
 }

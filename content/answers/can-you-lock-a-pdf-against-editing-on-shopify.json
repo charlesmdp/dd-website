@@ -1,0 +1,47 @@
+{
+  "slug": "can-you-lock-a-pdf-against-editing-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you stop buyers editing the PDFs they buy?",
+  "title": "Can You Stop Buyers Editing the PDFs They Buy?",
+  "description": "Yes, with an app. BIG stops buyers editing the PDFs they buy on Shopify: each copy is stamped, then locked with a random password so it can’t simply be changed.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads can lock the PDFs it delivers against editing. Switch on PDF stamping, then “Lock PDF from being edited”: each buyer’s copy is stamped, then protected with a random password that isn’t stored anywhere, so the pages and the stamp can’t simply be edited. Buyers still open and read the file as usual.",
+  "steps": [
+    "Export your PDF without a password, because BIG can’t stamp or lock a file that is already password-protected.",
+    "In Settings > Stamping & tracing, switch on “Stamp PDF” and write a short stamp, such as “Licensed to {customer-name}”.",
+    "Set the stamp’s position, size, colour and pages so it stays readable without covering diagrams or form fields.",
+    "Turn on “Lock PDF from being edited”, which appears with the stamp settings, and save.",
+    "Buy the product yourself and open the stamped copy on a phone and a computer to check the stamp’s placement."
+  ],
+  "native": "Shopify doesn’t process the files you sell, so it can’t stamp or lock a PDF: buyers receive exactly the file you uploaded. You could add an editing password yourself before uploading, but every buyer would get the same file and BIG could no longer stamp it.",
+  "good_to_know": [
+    "The lock deters editing; it doesn’t stop copying. A buyer can still forward the file or take screenshots, and some specialist tools strip PDF restrictions.",
+    "Each copy is locked when it’s downloaded, so files buyers downloaded before you turned the lock on stay editable.",
+    "BIG stamps PDFs smaller than 50 MB and the lock comes with the stamp, so compress a very large file if you want it locked.",
+    "If buyers need to print the PDF or type into its fields, as with planners and forms, test a locked copy in common PDF apps before launch.",
+    "Pair the lock with invisible marking: the visible stamp becomes harder to remove, and a copy that leaks anyway can be traced to its order."
+  ],
+  "example": "Fernhill Patterns sells PDF quilting patterns and wants the designer’s credit to stay on every copy. With stamping and the lock on, each pattern arrives with “Pattern licensed to {customer-name}” in the bottom-right corner, and neither the stamp nor the credit can simply be edited out.",
+  "faqs": [
+    [
+      "Can I lock a PDF without a visible stamp?",
+      "No. In BIG the lock sits with the PDF stamp settings and is applied with the stamp, so stamping must be on. A small stamp, such as the order number in a bottom corner, leaves the pages almost untouched."
+    ],
+    [
+      "What if my PDF already has a password?",
+      "BIG can’t stamp or lock it, and it’s delivered without your logo watermark. Upload an unprotected version and let BIG stamp and lock each copy instead."
+    ],
+    [
+      "Can EPUB files or images be locked?",
+      "No. The lock applies to PDFs only. Delivered JPG and PNG images can carry a text stamp or your logo, but they aren’t locked."
+    ]
+  ],
+  "feature": "/shopify-pdf-watermark",
+  "guide": "/blog/pdf-stamping-on-shopify-how-to-watermark-digital-products-automatically",
+  "related": [
+    "can-you-watermark-pdfs-on-shopify",
+    "can-you-sell-pdfs-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-customers-read-pdfs-online-on-shopify"
+  ]
+}

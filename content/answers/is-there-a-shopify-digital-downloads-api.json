@@ -3,11 +3,11 @@
   "category": "Automation, AI & migration",
   "question": "Is there an API for Shopify digital downloads?",
   "title": "Is There an API for Shopify Digital Downloads?",
-  "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on Growth and Enterprise plans.",
+  "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on every plan, Free included.",
   "verdict": "yes-with-app",
-  "short_answer": "Yes, with an app. Shopify’s Admin API covers products, orders and customers but doesn’t document a dedicated resource for delivering files. BIG Digital Downloads adds a REST API, used with tokens you create in the app, and signed outgoing webhooks for events such as digital_order.purchased, file.downloaded, upload.created and course.completed. Both are available on the Growth and Enterprise plans.",
+  "short_answer": "Yes, with an app. Shopify’s Admin API covers products, orders and customers but doesn’t document a dedicated resource for delivering files. BIG Digital Downloads adds a REST API, used with tokens you create in the app, and signed outgoing webhooks for events such as digital_order.purchased, file.downloaded, upload.created and course.completed. Both are available on every plan, including Free.",
   "steps": [
-    "Move to BIG’s Growth or Enterprise plan, the plans that include the REST API and outgoing webhooks.",
+    "Install BIG on any plan: the REST API and outgoing webhooks are included from the Free plan up.",
     "Create an API token in the app for each integration and keep it in a secrets manager, never in your code.",
     "Open the API documentation linked from the app and confirm the operations you need before building.",
     "Point outgoing webhooks to an HTTPS endpoint on your server and decide which events it should act on.",
@@ -32,7 +32,7 @@
     ],
     [
       "Is the API included in every BIG plan?",
-      "No. The REST API and outgoing webhooks are part of the Growth and Enterprise plans only; Free, Starter and Pro don’t include them."
+      "Yes. The REST API and outgoing webhooks come with every plan, Free included; plans differ in storage, bandwidth and other allowances, not in API access."
     ]
   ],
   "feature": "/features",

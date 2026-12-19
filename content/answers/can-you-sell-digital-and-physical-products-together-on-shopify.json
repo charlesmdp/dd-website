@@ -18,7 +18,8 @@
     "A digital extra attached to a physical variant is sent after payment, not when the parcel arrives; say so on the product page.",
     "If you refund only part of a mixed order, decide whether the buyer keeps the download; BIG’s Orders screen can disable downloads for an order.",
     "Run a mixed test cart past your shipping rates and any free-shipping threshold before launch, so nothing surprises buyers at checkout.",
-    "Tax treatment can differ between the printed and digital parts of one order in some countries; check Shopify’s tax settings with an adviser."
+    "Tax treatment can differ between the printed and digital parts of one order in some countries; check Shopify’s tax settings with an adviser.",
+    "With “Auto-fulfill digital products” on, BIG marks the digital items as fulfilled, at once or after a delay you choose, so a mixed order shows as partially fulfilled until you fulfil the physical items."
   ],
   "example": "Hearth & Loaf sells a printed sourdough cookbook with a “Book + ebook” variant. The parcel leaves the warehouse as usual, while BIG emails the PDF and EPUB as soon as the order is paid, so the buyer can start baking before the book arrives.",
   "faqs": [

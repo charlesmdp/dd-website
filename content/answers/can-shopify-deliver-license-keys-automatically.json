@@ -1,42 +1,42 @@
 {
- "slug": "can-shopify-deliver-license-keys-automatically",
- "category": "Licence keys & software",
- "question": "Can Shopify deliver licence keys automatically?",
- "title": "Can Shopify Deliver Licence Keys Automatically?",
- "description": "Yes, with an app. Shopify alone can’t, but BIG delivers a licence key with every order automatically, from a list you import or generated at each sale.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. Shopify has no built-in licence-key delivery, but BIG Digital Downloads sends a key with every order automatically, either in the delivery email or behind a reveal link. Keys come from a list you import (.txt or .csv, organised by tags) or are generated at each sale, and BIG warns you before an imported list runs out. Activation stays with your software.",
- "steps": [
-  "Create the Shopify product for the licence, with one variant per edition if editions use different keys.",
-  "In BIG, add keys to the product: import a list under a tag, or switch to generating a key at each sale.",
-  "Bundle the installer and a setup PDF with the key if buyers need files as well; one variant can deliver several digital products.",
-  "Choose whether keys appear in the email or behind a reveal link (hidden keys, in Settings > General).",
-  "Buy the product once to check the email, then let orders run: BIG assigns one key per order."
- ],
- "native": "Shopify doesn’t assign a code to each order or email it on its own. Without an app, someone has to copy a key from a spreadsheet into every order email and keep track of which ones are already used.",
- "good_to_know": [
-  "Delivering a key isn’t activating it: your software or licensing service still decides whether a key is valid and how many devices it covers.",
-  "Imported lists can run out, so watch the low-stock alerts; generated keys never run out, but your software must be able to recognise them.",
-  "BIG assigns one key per order, so sell multi-seat licences as their own variant, such as “5 seats”, whose key your licensing system knows covers five seats.",
-  "On Growth and Enterprise, signed webhooks such as digital_order.delivered let your own systems react to each delivery."
- ],
- "example": "Tidewave sells a Pro licence for its audio plugin. Each order gets the next key from an imported CSV batch plus the installer ZIP, and a low-stock alert reminds the developer to add keys before a weekend sale.",
- "faqs": [
-  [
-   "What if a customer loses their key?",
-   "Resend the delivery email from BIG’s Orders screen. If hidden keys are on, the key list also shows whether and when the key was first viewed."
+  "slug": "can-shopify-deliver-license-keys-automatically",
+  "category": "Licence keys & software",
+  "question": "Can Shopify deliver licence keys automatically?",
+  "title": "Can Shopify Deliver Licence Keys Automatically?",
+  "description": "Yes, with an app. Shopify alone can’t, but BIG delivers a licence key with every order automatically, from a list you import or generated at each sale.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify has no built-in licence-key delivery, but BIG Digital Downloads sends a key with every order automatically, either in the delivery email or behind a reveal link. Keys come from a list you import (.txt or .csv, organised by tags) or are generated at each sale, and BIG warns you before an imported list runs out. Activation stays with your software.",
+  "steps": [
+    "Create the Shopify product for the licence, with one variant per edition if editions use different keys.",
+    "In BIG, add keys to the product: import a list under a tag, or switch to generating a key at each sale.",
+    "Bundle the installer and a setup PDF with the key if buyers need files as well; one variant can deliver several digital products.",
+    "Choose whether keys appear in the email or behind a reveal link (hidden keys, in Settings > General).",
+    "Buy the product once to check the email, then let orders run: BIG assigns one key per order."
   ],
-  [
-   "Can I take a key back after a refund?",
-   "You can withdraw a key in BIG, for example by asking Alfred, the in-app assistant, who shows a confirmation card first. A key the buyer already saw can still be typed in, so disable it in your licensing system too."
+  "native": "Shopify doesn’t assign a code to each order or email it on its own. Without an app, someone has to copy a key from a spreadsheet into every order email and keep track of which ones are already used.",
+  "good_to_know": [
+    "Delivering a key isn’t activating it: your software or licensing service still decides whether a key is valid and how many devices it covers.",
+    "Imported lists can run out, so watch the low-stock alerts; generated keys never run out, but your software must be able to recognise them.",
+    "BIG assigns one key per order, so sell multi-seat licences as their own variant, such as “5 seats”, whose key your licensing system knows covers five seats.",
+    "Signed webhooks such as digital_order.delivered, included on every plan, let your own systems react to each delivery."
+  ],
+  "example": "Tidewave sells a Pro licence for its audio plugin. Each order gets the next key from an imported CSV batch plus the installer ZIP, and a low-stock alert reminds the developer to add keys before a weekend sale.",
+  "faqs": [
+    [
+      "What if a customer loses their key?",
+      "Resend the delivery email from BIG’s Orders screen. If hidden keys are on, the key list also shows whether and when the key was first viewed."
+    ],
+    [
+      "Can I take a key back after a refund?",
+      "You can withdraw a key in BIG, for example by asking Alfred, the in-app assistant, who shows a confirmation card first. A key the buyer already saw can still be typed in, so disable it in your licensing system too."
+    ]
+  ],
+  "feature": "/sell-license-keys-on-shopify",
+  "guide": "/blog/how-to-deliver-license-keys-automatically-on-shopify",
+  "related": [
+    "can-you-generate-license-keys-on-shopify",
+    "can-you-hide-license-keys-from-shopify-emails",
+    "can-you-sell-software-on-shopify",
+    "can-you-sell-game-keys-on-shopify"
   ]
- ],
- "feature": "/sell-license-keys-on-shopify",
- "guide": "/blog/how-to-deliver-license-keys-automatically-on-shopify",
- "related": [
-  "can-you-generate-license-keys-on-shopify",
-  "can-you-hide-license-keys-from-shopify-emails",
-  "can-you-sell-software-on-shopify",
-  "can-you-sell-game-keys-on-shopify"
- ]
 }

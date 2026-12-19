@@ -9,7 +9,7 @@
   "steps": [
     "Upload the PDF to the product in BIG, unprotected if you plan to stamp it.",
     "In the product’s download options, choose streaming with downloads allowed, or streaming only.",
-    "On a paid plan, turn on PDF stamping so the online copy shows the buyer’s email or order number.",
+    "Turn on PDF stamping so the online copy shows the buyer’s email or order number.",
     "Turn on the secure-link option so the PDF loads from signed, temporary addresses.",
     "Place a test order and click “Read online” on a phone to check the pages are comfortable to read."
   ],

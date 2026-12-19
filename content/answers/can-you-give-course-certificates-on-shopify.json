@@ -11,7 +11,7 @@
     "Turn on the certificate of completion in the course’s settings.",
     "Write the “course completed” email in your own words, with a line on how to share the certificate.",
     "Complete the course as a test student to see the public certificate page and the PDF.",
-    "On Growth or Enterprise, use the course.completed webhook to start a follow-up in your CRM, such as an offer for the next course."
+    "Use the course.completed webhook to start a follow-up in your CRM, such as an offer for the next course."
   ],
   "native": "Shopify doesn’t track whether a customer finished a course, so it can’t issue certificates. Without a course app you would make and email each certificate by hand or wire up a separate certificate tool.",
   "good_to_know": [

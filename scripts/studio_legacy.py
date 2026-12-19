@@ -17,12 +17,12 @@ def register():
         'A one-page cover followed by a four-page workbook produces one five-page PDF, with the original pages in that order.',
         [('Can I change the file order?', 'Yes. Use the move up and move down controls before merging.'),('What is the file limit?', 'Choose between two and twenty unlocked PDFs, with a combined size of up to 50 MiB.'),('What happens to signatures and forms?', 'The tool copies pages. Document-level forms, digital signatures, attachments and bookmarks may not survive the merge.')], 'number pdfmark','/sell-ebooks-on-shopify')
     add('bandwidth','files','bandwidth-calculator','Download bandwidth calculator','Estimate monthly bandwidth',
-        'Estimate monthly transfer for a digital download catalogue and compare it with BIG’s listed paid-plan capacity.',
+        'Estimate monthly transfer for a digital download catalogue and see which BIG plan, from Free to Enterprise, fits it.',
         'Estimate my usage','Monthly transfer','150 GB / month',
         ['Enter average file size and monthly orders.', 'Allow for repeat downloads and enter total catalogue storage.', 'Review the estimate and confirm current billing terms in the app.'],
         'Storage measures what sits on the shelf. Bandwidth measures what is delivered. Two catalogues of the same size can use very different amounts of transfer if one product sells more often.',
         'A 100 MB file delivered 1.5 times for each of 1,000 orders transfers roughly 150 GB in decimal units.',
-        [('Are storage and bandwidth added together?', 'No. The tool checks both limits separately when comparing paid-plan capacity.'),('Is the result an invoice?', 'No. It is a scenario based on the inputs and the listed plan assumptions. Confirm your actual subscription and any overages in the app.'),('Does this include the free plan?', 'No. The plan comparison estimates paid-plan capacity only. The transfer calculation itself is independent of the plan.')], 'download zip','/features')
+        [('Are storage and bandwidth added together?', 'No. The tool checks both limits separately when comparing plan capacity.'),('Is the result an invoice?', 'No. It is a scenario based on the inputs and the listed plan assumptions. Confirm your actual subscription and any overages in the app.'),('Does this include the free plan?', 'Yes. The Free plan fits up to 10 orders, 2 GB of storage and 500 MB of transfer a month; above that, the tool suggests the smallest paid plan whose storage and bandwidth fit.')], 'download zip','/features')
     add('qr','launch','custom-qr-code-generator','QR code generator','Create a QR code',
         'Turn a public product link into a downloadable SVG QR code for an insert, printable guide or launch poster.',
         'Create QR code','Scalable QR code','product-link.svg',

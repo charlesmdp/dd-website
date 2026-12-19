@@ -123,7 +123,7 @@
   },
   "/tools/bandwidth-calculator": {
     "title": "Free Download bandwidth calculator | BIG Digital Downloads",
-    "description": "Estimate monthly transfer for a digital download catalogue and compare it with BIG\u2019s listed paid-plan capacity."
+    "description": "Estimate monthly transfer for a digital download catalogue and see which BIG plan, from Free to Enterprise, fits it."
   },
   "/tools/custom-qr-code-generator": {
     "title": "Free QR code generator | BIG Digital Downloads",
@@ -495,8 +495,8 @@
     "lastmod": "2026-12-18"
   },
   "/shopify-pdf-watermark": {
-    "title": "Shopify PDF Watermark: Logo & Buyer Stamps | BIG",
-    "description": "Watermark PDFs on Shopify with your logo and buyer details, block abusive IP addresses and limit downloads to discourage sharing of your files.",
+    "title": "Shopify PDF Watermark, Stamping & Leak Tracing | BIG",
+    "description": "Watermark PDFs on Shopify with your logo and buyer details, mark every copy invisibly to trace leaks, lock PDFs and block IP addresses that share links.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-sell-digital-products-on-shopify": {
@@ -546,7 +546,7 @@
   },
   "/shopify-questions/can-you-sell-ebooks-on-shopify": {
     "title": "Can You Sell Ebooks on Shopify? | BIG",
-    "description": "Yes, you can sell ebooks on Shopify. BIG Digital Downloads delivers PDF and EPUB files after payment, stamps PDFs on paid plans and gives away sample chapters.",
+    "description": "Yes, you can sell ebooks on Shopify. BIG Digital Downloads delivers PDF and EPUB files after payment, stamps PDFs with the buyer\u2019s name and gives away samples.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-sell-printables-on-shopify": {
@@ -716,12 +716,12 @@
   },
   "/shopify-questions/can-you-watermark-pdfs-on-shopify": {
     "title": "Can You Watermark PDFs on Shopify? | BIG",
-    "description": "Yes, with an app. BIG stamps PDFs on Shopify as they\u2019re delivered: the buyer\u2019s name, email or order number on every page (paid plans), plus your logo.",
+    "description": "Yes, with an app. BIG stamps PDFs on Shopify as they\u2019re delivered: the buyer\u2019s name, email or order number, your logo and an invisible mark that traces leaks.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-limit-downloads-on-shopify": {
     "title": "Can You Limit Downloads on Shopify? | BIG",
-    "description": "Yes, with an app. BIG lets you limit downloads on Shopify per product (paid plans), add an access duration and reset a buyer\u2019s limit from the Orders screen.",
+    "description": "Yes, with an app. BIG lets you limit downloads on Shopify for each product, add an access duration and reset a genuine buyer\u2019s limit from the Orders screen.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-stop-people-sharing-digital-downloads-on-shopify": {
@@ -736,7 +736,27 @@
   },
   "/shopify-questions/can-download-links-expire-on-shopify": {
     "title": "Can Shopify Download Links Expire? | BIG",
-    "description": "Yes, with an app. BIG makes Shopify download links expire: set an access duration per product, cap downloads on paid plans or disable a single order\u2019s access.",
+    "description": "Yes, with an app. BIG makes Shopify download links expire: set an access duration per product, cap the number of downloads or disable a single order\u2019s access.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-trace-who-leaked-a-pdf-on-shopify": {
+    "title": "Can You Find Out Who Leaked Your PDF? | BIG",
+    "description": "Yes, with an app. BIG invisibly marks every PDF it delivers on Shopify, so you can find out who leaked your PDF: check the copy to see its order and buyer.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-hold-digital-delivery-for-high-risk-orders-on-shopify": {
+    "title": "Can You Hold Digital Delivery for High-Risk Shopify Orders? | BIG",
+    "description": "Yes, with an app. BIG can hold digital delivery for high-risk orders on Shopify: the buyer gets no download until you review the order and send it yourself.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-revoke-download-access-after-a-refund-on-shopify": {
+    "title": "Can You Revoke Downloads After a Refund or Cancellation? | BIG",
+    "description": "Yes, with an app. BIG revokes download access when a Shopify order is cancelled, lets you switch it off by hand after a refund and closes course access too.",
+    "lastmod": "2026-12-18"
+  },
+  "/shopify-questions/can-you-lock-a-pdf-against-editing-on-shopify": {
+    "title": "Can You Stop Buyers Editing the PDFs They Buy? | BIG",
+    "description": "Yes, with an app. BIG stops buyers editing the PDFs they buy on Shopify: each copy is stamped, then locked with a random password so it can\u2019t simply be changed.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/how-do-customers-get-digital-downloads-on-shopify": {
@@ -769,6 +789,11 @@
     "description": "Yes. In BIG, replace a product\u2019s file and email past buyers that their files were updated, so fixes and new versions reach everyone who already bought.",
     "lastmod": "2026-12-18"
   },
+  "/shopify-questions/can-shopify-fulfil-digital-orders-automatically": {
+    "title": "Can Shopify Mark Digital Orders as Fulfilled Automatically? | BIG",
+    "description": "Yes. Shopify can fulfil whole orders automatically, and BIG marks only the digital items as fulfilled, at once or after a delay, leaving parcels open to ship.",
+    "lastmod": "2026-12-18"
+  },
   "/shopify-questions/can-you-give-a-free-download-for-an-email-on-shopify": {
     "title": "Can You Give a Free Download for an Email on Shopify? | BIG",
     "description": "Yes. BIG\u2019s free download forms send visitors a PDF or file by email in exchange for their address, from a page or pop-up, with sign-ups you export as CSV.",
@@ -786,12 +811,12 @@
   },
   "/shopify-questions/is-there-a-shopify-digital-downloads-api": {
     "title": "Is There an API for Shopify Digital Downloads? | BIG",
-    "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on Growth and Enterprise plans.",
+    "description": "Yes, with BIG: a REST API with app-created tokens and signed webhooks for purchases, downloads, uploads, leads and courses, on every plan, Free included.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-connect-shopify-digital-downloads-to-zapier": {
     "title": "Can You Connect Shopify Digital Downloads to Zapier or Make? | BIG",
-    "description": "Yes, via webhooks: on Growth and Enterprise, BIG sends signed events such as purchases, downloads, uploads and sign-ups to a Zapier or Make webhook URL.",
+    "description": "Yes, via webhooks: on every plan, Free included, BIG sends signed events such as purchases, downloads, uploads and sign-ups to a Zapier or Make webhook URL.",
     "lastmod": "2026-12-18"
   },
   "/shopify-questions/can-you-import-past-digital-orders-on-shopify": {
@@ -809,9 +834,14 @@
     "description": "Yes. Alfred, the AI assistant in BIG, puts files on sale, manages licence keys, creates download links and drafts courses, after you confirm each action.",
     "lastmod": "2026-12-18"
   },
+  "/shopify-questions/can-ai-suggest-digital-products-to-sell-on-shopify": {
+    "title": "Can AI Suggest Digital Products to Sell on Shopify? | BIG",
+    "description": "Yes, with an app. BIG\u2019s Product ideas menu uses AI to suggest digital products to sell in your Shopify store, each with a suggested price and an effort level.",
+    "lastmod": "2026-12-18"
+  },
   "/shopify-questions": {
     "title": "Can I Do This on Shopify? Digital Product Questions | BIG",
-    "description": "Straight answers to 62 questions about selling digital products on Shopify: courses, licence keys, uploads, streaming, PDFs, protection and more.",
+    "description": "Straight answers to 68 questions about selling digital products on Shopify: courses, licence keys, uploads, streaming, PDFs, protection and more.",
     "lastmod": "2026-12-18"
   },
   "/ai": {

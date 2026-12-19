@@ -1,0 +1,46 @@
+{
+  "slug": "can-you-revoke-download-access-after-a-refund-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you revoke download access after a refund or cancellation?",
+  "title": "Can You Revoke Downloads After a Refund or Cancellation?",
+  "description": "Yes, with an app. BIG revokes download access when a Shopify order is cancelled, lets you switch it off by hand after a refund and closes course access too.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads closes access automatically when a Shopify order is cancelled, once you turn on “Disable download when order is cancelled” in Settings > General. A refund without cancellation doesn’t trigger it, so switch downloads off for that order from the Orders screen. Course access closes when an order is cancelled or fully refunded.",
+  "steps": [
+    "Open Settings > General in BIG and turn on “Disable download when order is cancelled”, so cancelling an order in Shopify closes its downloads.",
+    "When you refund an order without cancelling it, find it in BIG’s Orders screen and choose Disable downloads from its ⋯ menu.",
+    "Check course buyers in the Students tab: access closes on a cancelled or fully refunded order, and you can withdraw it by hand in other cases.",
+    "Add a line to your refund policy saying that access to downloads and courses ends when an order is refunded or cancelled.",
+    "Switch access back on from the same menu if a refund is reversed or was made by mistake."
+  ],
+  "native": "Shopify handles the refund or cancellation itself, but it doesn’t reach into what a delivery app has already sent: download links keep working unless the app closes them. Whether that happens automatically depends on your delivery app and its settings.",
+  "good_to_know": [
+    "Closing access stops future downloads and online viewing, but files already downloaded stay on the buyer’s device; stamping and invisible marking help against refund abuse.",
+    "Partial refunds, such as a goodwill discount, never close access on their own, which is usually what you want.",
+    "For licence keys, the key list shows whether a hidden key was ever revealed; a key nobody viewed can be withdrawn from the order and go back to your stock.",
+    "Consumer rules on refunds for digital content vary by country, so check what applies where you sell before writing your policy."
+  ],
+  "example": "Lumen Audio refunds a customer who bought the wrong sample pack and cancels the order in Shopify. Because “Disable download when order is cancelled” is on, the download page stops opening without any extra step, and the right pack is sold in a new order.",
+  "faqs": [
+    [
+      "Does a refund in Shopify switch off downloads by itself?",
+      "Not for downloads. BIG closes them automatically when the order is cancelled and the setting is on; for a refund without cancellation, switch downloads off from the Orders screen."
+    ],
+    [
+      "Can I give access back later?",
+      "Yes. Switch download access back on for the order from the same menu, and restore a student’s course access from the Students tab."
+    ],
+    [
+      "Can Alfred switch off an order’s downloads?",
+      "Yes. Ask Alfred in your own words; he shows a confirmation card first, warning that the customer’s download links will stop working, and acts only once you confirm."
+    ]
+  ],
+  "feature": "/features",
+  "guide": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026",
+  "related": [
+    "can-download-links-expire-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-you-hide-license-keys-from-shopify-emails",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

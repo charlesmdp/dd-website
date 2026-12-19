@@ -15,10 +15,11 @@
   ],
   "native": "Shopify itself doesn’t send files: an order for a digital item is just a paid order until an app fulfils it. The free Shopify Digital Products app automates delivery for straightforward files and links, which customers can also reach from their account.",
   "good_to_know": [
-    "Delivery follows payment: if you accept manual methods such as bank transfers, test what the buyer sees before the order is marked as paid.",
+    "Delivery follows payment: an authorised payment delivers once it’s captured, and with manual methods such as bank transfers, test what the buyer sees before the order is marked as paid.",
     "Buyers have three ways back to their files (the email, the order status page and their account), so a deleted email isn’t a dead end.",
     "Delivery emails can land in spam; a custom sender address on your own domain (paid plans, Settings > General > Custom sender) makes them easier to recognise.",
-    "Made-to-order products aren’t instant by design: state the turnaround on the product page, and BIG emails the buyer when you upload the finished file."
+    "Made-to-order products aren’t instant by design: state the turnaround on the product page, and BIG emails the buyer when you upload the finished file.",
+    "With “Check for fraud” switched on, orders that Shopify rates as high risk are held, and the buyer receives nothing until you accept the order."
   ],
   "example": "Willow Desk Planners sells a 2027 digital planner. A buyer pays at 11 pm, the delivery email arrives straight away and the thank-you page already shows the download button, so nobody waits for the shop owner to wake up.",
   "faqs": [

@@ -1,46 +1,46 @@
 {
- "slug": "can-you-limit-downloads-on-shopify",
- "category": "Protection & access",
- "question": "Can you limit downloads on Shopify?",
- "title": "Can You Limit Downloads on Shopify?",
- "description": "Yes, with an app. BIG lets you limit downloads on Shopify per product (paid plans), add an access duration and reset a buyer’s limit from the Orders screen.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. BIG Digital Downloads lets you set a download limit for each product on paid plans, and an access duration if downloads should stop after a period. When a genuine buyer runs out of attempts, reset their limit from the Orders screen. Streaming isn’t counted against the limit, so “Watch online” or “Read online” never uses up downloads.",
- "steps": [
-  "Open the product in BIG and set the download limit, leaving room for a failed attempt and a second device.",
-  "Add an access duration if the offer is time-limited, such as a replay available for 30 days.",
-  "Tell buyers about the limit before they reach it: one line in the product description and in BIG’s delivery email text is enough.",
-  "Reset a customer’s limit from the Orders screen when they ask for help.",
-  "Disable downloads for an order that’s clearly being abused, and block the IP addresses involved."
- ],
- "native": "Shopify itself doesn’t count downloads. Whether a purchase can be downloaded once, five times or forever is decided by the app that delivers the files, so check what your delivery app offers.",
- "good_to_know": [
-  "Too strict a limit punishes honest buyers, after a dropped connection or a new phone, and doesn’t stop someone sharing a file they already downloaded.",
-  "There’s no perfect number: allow enough attempts for a failed download and a new device, then adjust if support requests pile up.",
-  "Download limits are included in every paid plan.",
-  "Alfred, BIG’s assistant, can create a one-off download link with its own limit, handy for a press copy or a replacement."
- ],
- "example": "Harbour Press sells a 300 MB photography ebook with five downloads per purchase. When a reader’s laptop dies after two downloads and a failed third, the shop resets her limit from the Orders screen and she downloads the book again on her new machine.",
- "faqs": [
-  [
-   "What happens when a buyer reaches the limit?",
-   "Downloads stop for that purchase until you reset the limit from the Orders screen. A genuine buyer usually just needs that reset, which takes a moment."
+  "slug": "can-you-limit-downloads-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you limit downloads on Shopify?",
+  "title": "Can You Limit Downloads on Shopify?",
+  "description": "Yes, with an app. BIG lets you limit downloads on Shopify for each product, add an access duration and reset a genuine buyer’s limit from the Orders screen.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads lets you set a download limit for each product, and an access duration if downloads should stop after a period. When a genuine buyer runs out of attempts, reset their limit from the Orders screen. Streaming isn’t counted against the limit, so “Watch online” or “Read online” never uses up downloads.",
+  "steps": [
+    "Open the product in BIG and set the download limit, leaving room for a failed attempt and a second device.",
+    "Add an access duration if the offer is time-limited, such as a replay available for 30 days.",
+    "Tell buyers about the limit before they reach it: one line in the product description and in BIG’s delivery email text is enough.",
+    "Reset a customer’s limit from the Orders screen when they ask for help.",
+    "Disable downloads for an order that’s clearly being abused, and block the IP addresses involved."
   ],
-  [
-   "Can I change the rules for one customer?",
-   "Yes, order by order: reset the download limit, or disable downloads entirely, from the Orders screen."
+  "native": "Shopify itself doesn’t count downloads. Whether a purchase can be downloaded once, five times or forever is decided by the app that delivers the files, so check what your delivery app offers.",
+  "good_to_know": [
+    "Too strict a limit punishes honest buyers, after a dropped connection or a new phone, and doesn’t stop someone sharing a file they already downloaded.",
+    "There’s no perfect number: allow enough attempts for a failed download and a new device, then adjust if support requests pile up.",
+    "Download limits work on every BIG plan; on the Free plan, all downloads also stop for the month once 10 orders or 500 MB of transfer are reached.",
+    "Alfred, BIG’s assistant, can create a one-off download link with its own limit, handy for a press copy or a replacement."
   ],
-  [
-   "Does a download limit stop sharing?",
-   "Not on its own. It caps how often your link can be used, so one purchase can’t feed hundreds of downloads, but a file already saved can still be copied. Pair it with PDF stamping."
+  "example": "Harbour Press sells a 300 MB photography ebook with five downloads per purchase. When a reader’s laptop dies after two downloads and a failed third, the shop resets her limit from the Orders screen and she downloads the book again on her new machine.",
+  "faqs": [
+    [
+      "What happens when a buyer reaches the limit?",
+      "Downloads stop for that purchase until you reset the limit from the Orders screen. A genuine buyer usually just needs that reset, which takes a moment."
+    ],
+    [
+      "Can I change the rules for one customer?",
+      "Yes, order by order: reset the download limit, or disable downloads entirely, from the Orders screen."
+    ],
+    [
+      "Does a download limit stop sharing?",
+      "Not on its own. It caps how often your link can be used, so one purchase can’t feed hundreds of downloads, but a file already saved can still be copied. Pair it with PDF stamping or invisible marking, so a shared copy points back to its order."
+    ]
+  ],
+  "feature": "/shopify-pdf-watermark",
+  "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
+  "related": [
+    "can-download-links-expire-on-shopify",
+    "can-customers-re-download-purchases-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-you-block-ip-addresses-on-shopify-downloads"
   ]
- ],
- "feature": "/shopify-pdf-watermark",
- "guide": "/blog/how-to-protect-digital-products-from-piracy-on-shopify-(5-layers)",
- "related": [
-  "can-download-links-expire-on-shopify",
-  "can-customers-re-download-purchases-on-shopify",
-  "can-you-stop-people-sharing-digital-downloads-on-shopify",
-  "can-you-block-ip-addresses-on-shopify-downloads"
- ]
 }

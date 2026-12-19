@@ -1,46 +1,46 @@
 {
- "slug": "can-you-sell-made-to-order-digital-products-on-shopify",
- "category": "Custom & personalised products",
- "question": "Can you sell made-to-order digital products on Shopify?",
- "title": "Can You Sell Made-to-Order Digital Products on Shopify?",
- "description": "Yes, with an app. Sell made-to-order digital products on Shopify with BIG: buyers pay first, you create the file, and BIG emails it once you upload it.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. BIG Digital Downloads has a custom (made-to-order) product mode: the customer pays through your normal Shopify checkout, you create their file afterwards, then upload the finished file to that order and BIG emails the buyer their download. Add BIG’s upload field to collect photos, logos or briefs with the order, so the work starts with everything you need.",
- "steps": [
-  "Create the Shopify product and untick “This is a physical product” so checkout doesn’t ask for a shipping address.",
-  "In BIG, connect the product and choose the custom (made-to-order) mode instead of instant delivery.",
-  "Add an upload field with a customer note if you need the buyer’s photos, logo or instructions to do the work.",
-  "When an order arrives, create the file, then upload it to that order; BIG sends the buyer their delivery email automatically.",
-  "If the buyer can’t find the email, resend it from BIG’s Orders screen."
- ],
- "native": "Shopify will take payment for something you haven’t made yet, but it has no built-in way to attach a finished file to one specific order and deliver it. Without an app, you’d send each finished file to its buyer yourself, by email or through a file-sharing link.",
- "good_to_know": [
-  "Promise a realistic turnaround on the product page, such as “delivered within 5 working days”, and keep to it; buyers accept waiting when they know how long.",
-  "Write down what’s included before the first sale: the number of revisions, the file formats, and what happens if the customer’s input is unusable.",
-  "Refund and withdrawal rules for personalised digital work differ between countries; check the ones that apply to your buyers or ask an adviser.",
-  "The finished file can be any type BIG delivers: a PDF plan, a PNG illustration, an MP3 voice message or a ZIP of design files."
- ],
- "example": "Little Atlas draws illustrated family maps. Buyers upload a few photos and list their favourite places in the note; about a week later the illustrator uploads a print-ready PDF to the order, and BIG emails the download.",
- "faqs": [
-  [
-   "What kinds of products suit made-to-order?",
-   "Anything you create for one person after they pay: portraits, logos, personalised plans, edited photos, voice-overs or bespoke reports. If every buyer gets the same file, instant delivery is simpler."
+  "slug": "can-you-sell-made-to-order-digital-products-on-shopify",
+  "category": "Custom & personalised products",
+  "question": "Can you sell made-to-order digital products on Shopify?",
+  "title": "Can You Sell Made-to-Order Digital Products on Shopify?",
+  "description": "Yes, with an app. Sell made-to-order digital products on Shopify with BIG: buyers pay first, you create the file, and BIG emails it once you upload it.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads has a custom (made-to-order) product mode: the customer pays through your normal Shopify checkout, you create their file afterwards, then upload the finished file to that order and BIG emails the buyer their download. Add BIG’s upload field to collect photos, logos or briefs with the order, so the work starts with everything you need.",
+  "steps": [
+    "Create the Shopify product and untick “This is a physical product” so checkout doesn’t ask for a shipping address.",
+    "In BIG, connect the product and choose the custom (made-to-order) mode instead of instant delivery.",
+    "Add an upload field with a customer note if you need the buyer’s photos, logo or instructions to do the work.",
+    "When an order arrives, create the file, then upload it to that order; BIG sends the buyer their delivery email automatically.",
+    "If the buyer can’t find the email, resend it from BIG’s Orders screen."
   ],
-  [
-   "Is made-to-order the same as personalising a PDF automatically?",
-   "No. BIG’s PDF stamping, on paid plans, writes each buyer’s name or order number on a file you made once, with no extra work. Made-to-order means creating something unique before delivery."
+  "native": "Shopify will take payment for something you haven’t made yet, but it has no built-in way to attach a finished file to one specific order and deliver it. Without an app, you’d send each finished file to its buyer yourself, by email or through a file-sharing link.",
+  "good_to_know": [
+    "Promise a realistic turnaround on the product page, such as “delivered within 5 working days”, and keep to it; buyers accept waiting when they know how long.",
+    "Write down what’s included before the first sale: the number of revisions, the file formats, and what happens if the customer’s input is unusable.",
+    "Refund and withdrawal rules for personalised digital work differ between countries; check the ones that apply to your buyers or ask an adviser.",
+    "The finished file can be any type BIG delivers: a PDF plan, a PNG illustration, an MP3 voice message or a ZIP of design files."
   ],
-  [
-   "Do buyers need an account to receive the finished file?",
-   "No. When you upload the finished file, BIG’s delivery email gives them their download straight away."
+  "example": "Little Atlas draws illustrated family maps. Buyers upload a few photos and list their favourite places in the note; about a week later the illustrator uploads a print-ready PDF to the order, and BIG emails the download.",
+  "faqs": [
+    [
+      "What kinds of products suit made-to-order?",
+      "Anything you create for one person after they pay: portraits, logos, personalised plans, edited photos, voice-overs or bespoke reports. If every buyer gets the same file, instant delivery is simpler."
+    ],
+    [
+      "Is made-to-order the same as personalising a PDF automatically?",
+      "No. BIG’s PDF stamping writes each buyer’s name or order number on a file you made once, with no extra work. Made-to-order means creating something unique before delivery."
+    ],
+    [
+      "Do buyers need an account to receive the finished file?",
+      "No. When you upload the finished file, BIG’s delivery email gives them their download straight away."
+    ]
+  ],
+  "feature": "/shopify-file-upload-field",
+  "guide": "/blog/how-to-sell-art-online-from-digital-prints-to-licenses",
+  "related": [
+    "can-customers-upload-files-on-shopify",
+    "can-customers-send-a-file-after-checkout-on-shopify",
+    "can-you-sell-personalised-pdfs-on-shopify",
+    "can-you-take-preorders-for-digital-products-on-shopify"
   ]
- ],
- "feature": "/shopify-file-upload-field",
- "guide": "/blog/how-to-sell-art-online-from-digital-prints-to-licenses",
- "related": [
-  "can-customers-upload-files-on-shopify",
-  "can-customers-send-a-file-after-checkout-on-shopify",
-  "can-you-sell-personalised-pdfs-on-shopify",
-  "can-you-take-preorders-for-digital-products-on-shopify"
- ]
 }

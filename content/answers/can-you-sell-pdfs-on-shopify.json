@@ -5,18 +5,18 @@
   "title": "Can You Sell PDFs on Shopify?",
   "description": "Yes, you can sell PDFs on Shopify. BIG Digital Downloads delivers them right after payment, can stamp buyer details on each page and lets buyers read online.",
   "verdict": "yes-with-app",
-  "short_answer": "Yes, with an app. Shopify sells the product, and BIG Digital Downloads delivers the PDF as soon as the order is paid, through the delivery email, a download button on the thank-you page and the customer’s account. Paid plans can stamp every page with the buyer’s name, email or order number and add download limits. BIG can also watermark PDFs with your logo or let buyers read them online.",
+  "short_answer": "Yes, with an app. Shopify sells the product, and BIG Digital Downloads delivers the PDF as soon as the order is paid, through the delivery email, a download button on the thank-you page and the customer’s account. BIG can stamp every page with the buyer’s name, email or order number and add download limits. It can also watermark PDFs with your logo or let buyers read them online.",
   "steps": [
     "Export the PDF without password protection, since stamping needs an unprotected file, and keep image sizes sensible for phones.",
     "Create the Shopify product with a few inside-page previews and untick “This is a physical product”.",
     "In BIG, attach the PDF to the product, or to each variant if you sell several editions.",
-    "On a paid plan, switch on stamping with {customer-name} and {order-number}, placed diagonally or bottom-centre, in a size from XS to XL.",
+    "Switch on stamping with {customer-name} and {order-number}, choose a position such as the middle or bottom centre, and pick a size from S to XL.",
     "Buy it yourself and check the stamped copy on a phone and on a computer."
   ],
   "native": "Shopify has no built-in PDF delivery or stamping. The free Shopify Digital Products app can attach a PDF to a product and deliver it, which suits a shop with a handful of unprotected files.",
   "good_to_know": [
     "Stamping discourages sharing because every copy carries the buyer’s details; it can’t stop someone copying, printing or screenshotting the file.",
-    "Password-protected or encrypted PDFs can’t be stamped, so upload a normal export and let BIG add the stamp.",
+    "Password-protected or encrypted PDFs can’t be stamped, so upload a normal export and let BIG add the stamp and, if you wish, lock the copy against editing.",
     "Your logo can be added too, as a corner mark, a centred mark or a tiled pattern, on every page or only selected ones, with or without the buyer stamp.",
     "When you publish a corrected edition, replace the file in BIG and choose to email past buyers that their PDF was updated."
   ],
@@ -28,7 +28,7 @@
     ],
     [
       "Is PDF stamping included in the Free plan?",
-      "No. Stamping, download limits and a custom sender email come with paid plans; the Free plan covers delivery with 250 MB of storage and 50 orders."
+      "Yes. Stamping, logo watermarks, invisible marking and download limits work on every plan. The Free plan’s limits are 2 GB of storage, 500 MB of monthly bandwidth and 10 orders a month; a custom sender address needs a paid plan."
     ]
   ],
   "feature": "/sell-pdfs-on-shopify",

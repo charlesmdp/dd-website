@@ -1,46 +1,46 @@
 {
- "slug": "can-customers-upload-files-on-shopify",
- "category": "Custom & personalised products",
- "question": "Can customers upload files on a Shopify product page?",
- "title": "Can Customers Upload Files on a Shopify Product Page?",
- "description": "Yes, with an app. BIG adds a file upload field to Shopify product pages: customers attach photos or files, crop images, or send them after checkout.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. Shopify has no built-in file-upload field, but BIG Digital Downloads adds one to the product pages you choose. Customers attach a photo or document before “Add to cart”, crop photos to the shape you need and leave a note, or tick “I’ll send my file later”. Every file arrives with its order in BIG’s “Received files” tab, ready to review.",
- "steps": [
-  "Create an upload field in BIG and choose where it appears: all products, selected products, a collection or a tag.",
-  "Set the accepted file types and maximum size, and set up cropping if photos must fit a particular shape.",
-  "Add a customer note for instructions, such as a name to print, and translate the field’s texts if you sell in several languages.",
-  "Place one test order with a file attached and another using “I’ll send my file later”, to see both routes as a customer would.",
-  "Open the “Received files” tab to preview each file with its customer and order, download it alone or in a ZIP, and approve it."
- ],
- "native": "Shopify has no built-in way for customers to upload a file on a product page, and its free Digital Products app delivers files to buyers rather than collecting files from them. Without an app, merchants usually ask for photos by email after the order and match each message to its order by hand.",
- "good_to_know": [
-  "Executable files and web pages are refused whatever their name, so a renamed program can’t slip through disguised as a photo.",
-  "Upload size and the number of uploads per month depend on your BIG plan. Large files are sent in parts, but check your plan before promising a maximum size on the page.",
-  "Uploaded photos and documents are personal data: accept only the file types you need and mention uploads in your privacy policy.",
-  "If a file isn’t usable, request another one from “Received files” with a short message; the customer’s new upload replaces the old one on the order."
- ],
- "example": "Paw & Pencil sells digital pet portraits. Its product page asks for one photo, cropped square, plus a note with the pet’s name, so each order reaches the illustrator with everything she needs to start drawing.",
- "faqs": [
-  [
-   "Does the upload field work on physical products?",
-   "Yes. You choose which products show the field, so it suits printed gifts such as mugs, posters or canvases made from a customer’s photo, as well as digital work like portraits or logo designs."
+  "slug": "can-customers-upload-files-on-shopify",
+  "category": "Custom & personalised products",
+  "question": "Can customers upload files on a Shopify product page?",
+  "title": "Can Customers Upload Files on a Shopify Product Page?",
+  "description": "Yes, with an app. BIG adds a file upload field to Shopify product pages: customers attach photos or files, crop images, or send them after checkout.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify has no built-in file-upload field, but BIG Digital Downloads adds one to the product pages you choose. Customers attach a photo or document before “Add to cart”, crop photos to the shape you need and leave a note, or tick “I’ll send my file later”. Every file arrives with its order in BIG’s “Received files” tab, ready to review.",
+  "steps": [
+    "Create an upload field in BIG and choose where it appears: all products, selected products, a collection or a tag.",
+    "Set the accepted file types and maximum size, and set up cropping if photos must fit a particular shape.",
+    "Add a customer note for instructions, such as a name to print, and translate the field’s texts if you sell in several languages.",
+    "Place one test order with a file attached and another using “I’ll send my file later”, to see both routes as a customer would.",
+    "Open the “Received files” tab to preview each file with its customer and order, download it alone or in a ZIP, and approve it."
   ],
-  [
-   "How long are uploaded files kept?",
-   "For the retention period you set in BIG. Files attached to carts that never became orders are deleted automatically, so abandoned uploads don’t pile up."
+  "native": "Shopify has no built-in way for customers to upload a file on a product page, and its free Digital Products app delivers files to buyers rather than collecting files from them. Without an app, merchants usually ask for photos by email after the order and match each message to its order by hand.",
+  "good_to_know": [
+    "Executable files and web pages are refused whatever their name, so a renamed program can’t slip through disguised as a photo.",
+    "Upload limits depend on your BIG plan, from 100 customer uploads a month of up to 25 MB each on Free to unlimited uploads of up to 10 GB each on Enterprise. Large files are sent in parts, but promise only the size your plan accepts.",
+    "Uploaded photos and documents are personal data: accept only the file types you need and mention uploads in your privacy policy.",
+    "If a file isn’t usable, request another one from “Received files” with a short message; the customer’s new upload replaces the old one on the order."
   ],
-  [
-   "Can uploads feed my print or production workflow?",
-   "On Growth and Enterprise plans, BIG sends an upload.created webhook when a customer attaches a file, so your own system or an automation tool can pick it up. On other plans, download files from “Received files”, one by one or as a ZIP."
+  "example": "Paw & Pencil sells digital pet portraits. Its product page asks for one photo, cropped square, plus a note with the pet’s name, so each order reaches the illustrator with everything she needs to start drawing.",
+  "faqs": [
+    [
+      "Does the upload field work on physical products?",
+      "Yes. You choose which products show the field, so it suits printed gifts such as mugs, posters or canvases made from a customer’s photo, as well as digital work like portraits or logo designs."
+    ],
+    [
+      "How long are uploaded files kept?",
+      "For the retention period you set in BIG. Files attached to carts that never became orders are deleted automatically, so abandoned uploads don’t pile up."
+    ],
+    [
+      "Can uploads feed my print or production workflow?",
+      "Yes. On every plan, BIG sends an upload.created webhook when a customer attaches a file, so your own system or an automation tool can pick it up. You can also download files from “Received files”, one by one or as a ZIP."
+    ]
+  ],
+  "feature": "/shopify-file-upload-field",
+  "guide": "/blog/automatically-deliver-a-custom-pdf-after-purchase",
+  "related": [
+    "can-customers-send-a-file-after-checkout-on-shopify",
+    "can-you-sell-made-to-order-digital-products-on-shopify",
+    "can-you-sell-personalised-pdfs-on-shopify",
+    "can-you-connect-shopify-digital-downloads-to-zapier"
   ]
- ],
- "feature": "/shopify-file-upload-field",
- "guide": "/blog/automatically-deliver-a-custom-pdf-after-purchase",
- "related": [
-  "can-customers-send-a-file-after-checkout-on-shopify",
-  "can-you-sell-made-to-order-digital-products-on-shopify",
-  "can-you-sell-personalised-pdfs-on-shopify",
-  "can-you-connect-shopify-digital-downloads-to-zapier"
- ]
 }

@@ -17,8 +17,9 @@
   "good_to_know": [
     "Uploaded video counts towards your plan’s monthly bandwidth when students watch; videos embedded from YouTube, Vimeo or Loom don’t.",
     "If the plan’s bandwidth runs out, course media pause while text, quizzes and progress stay open, so check the plans before a big launch.",
-    "Each AI outline or quiz draft uses one AI action from your plan’s monthly allowance; review every draft before publishing.",
-    "Tax on digital services depends on where buyers live (EU VAT, for example); set it up in Shopify’s tax settings and check with a tax adviser."
+    "Each AI outline or quiz draft uses one AI action from your plan’s monthly allowance (30 a month on the Free plan); review every draft before publishing.",
+    "Tax on digital services depends on where buyers live (EU VAT, for example); set it up in Shopify’s tax settings and check with a tax adviser.",
+    "You can build and test a first course on BIG’s Free plan, which allows one course and 10 new students a month; Starter and above remove the course limit."
   ],
   "example": "A ceramicist sells ‘Wheel Throwing Basics’: six modules of short videos with chapters, a glaze-recipe PDF in each module and a quiz at the end. Buyers land in the student area straight from the thank-you page, ask questions under each lesson and receive a certificate when they finish.",
   "faqs": [

@@ -18,7 +18,8 @@
     "Keep the email about the purchase: unrelated promotions make a delivery email look like marketing and harder for buyers to spot.",
     "Your branding carries over to the download pages, so the page buyers reach after clicking looks like the email.",
     "When you rewrite a text, check its version in every language you sell in, so buyers don’t get a mix of old and new wording.",
-    "Stuck on wording? BIG’s free delivery email generator drafts a subject and message with opening instructions and a support address."
+    "Stuck on wording? BIG’s free delivery email generator drafts a subject and message with opening instructions and a support address.",
+    "Settings > Email history opens any email already sent exactly as the customer received it, with sender, recipient, date and status, and every customer email can be previewed in the buyer’s language and on mobile."
   ],
   "example": "Fernhill Prints sells wall-art printables in English and German. Its delivery email carries the shop’s logo and sage-green colours, explains which file fits which frame size, and reaches German buyers in German.",
   "faqs": [

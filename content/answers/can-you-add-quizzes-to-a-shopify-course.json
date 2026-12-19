@@ -11,13 +11,13 @@
     "Write the questions yourself, or ask AI to draft a quiz from the lesson’s text.",
     "Review every question and answer before publishing; treat an AI draft as a starting point, not a finished test.",
     "Publish the lesson and take the quiz yourself as a test student.",
-    "Follow scores per student in the Students tab, or send quiz.completed webhooks to your tools on Growth or Enterprise."
+    "Follow scores per student in the Students tab, or send quiz.completed webhooks to your own tools."
   ],
   "native": "Shopify has no way to test customers on what they learned. Product-recommendation quiz apps help shoppers choose items, which is a different job from grading a lesson.",
   "good_to_know": [
     "Quizzes live inside course lessons; to sell a practice-test pack on its own, build a course of quiz lessons and sell access as a product.",
     "AI drafts work from a lesson’s text, so add a written summary or transcript to video-only lessons first.",
-    "Each AI request uses one AI action from your plan’s monthly allowance.",
+    "Each AI request uses one AI action from your plan’s monthly allowance, which starts at 30 actions a month on the Free plan.",
     "A graded quiz followed by a certificate of completion isn’t an accredited exam, so don’t describe it as one."
   ],
   "example": "A wine educator ends each module of ‘Taste Like a Sommelier’ with a short quiz that AI drafted from the lesson notes and she corrected by hand. Before her monthly live Q&A, she checks each student’s results in the Students tab to see who needs a refresher.",
@@ -32,7 +32,7 @@
     ],
     [
       "Can quiz results trigger something in my other tools?",
-      "On Growth and Enterprise, BIG sends a signed quiz.completed webhook that your CRM or automation tool can act on."
+      "Yes. On every plan, BIG sends a signed quiz.completed webhook that your CRM or automation tool can act on."
     ]
   ],
   "feature": "/sell-quizzes-on-shopify",

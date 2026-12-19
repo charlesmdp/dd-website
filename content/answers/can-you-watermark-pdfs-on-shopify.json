@@ -1,46 +1,47 @@
 {
- "slug": "can-you-watermark-pdfs-on-shopify",
- "category": "Protection & access",
- "question": "Can you watermark PDFs on Shopify?",
- "title": "Can You Watermark PDFs on Shopify?",
- "description": "Yes, with an app. BIG stamps PDFs on Shopify as they’re delivered: the buyer’s name, email or order number on every page (paid plans), plus your logo.",
- "verdict": "yes-with-app",
- "short_answer": "Yes, with an app. Shopify has no built-in PDF stamping, but BIG Digital Downloads watermarks PDFs as they’re delivered. A text stamp, on paid plans, writes the buyer’s name, email or order number on every page, and a logo watermark can sit in a corner, in the centre or tiled across the page. It discourages sharing; no watermark makes copying impossible.",
- "steps": [
-  "Export the master PDF without a password, because stamping needs an unprotected file.",
-  "Write the stamp with {customer-name}, {customer-email}, {order-number} or {shop}, then choose diagonal or bottom-centre and a size from XS to XL.",
-  "Upload your logo and set its position, size, opacity and angle, on all pages or only selected ones.",
-  "Apply the logo to delivered JPG and PNG images as well, if you sell artwork or previews alongside the PDF.",
-  "Buy the product yourself and check the stamped copy on a phone, a laptop and on paper."
- ],
- "native": "Shopify doesn’t stamp or watermark the files you sell, so without an app that stamps at delivery every buyer downloads exactly the file you uploaded. You could watermark the master yourself before uploading, but every copy would carry the same mark and none would point to a buyer.",
- "good_to_know": [
-  "A buyer stamp and a logo do different jobs: personal details discourage passing a copy around, while your logo discourages someone re-selling the file as their own.",
-  "If the product also streams, the online reader shows the stamped version of the PDF.",
-  "For a sample or preview, BIG’s free PDF watermark tool puts the same text on every page in your browser, no app needed.",
-  "Text stamping comes with every paid plan, from Starter upwards."
- ],
- "example": "Atelier Lumen sells a 90-page watercolour workbook. Each copy carries “Licensed to {customer-name} · Order {order-number}” at the foot of every page and a faint tiled logo, so a shared copy points back to its order unless someone takes the trouble to remove the stamp.",
- "faqs": [
-  [
-   "Can a watermark be removed?",
-   "Sometimes. Someone with PDF-editing skills may crop or delete a stamp, and screenshots ignore it. Stamping raises the effort and makes casual sharing awkward; it isn’t DRM."
+  "slug": "can-you-watermark-pdfs-on-shopify",
+  "category": "Protection & access",
+  "question": "Can you watermark PDFs on Shopify?",
+  "title": "Can You Watermark PDFs on Shopify?",
+  "description": "Yes, with an app. BIG stamps PDFs on Shopify as they’re delivered: the buyer’s name, email or order number, your logo and an invisible mark that traces leaks.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. Shopify has no built-in PDF stamping, but BIG Digital Downloads watermarks PDFs as they’re delivered. A text stamp writes the buyer’s name, email or order number on the pages you choose, a logo watermark can sit in a corner, in the centre or tiled, and an invisible mark records the order. It discourages sharing; no watermark makes copying impossible.",
+  "steps": [
+    "Export the master PDF without a password, because stamping needs an unprotected file.",
+    "Write the stamp with {customer-name}, {customer-email}, {order-number} or {shop}, then choose its position, size (S to XL), colour and pages.",
+    "Upload your logo and set its position, size, opacity and angle, on all pages or only selected ones.",
+    "Apply the logo or the text stamp to delivered JPG and PNG images as well, if you sell artwork or previews alongside the PDF.",
+    "In Settings > Stamping & tracing, turn on invisible marking and, if you like, lock delivered PDFs against editing.",
+    "Buy the product yourself and check the stamped copy on a phone, a laptop and on paper."
   ],
-  [
-   "Does stamping change my original file?",
-   "No. You upload one master PDF, and each buyer receives a copy stamped with their own details."
+  "native": "Shopify doesn’t stamp or watermark the files you sell, so without an app that stamps at delivery every buyer downloads exactly the file you uploaded. You could watermark the master yourself before uploading, but every copy would carry the same mark and none would point to a buyer.",
+  "good_to_know": [
+    "A buyer stamp and a logo do different jobs: personal details discourage passing a copy around, while your logo discourages someone re-selling the file as their own.",
+    "If the product also streams, the online reader shows the stamped version of the PDF.",
+    "For a sample or preview, BIG’s free PDF watermark tool puts the same text on every page in your browser, no app needed.",
+    "If a copy turns up online, “Trace a leaked file” reads the invisible mark and shows the order, customer and email it went to, provided the PDF wasn’t re-saved, printed or stripped of its metadata."
   ],
-  [
-   "Will the stamp make pages harder to read?",
-   "Choose the size and position to suit the layout: a small bottom-centre line is discreet, a diagonal stamp is a stronger deterrent. Test pages with dark backgrounds or full-bleed images."
+  "example": "Atelier Lumen sells a 90-page watercolour workbook. Each copy carries “Licensed to {customer-name} · Order {order-number}” at the foot of every page and a faint tiled logo, so a shared copy points back to its order unless someone takes the trouble to remove the stamp.",
+  "faqs": [
+    [
+      "Can a watermark be removed?",
+      "Sometimes. Someone with PDF-editing skills may crop or delete a stamp, and screenshots ignore it. Stamping, together with BIG’s lock against editing, raises the effort and makes casual sharing awkward; it isn’t DRM."
+    ],
+    [
+      "Does stamping change my original file?",
+      "No. You upload one master PDF, and each buyer receives a copy stamped with their own details."
+    ],
+    [
+      "Will the stamp make pages harder to read?",
+      "Choose the size, position and colour to suit the layout: a small bottom-centre line is discreet, a larger stamp in the middle is a stronger deterrent. Test pages with dark backgrounds or full-bleed images."
+    ]
+  ],
+  "feature": "/shopify-pdf-watermark",
+  "guide": "/blog/pdf-stamping-on-shopify-how-to-watermark-digital-products-automatically",
+  "related": [
+    "can-you-sell-personalised-pdfs-on-shopify",
+    "can-you-stop-people-sharing-digital-downloads-on-shopify",
+    "can-customers-read-pdfs-online-on-shopify",
+    "can-you-sell-pdfs-on-shopify"
   ]
- ],
- "feature": "/shopify-pdf-watermark",
- "guide": "/blog/pdf-stamping-on-shopify-how-to-watermark-digital-products-automatically",
- "related": [
-  "can-you-sell-personalised-pdfs-on-shopify",
-  "can-you-stop-people-sharing-digital-downloads-on-shopify",
-  "can-customers-read-pdfs-online-on-shopify",
-  "can-you-sell-pdfs-on-shopify"
- ]
 }

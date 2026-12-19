@@ -5,12 +5,12 @@
   "title": "Can You Sell Fonts on Shopify?",
   "description": "Yes, you can sell fonts on Shopify. Use variants for desktop, web and app licences; BIG Digital Downloads delivers the right files and a stamped licence PDF.",
   "verdict": "yes-with-app",
-  "short_answer": "Yes, with an app. Fonts are usually sold with licence tiers, so each Shopify variant should deliver the right package: OTF and TTF files for a desktop licence, WOFF2 web fonts for a web licence. BIG Digital Downloads delivers a different digital product per variant, zips multi-weight families and can stamp the licence PDF with the buyer’s name and order number on paid plans.",
+  "short_answer": "Yes, with an app. Fonts are usually sold with licence tiers, so each Shopify variant should deliver the right package: OTF and TTF files for a desktop licence, WOFF2 web fonts for a web licence. BIG Digital Downloads delivers a different digital product per variant, zips multi-weight families and can stamp the licence PDF with the buyer’s name and order number.",
   "steps": [
     "Decide your licence tiers, such as Desktop, Web and App, and write each as a short PDF.",
     "Create the font product in Shopify with a Licence option and one variant per tier, each with its own price.",
     "In BIG, give each variant its own digital product: the right font files plus the matching licence PDF.",
-    "On a paid plan, turn on PDF stamping so every licence PDF names the buyer and the order, a handy proof of licence.",
+    "Turn on PDF stamping so every licence PDF names the buyer and the order, a handy proof of licence.",
     "Offer a free demo weight or specimen through a free download form so designers can test before buying."
   ],
   "native": "Shopify’s variants handle licence tiers and prices natively, but Shopify doesn’t deliver font files on its own. The free Shopify Digital Products app can attach files to each variant; buyer-stamped licence PDFs need a dedicated app such as BIG.",

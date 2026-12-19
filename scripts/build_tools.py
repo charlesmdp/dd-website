@@ -27,6 +27,14 @@ def faq(items,schema):
     markup='<div class="ws-faq-list">'+''.join(f'<details><summary>{escape(q)}<span aria-hidden="true">+</span></summary><p>{escape(a)}</p></details>' for q,a in items)+'</div>'
     data=schema({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in items]})
     return markup,data
+def tools_script(g):
+    """Content-addressed copy of tools.js, so a page never pairs with an older cached script."""
+    import hashlib
+    src=g['DIST']/'assets/tools.js';digest=hashlib.sha256(src.read_bytes()).hexdigest()[:10]
+    target=g['DIST']/f'assets/tools.{digest}.js'
+    if not target.exists():target.write_bytes(src.read_bytes())
+    return f'/assets/tools.{digest}.js'
+
 def build(g):
     page,icon,schema=g['page'],g['icon'],g['schema']
     assert set(OBJECTS)==set(TOOLS)
@@ -61,7 +69,7 @@ def build(g):
             markup,_,_,lib=FORMS[slug]
             form=f'<form class="site-tool ws-legacy" id="tool-form" data-tool="{slug}">{studio_title}{markup}<p class="ws-status" id="tool-status" role="status"></p>{privacy}</form>'
             output=f'<aside class="ws-result ws-original-result" aria-label="Tool result">{result_title}{placeholder}<output id="tool-output" hidden></output><a id="tool-download" class="ws-btn" hidden download>Download</a></aside>'
-            extra+=(f'<script defer src="/assets/vendor/{"pdf-lib.min.js" if lib=="pdf" else "qrcode.min.js"}"></script>' if lib else '')+'<script defer src="/assets/tools.js"></script>'
+            extra+=(f'<script defer src="/assets/vendor/{"pdf-lib.min.js" if lib=="pdf" else "qrcode.min.js"}"></script>' if lib else '')+f'<script defer src="{tools_script(g)}"></script>'
         work=f'<div class="ws-work">{form}{output}</div><noscript><p>Enable JavaScript to run this tool in your browser.</p></noscript>'
         steps=''.join(f'<li>{escape(step)}</li>' for step in t['steps'])
         how=f'<section class="ws-learn"><div><span class="ws-overline">Quick start</span><h2>How to use it</h2><ol>{steps}</ol></div><article class="ws-example"><span class="ws-overline">{icon("spark")} Worked example</span><h3>{escape(t["result"])}</h3><p>{escape(t["example"])}</p></article></section>'

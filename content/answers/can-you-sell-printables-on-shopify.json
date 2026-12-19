@@ -10,7 +10,7 @@
     "Export each printable at 300 DPI in the paper sizes you support, usually A4 and US Letter, and print a copy yourself.",
     "Create the Shopify product with mock-ups and a clear list of pages, sizes and file types.",
     "In BIG, attach every file and let BIG zip them, or split paper sizes into variants.",
-    "If you use PDF stamping, pick the bottom-centre position at XS size so the buyer’s details stay discreet on printed pages.",
+    "If you use PDF stamping, pick the bottom-centre position at size S so the buyer’s details stay discreet on printed pages.",
     "Add a one-page printing guide covering paper choice, printing at “Actual size” and print-shop tips."
   ],
   "native": "Shopify can sell a printable as a non-physical product, but it doesn’t send the file. The free Shopify Digital Products app can deliver straightforward printable files; Shopify itself has no PDF stamping.",
@@ -20,7 +20,7 @@
     "Most printables are sold for personal use; offer commercial use, such as printing for clients, as a separate and pricier variant.",
     "Free tools on the BIG site help: the printable DPI calculator checks print sizes, and the PDF merger and page numberer tidy multi-page packs."
   ],
-  "example": "Paper Wren Studio sells a 2027 wall calendar as A4 and US Letter PDFs plus a JPG of each month. The PDF pages carry a discreet XS stamp at the bottom centre, while the JPGs arrive unmarked, ready to frame.",
+  "example": "Paper Wren Studio sells a 2027 wall calendar as A4 and US Letter PDFs plus a JPG of each month. The PDF pages carry a discreet small stamp at the bottom centre, while the JPGs arrive unmarked, ready to frame.",
   "faqs": [
     [
       "What file format is best for printables?",

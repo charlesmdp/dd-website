@@ -11,7 +11,7 @@
     "Keep the product in standard mode so its files are ready the moment payment goes through.",
     "Place a test order and check that the download button appears on the thank-you page.",
     "Open the order status page from Shopify’s order confirmation email and check the button is there too.",
-    "Repeat the test on a phone and, if the button doesn’t show, ask BIG’s 24/7 live chat inside the app."
+    "Repeat the test on a phone and, if the button doesn’t show, check BIG’s help centre or, on a paid plan, ask the 24/7 live chat."
   ],
   "native": "Shopify’s thank-you and order status pages show the order summary and shipping details, but Shopify doesn’t attach files to orders by itself. A download button on these pages therefore comes from the app that delivers your files.",
   "good_to_know": [
@@ -32,7 +32,7 @@
     ],
     [
       "Why might a buyer not see the button?",
-      "It can happen when the product is custom or scheduled, the payment is still pending, or the variant bought has no file connected. A test order for each product type catches this before launch."
+      "It can happen when the product is custom or scheduled, the payment is pending or authorised but not yet captured, the fraud check is holding a high-risk order, or the variant bought has no file connected. A test order for each product type catches most of this before launch."
     ]
   ],
   "feature": "/features",

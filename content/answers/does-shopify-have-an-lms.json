@@ -11,7 +11,7 @@
     "Decide how learners get in: a product purchase, a customer tag, an access duration or a free sign-up.",
     "Enrol existing learners by hand or by CSV import, with or without a welcome email.",
     "Track progress lesson by lesson, quiz results and access status in the Students tab, and export the list as CSV.",
-    "On Growth or Enterprise, send course.enrolled, course.completed and quiz.completed webhooks to your CRM or reporting tools."
+    "Send course.enrolled, course.completed and quiz.completed webhooks to your CRM or reporting tools; they’re included on every plan."
   ],
   "native": "Shopify itself has no course player, lesson progress, quizzes or certificates. It handles everything around the course: product pages, checkout, payments, discount codes, customer accounts and automation with Shopify Flow.",
   "good_to_know": [
@@ -19,7 +19,7 @@
     "Students are matched to your Shopify customers, so learners and shoppers share one customer list.",
     "Access statuses (active, pending, expired, withdrawn, refunded) show who can enter, and you can change an end date, withdraw or restore access.",
     "Certificates are certificates of completion, not accredited qualifications.",
-    "The REST API and webhooks are available on the Growth and Enterprise plans only."
+    "You can try it on BIG’s Free plan, which allows one course with up to 10 new students a month; from Starter up, courses are unlimited."
   ],
   "example": "A bookkeeping firm trains client staff on its expense process: it imports each client’s team by CSV with a welcome email, unlocks one module per week and checks quiz results in the Students tab before each follow-up call.",
   "faqs": [

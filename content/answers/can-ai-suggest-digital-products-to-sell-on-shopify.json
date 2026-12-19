@@ -1,0 +1,47 @@
+{
+  "slug": "can-ai-suggest-digital-products-to-sell-on-shopify",
+  "category": "Automation, AI & migration",
+  "question": "Can AI suggest digital products to sell in your Shopify store?",
+  "title": "Can AI Suggest Digital Products to Sell on Shopify?",
+  "description": "Yes, with an app. BIG’s Product ideas menu uses AI to suggest digital products to sell in your Shopify store, each with a suggested price and an effort level.",
+  "verdict": "yes-with-app",
+  "short_answer": "Yes, with an app. BIG Digital Downloads has a Product ideas menu: the app looks at what your store already sells and suggests digital products likely to sell next, such as a bundle, a workbook, a video course or a free download, each with a suggested price and an effort level. You keep, dismiss or create each idea, and each batch uses one AI action.",
+  "steps": [
+    "Open Product ideas in BIG and ask for suggestions; the app looks at what your store already sells before proposing anything.",
+    "Read each card’s type, suggested price and effort level, from “Quick to make” to “Bigger project”, and open Details for the reasoning and contents.",
+    "Keep the ideas worth pursuing and dismiss the others, so the list only holds what you might build.",
+    "Click “Create this product”, “Create this course” or “Create this free download” to start from the idea’s name and suggested price.",
+    "Add your own files, lessons or free file, check the price against your costs, then publish and test the delivery."
+  ],
+  "native": "Shopify includes AI tools for general store tasks, such as drafting product descriptions. Turning an idea into a digital product, with its files, price and delivery, is the job of your delivery app.",
+  "good_to_know": [
+    "Each batch of ideas uses one AI action from your plan’s monthly allowance, from 30 on the Free plan to 6,000 on Enterprise, shared with Alfred and course drafting.",
+    "Suggestions are a starting point, not market research: test demand with a waitlist, a poll or a free sample before building a bigger project.",
+    "If the AI is unavailable, the app falls back to ideas from built-in rules and says so on the screen.",
+    "The latest ideas also appear on BIG’s dashboard, so they’re at hand when you plan your next launch.",
+    "Check suggested prices against similar products and your costs; BIG’s free pricing and break-even calculators help."
+  ],
+  "example": "Hillside Herbals sells printed tea-blending guides and a few PDF recipe cards. Product ideas suggests a seasonal recipe bundle, a short video course on blending and a free tasting checklist; the owner keeps the checklist, creates it as a free download to collect emails and dismisses the rest.",
+  "faqs": [
+    [
+      "Does the AI create the product for me?",
+      "It pre-fills the creation screen with the idea’s name and suggested price; you add the files, lessons or free file yourself. For files you already have, Alfred can put them on sale after asking for the price."
+    ],
+    [
+      "How many batches of ideas can I ask for?",
+      "As many as your plan’s monthly AI actions allow: each batch counts as one, and the count starts again each month."
+    ],
+    [
+      "Are the suggested prices reliable?",
+      "They’re a starting point, not a promise of sales. Compare them with similar products and adjust after your first orders."
+    ]
+  ],
+  "feature": "/shopify-ai-assistant",
+  "guide": "/blog/digital-product-ideas-that-sell-20-proven-examples-for-2026",
+  "related": [
+    "is-there-an-ai-assistant-for-shopify-digital-products",
+    "can-you-bundle-digital-products-on-shopify",
+    "can-you-give-a-free-download-for-an-email-on-shopify",
+    "can-you-sell-online-courses-on-shopify"
+  ]
+}

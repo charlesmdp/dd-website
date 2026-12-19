@@ -28,7 +28,7 @@
     ],
     [
       "Do I need a paid plan to import past orders?",
-      "Yes. Past-order import is part of BIG’s paid plans, along with order and licence-key exports; the Free plan doesn’t include it."
+      "Yes. Past-order import is part of BIG’s paid plans; the Free plan doesn’t include it. Exporting orders and licence keys, on the other hand, works on every plan."
     ],
     [
       "Can Alfred import past orders for me?",
