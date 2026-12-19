@@ -52,7 +52,8 @@ if not seed.exists():
 
 import sys
 sys.path.insert(0, str(ROOT/'scripts'))
-import build_geo, build_answers
+import build_geo, build_answers, build_i18n
+live = build_i18n.live_from_manifest(pages)
 llms_core = build_geo.llms_core(g['BASE'], g['APP'], g['DOCS'], g['product'], pages, build_answers.llms_lines(g))
 static_pages = {p: data for p,data in pages.items() if not p.startswith('/blog/')}
 static_files={}
@@ -63,14 +64,14 @@ for path in pages:
     (internal/filename).write_bytes(original.read_bytes())
     static_files[path]='/_html/'+filename
 config = {
-    'base': g['BASE'], 'version': g['ASSET_VERSION'], 'header': g['header'](),
-    'footer': g['footer'](), 'cta': g['cta'](), 'pages': static_pages, 'staticFiles':static_files,
-    'llms': llms_core, 'llmsOptional': build_geo.OPTIONAL(g['BASE']), 'robots': build_geo.robots(g['BASE']), 'robotsPreview': build_geo.robots(g['BASE'], production=False),
+    'base': g['BASE'], 'version': g['ASSET_VERSION'], 'header': build_i18n.fill(g['header'](), live=live),
+    'footer': build_i18n.fill(g['footer'](), live=live), 'cta': g['cta'](), 'pages': static_pages, 'staticFiles':static_files,
+    'llms': llms_core, 'llmsOptional': build_geo.OPTIONAL(g['BASE'])+build_i18n.llms_section(live), 'robots': build_geo.robots(g['BASE']), 'robotsPreview': build_geo.robots(g['BASE'], production=False),
     'fallbackPosts': [{'slug':d['slug'],'title':d['title'],'description':d['description'],'cover_path':d['cover'],'author':'The BIG team','updated_at':d['updated_at'],
                        'reading_minutes':next(a['minutes'] for a in manifest if a['slug']==d['slug']),'sort_order':d['sort_order'],'category':d['category'],
                        'markdown':(DIST/'blog'/(d['slug']+'.md')).read_text()}
                       for d in sorted((json.loads(f.read_text()) for f in (CONTENT/'blog-v5').glob('*.json')),key=lambda d:d['sort_order'])],
-    'fullStaticText': '\n\n'.join((DIST/(p.strip('/')+'.md')).read_text() for p in static_pages if p not in ['/','/blog'] and (DIST/(p.strip('/')+'.md')).exists()),
+    'fullStaticText': '\n\n'.join((DIST/(p.strip('/')+'.md')).read_text() for p in static_pages if p not in ['/','/blog'] and not build_i18n.is_localized(p) and (DIST/(p.strip('/')+'.md')).exists()),
 }
 worker = 'const CONFIG = '+json.dumps(config,ensure_ascii=False)+';\n'+(ROOT/'cloudflare/worker.mjs').read_text()
 (DIST/'_worker.js').write_text(worker)

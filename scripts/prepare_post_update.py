@@ -1,12 +1,15 @@
 """Explicit content release: refresh existing D1 posts from the current build. Never edit an applied migration.
 
 Usage: python scripts/prepare_post_update.py 0005_course_article_refresh <slug> [<slug>…]  (after `npm run build`)
+       python scripts/prepare_post_update.py --full 0008_game_keys_rewrite <slug>  (rewritten guide: also title, cover and sources)
 """
 from pathlib import Path
 from bs4 import BeautifulSoup
 import json, sys
 ROOT = Path(__file__).resolve().parents[1]
-name, slugs = sys.argv[1], sys.argv[2:]
+full = '--full' in sys.argv
+args = [a for a in sys.argv[1:] if a != '--full']
+name, slugs = args[0], args[1:]
 out = ROOT/'migrations'/(name+'.sql')
 if out.exists(): raise SystemExit('Migration already exists. Create a new numbered migration for the next release.')
 quote = lambda v: "'"+str(v).replace("'", "''")+"'"
@@ -30,7 +33,13 @@ for slug in slugs:
     source = body.find(id='sources')
     for n in list(source.next_siblings): n.extract()
     source.decompose()
-    values = {'description': a['description'], 'body_html': body.decode_contents(), 'body_markdown': markdown(body), 'reading_minutes': a['minutes'], 'toc_json': json.dumps(toc), 'updated_at': '2026-12-18'}
+    values = {'description': a['description'], 'body_html': body.decode_contents(), 'body_markdown': markdown(body), 'reading_minutes': a['minutes'], 'toc_json': json.dumps(toc), 'updated_at': a.get('date', '2026-12-18')}
+    if full:
+        values = {'title': a['title'], 'cover_path': a['cover_path']} | values
     statements.append('UPDATE posts SET '+','.join(k+'='+quote(v) for k, v in values.items())+' WHERE slug='+quote(slug)+';')
+    if full:
+        statements.append('DELETE FROM post_sources WHERE post_slug='+quote(slug)+';')
+        for n, (label, url) in enumerate(a['sources']):
+            statements.append('INSERT INTO post_sources(post_slug,position,label,url) SELECT '+','.join(quote(v) for v in [slug, n, label, url])+' WHERE EXISTS (SELECT 1 FROM posts WHERE slug='+quote(slug)+');')
 out.write_text('\n'.join(statements)+'\n')
 print('Prepared', out.name, 'for', len(slugs), 'post(s).')

@@ -25,8 +25,13 @@ def restore(s, g):
         n['role']='button';n['tabindex']='0';n['data-demo-language']=lang;n['aria-pressed']=str(lang=='en').lower()
     # The apparent text-editing affordance is an actual toggle in this demonstration.
     n=s.select_one('#use-cases .framer-wl1cev'); n['role']='button';n['tabindex']='0';n['data-demo-copy']='';n['aria-label']='Preview another email message';n['aria-pressed']='false'
+    # Texts the demonstrations switch to, kept in the page so every language version can translate them.
+    n['data-on-title']='A little something, just for you.';n['data-on-body']='Your next adventure starts here. Enjoy your new digital collection!';n['data-off-title']='Hey John 👋🏻';n['data-off-body']='Thank you for purchasing from our store! Download your purchased files below.'
     n=s.select_one('#use-cases .framer-1w31oh4');n['role']='button';n['tabindex']='0';n['data-cycle-language']='';n['aria-label']='Preview the next email language'
     n=s.select_one('#use-cases .framer-ss8y8x button');n['data-demo-sender']='';n['aria-pressed']='false'
+    n['data-on-label']='Your brand. Your sender.';n['data-off-label']='Get your Domain Email'
+    label=s.select_one('#hero .framer-2vgzwx p')
+    if label: label['data-words']='["Digital Products","Ebooks","Templates","License Keys","Music & Videos"]'
     sender=s.select_one('#use-cases .framer-5wkoo9');sender['data-sender-demo']=''
 
     # Mount only the exact original interactive components. The surrounding page

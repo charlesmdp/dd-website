@@ -3,6 +3,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urlsplit,unquote
 import json,re,gzip,sys
 root=Path(__file__).resolve().parents[1];dist=root/'dist';issues=[];cache={}
+sys.path.insert(0,str(root/'scripts'));import build_i18n as i18n
 for p in dist.rglob('*.html'):
  s=BeautifulSoup(p.read_text(),'html.parser');cache[p]=s
  assert s.select_one('meta[name=description]'),p
@@ -16,7 +17,7 @@ for p in dist.rglob('*.html'):
   if target.is_dir():target=target/'index.html'
   if not target.exists():issues.append((p.relative_to(dist).as_posix(),u))
   if e.name=='img' and not e.has_attr('alt'):issues.append((str(p),'missing alt'))
- if p!=dist/'index.html' and len(s.select('a[href="https://x.com/charlesmdp"]'))!=1:issues.append((str(p),'X count'))
+ if p!=dist/'index.html' and p.parent.name not in i18n.LANGS and len(s.select('a[href="https://x.com/charlesmdp"]'))!=1:issues.append((str(p),'X count'))
 # Validate all old public page paths are retained or deliberately redirected.
 import xml.etree.ElementTree as ET
 original=root/'content/original-sitemap.xml'
@@ -36,10 +37,24 @@ for p,s in cache.items():
   if target in cache and not cache[target].find(id=parts.fragment):issues.append((p.relative_to(dist).as_posix(),'missing anchor '+u))
 guides=len(list((root/'content/blog-v5').glob('*.json')))
 assert len(list((dist/'assets/editorial').glob('*.webp')))==60+guides
-assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==16
+assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==18
 assert len(json.loads((root/'content/blog-manifest.json').read_text()))==40+guides
 answers=[json.loads(f.read_text()) for f in sorted((root/'content/answers').glob('*.json'))]
-manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==117+guides+len(answers),(len(manifest),len(answers),guides)
+manifest=json.loads((root/'content/page-manifest.json').read_text())
+localized=[x for x in manifest if i18n.is_localized(x)]
+assert len(manifest)-len(localized)==118+guides+len(answers),(len(manifest),len(localized),len(answers),guides)
+# Localized pages: right language, self canonical, and the same complete hreflang set as their English page.
+live=i18n.live_from_manifest(manifest)
+for en,langs in live.items():
+ if not langs:continue
+ expected={('en',i18n.BASE+en),('x-default',i18n.BASE+en)}|{(i18n.LANGS[c]['hreflang'],i18n.BASE+t) for c,t in langs.items()}
+ for code,path in [('en',en)]+list(langs.items()):
+  s=cache[dist/('index.html' if path=='/' else path.strip('/')+'/index.html')]
+  got={(l['hreflang'],l['href']) for l in s.select('link[rel=alternate][hreflang]')}
+  if got!=expected:issues.append((path,'hreflang set'))
+  if code!='en':
+   if s.html.get('lang')!=i18n.LANGS[code]['html'] or s.select_one('link[rel=canonical]')['href']!=i18n.BASE+path:issues.append((path,'language or canonical'))
+   if not s.select_one('.lang-switch a[aria-current]'):issues.append((path,'language menu'))
 assert '/shopify-questions' in manifest
 for a in answers:
  path='/shopify-questions/'+a['slug'];assert path in manifest,path
@@ -84,6 +99,6 @@ assert (dist/'index.html').stat().st_size<700000
 assert not cache[dist/'index.html'].select('#pricing,#faq')
 if issues:
  print(json.dumps(issues[:40],indent=2));print('issues',len(issues));sys.exit(1)
-print(f'Validated {len(manifest)} indexable pages, {len(answers)} Shopify answers, {40+guides} blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, {60+guides+16} images. Local links, image refs, schemas, anchors, llms.txt and markdown twins pass.')
+print(f'Validated {len(manifest)} indexable pages ({len(localized)} localized), {len(answers)} Shopify answers, {40+guides} blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, {60+guides+18} images. Local links, image refs, schemas, anchors, llms.txt and markdown twins pass.')
 sizes={p.relative_to(dist).as_posix():len(gzip.compress(p.read_bytes())) for p in [dist/'features/index.html',dist/'blog/index.html',dist/'index.html',dist/'assets/site.css',dist/'assets/site.js']}
 print('Gzip sizes in bytes:',sizes)

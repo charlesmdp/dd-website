@@ -1,0 +1,523 @@
+{
+ "checked": "2026-12-19",
+ "source": "https://apps.shopify.com/digital-download-products/reviews",
+ "rating": "4.9",
+ "count": 885,
+ "distribution": [
+  [
+   5,
+   861
+  ],
+  [
+   4,
+   17
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   1,
+   5
+  ]
+ ],
+ "sample": {
+  "count": 250,
+  "from": "2025-11-26",
+  "to": "2026-12-17",
+  "five_star": 243,
+  "written": 188,
+  "support": 115,
+  "easy": 52,
+  "fast": 39,
+  "countries": 37,
+  "usage": [
+   [
+    "In their first days",
+    104
+   ],
+   [
+    "After a few months",
+    96
+   ],
+   [
+    "After more than a year",
+    46
+   ]
+  ],
+  "top_countries": [
+   [
+    "United States",
+    119
+   ],
+   [
+    "Germany",
+    26
+   ],
+   [
+    "Australia",
+    15
+   ],
+   [
+    "United Kingdom",
+    13
+   ],
+   [
+    "France",
+    12
+   ],
+   [
+    "Canada",
+    9
+   ],
+   [
+    "Brazil",
+    5
+   ],
+   [
+    "Italy",
+    3
+   ]
+  ],
+  "named": [
+   "Judy",
+   "Sofia",
+   "Theo",
+   "Mateo",
+   "Devin",
+   "Léo"
+  ]
+ },
+ "latest": [
+  {
+   "id": "2465867",
+   "stars": 5,
+   "date": "2026-12-17",
+   "edited": false,
+   "store": "ColorMusic Shop",
+   "country": "United States",
+   "usage": "Over 2 years using the app",
+   "text": "Judy in support is excellent! Timely and informative. App is straightforward and it works. My largest documents are 400+ page PDFs. I recommend BIG Digital downloads."
+  },
+  {
+   "id": "2454519",
+   "stars": 5,
+   "date": "2026-12-07",
+   "edited": false,
+   "store": "VHT Band",
+   "country": "United States",
+   "usage": "Over 1 year using the app",
+   "text": "I started with one product that I designed and now have 2 new digital products that I've added. BIG made it seamless to bundle and manage."
+  },
+  {
+   "id": "2438003",
+   "stars": 5,
+   "date": "2026-11-22",
+   "edited": false,
+   "store": "The Business Class",
+   "country": "India",
+   "usage": "Over 1 year using the app",
+   "text": "I love this app, using it for more than one year. Delivers exactly what it says. Got instant help with chat. Wow.. I suggest all digital creaters to use this."
+  },
+  {
+   "id": "2431541",
+   "stars": 5,
+   "date": "2026-11-16",
+   "edited": false,
+   "store": "Darts Babes",
+   "country": "Slovakia",
+   "usage": "9 months using the app",
+   "text": "really good app and really helpful support"
+  },
+  {
+   "id": "2423131",
+   "stars": 5,
+   "date": "2026-11-09",
+   "edited": false,
+   "store": "VXT NORDIC",
+   "country": "Sweden",
+   "usage": "11 months using the app",
+   "text": "Great app, fast support!"
+  },
+  {
+   "id": "2422018",
+   "stars": 5,
+   "date": "2026-11-07",
+   "edited": false,
+   "store": "Alimentazione Strategica",
+   "country": "Italy",
+   "usage": "5 months using the app",
+   "text": "Excellent support. I had an issue setting up the custom sender email, they replied in the live chat within minutes and fixed it right away. Very fast both in answering and in taking action. Highly recommended!"
+  },
+  {
+   "id": "2416539",
+   "stars": 5,
+   "date": "2026-11-02",
+   "edited": false,
+   "store": "Liv Healthy Fit",
+   "country": "United States",
+   "usage": "2 months using the app",
+   "text": "Easy to use!"
+  },
+  {
+   "id": "2413355",
+   "stars": 5,
+   "date": "2026-10-30",
+   "edited": false,
+   "store": "HappyAlbum",
+   "country": "United States",
+   "usage": "About 6 hours using the app",
+   "text": "Great customer support and overall the app is solid too"
+  },
+  {
+   "id": "2412382",
+   "stars": 5,
+   "date": "2026-10-29",
+   "edited": false,
+   "store": "Studio Fint",
+   "country": "Germany",
+   "usage": "2 months using the app",
+   "text": "Super schnelle und freundliche Antworten im Chat :)",
+   "lang": "de",
+   "english": "Super fast and friendly answers in the chat :)"
+  }
+ ],
+ "themes": {
+  "support": [
+   {
+    "id": "2322132",
+    "stars": 5,
+    "date": "2026-08-14",
+    "edited": false,
+    "store": "Personal Operating System",
+    "country": "Australia",
+    "usage": "13 days using the app",
+    "text": "Absolutely amazing support team. They’re always quick to respond and very helpful, especially JUDY, who has been fantastic every time I’ve needed assistance."
+   },
+   {
+    "id": "2395960",
+    "stars": 5,
+    "date": "2026-10-14",
+    "edited": false,
+    "store": "Miracle Money Mentor",
+    "country": "United States",
+    "usage": "About 2 months using the app",
+    "text": "Very fast at getting on the chat. Very fast at resolving the issue at hand and answering other questions. Thank you SOFIA"
+   },
+   {
+    "id": "2251792",
+    "stars": 5,
+    "date": "2026-06-18",
+    "edited": false,
+    "store": "VertiClear",
+    "country": "United States",
+    "usage": "6 months using the app",
+    "text": "I have been using this for a long time.\nNot only is the software itself great but it is a fair price in my opinion.\nThe customer support team is the fastest out of any app I have on shopify (even the ones that are $400/month lol)"
+   }
+  ],
+  "easy": [
+   {
+    "id": "2321817",
+    "stars": 5,
+    "date": "2026-08-13",
+    "edited": false,
+    "store": "Prepstack Store",
+    "country": "United States",
+    "usage": "About 1 month using the app",
+    "text": "This has made selling digital products much easier for my store. The setup was straightforward, and I really like that customers can access their files immediately after purchase. The download delivery feels seamless, and managing multiple files is simple. It has saved me a lot of time compared with handling digital orders manually. Overall, a very practical solution for anyone selling ebooks, PDFs, templates, or other downloadable products."
+   },
+   {
+    "id": "2366287",
+    "stars": 5,
+    "date": "2026-09-19",
+    "edited": false,
+    "store": "Sugar Bites Houston",
+    "country": "United States",
+    "usage": "About 2 months using the app",
+    "text": "I don't think this app could be any easier to use. I love it!"
+   },
+   {
+    "id": "2250049",
+    "stars": 5,
+    "date": "2026-06-18",
+    "edited": false,
+    "store": "Digital Kim Designs",
+    "country": "United States",
+    "usage": "About 1 year using the app",
+    "text": "Excellent app for selling digital downloads on Shopify. Easy to set up, reliable, and handles large files well. The download emails are professional, and customers receive their files instantly. It's been a great solution for delivering educational resources, Boom Cards access files, and printable products. Highly recommend!"
+   }
+  ],
+  "reliable": [
+   {
+    "id": "1528201",
+    "stars": 5,
+    "date": "2026-06-17",
+    "edited": true,
+    "store": "Production Hut",
+    "country": "United Kingdom",
+    "usage": "Almost 2 years using the app",
+    "text": "This is the best digital download app, don't bother with any other ones this is the best one i've tried so many of them. Been using this for over a year with 0 issues. They have a support team that replies instantly too not that youll ever need to use it. KEEP IT UP!"
+   },
+   {
+    "id": "2398450",
+    "stars": 5,
+    "date": "2026-10-16",
+    "edited": false,
+    "store": "Loomahat.Store",
+    "country": "United States",
+    "usage": "Over 2 years using the app",
+    "text": "I've been using the app for 1 year now. Has worked perfectly. I received help setting up and haven't needed any further assistance since then. I recommend the product without hesitation."
+   },
+   {
+    "id": "2184859",
+    "stars": 5,
+    "date": "2026-04-30",
+    "edited": false,
+    "store": "Ilove2Print",
+    "country": "Brazil",
+    "usage": "About 1 year using the app",
+    "text": "I've been using Big Digital Download for a year now and have no complaints; I've never had any problems and received a quick response whenever I needed one. I highly recommend it!"
+   }
+  ],
+  "keys": [
+   {
+    "id": "1915659",
+    "stars": 5,
+    "date": "2025-10-14",
+    "edited": false,
+    "store": "Middle Things",
+    "country": "France",
+    "usage": "14 days using the app",
+    "text": "Incredible app, the experience is fantastic, license keys perfectly handled everything is well thouhght. Recommend for any digital product."
+   },
+   {
+    "id": "1662271",
+    "stars": 5,
+    "date": "2025-01-30",
+    "edited": false,
+    "store": "PrimeLight Design",
+    "country": "United Kingdom",
+    "usage": "About 4 hours using the app",
+    "text": "Allows us to sell our licence keys on Shopify. Great app, and really fast live chat support when I got stuck!"
+   },
+   {
+    "id": "1773497",
+    "stars": 5,
+    "date": "2025-06-21",
+    "edited": false,
+    "store": "RS Drums",
+    "country": "United States",
+    "usage": "About 1 hour using the app",
+    "text": "Great tech support. So far, the app is working great and is doing exactly what we need. We sell digital files and license keys. Very easy to use, and again, great support. Highly recommend."
+   }
+  ],
+  "switch": [
+   {
+    "id": "1987128",
+    "stars": 5,
+    "date": "2025-12-03",
+    "edited": false,
+    "store": "The Panic Room Escape Ltd",
+    "country": "United Kingdom",
+    "usage": "1 day using the app",
+    "text": "Great app, so much cheaper than most other similar services. I used to pay £140 per month for Sendowl and now I pay 10% of that!\nGreat service too"
+   },
+   {
+    "id": "1857708",
+    "stars": 5,
+    "date": "2025-08-28",
+    "edited": false,
+    "store": "Francesca LaRosa Music",
+    "country": "United States",
+    "usage": "17 days using the app",
+    "text": "Moved to this app because of how unreliable Digital Attachments through Shopify has been, and it is ABSOLUTELY worth it. Amazing amazing amazing support!"
+   },
+   {
+    "id": "2374980",
+    "stars": 5,
+    "date": "2026-09-26",
+    "edited": false,
+    "store": "Unwnd",
+    "country": "Canada",
+    "usage": "2 days using the app",
+    "text": "Probably the best app there is for digital products, all of my friends say the same thing. The functionality is great, and it's super straightforward to use, and customer support answers very fast, Sofia was really in troubleshooting all my issues and helping me set up the first time!"
+   }
+  ]
+ },
+ "other_languages": [
+  {
+   "id": "2185338",
+   "stars": 5,
+   "date": "2026-04-30",
+   "edited": false,
+   "store": "Tresordesorciere",
+   "country": "France",
+   "usage": "12 days using the app",
+   "text": "cette application est géniale pour les téléchargements, utilisation très simple à faire je télécharge en pdf png personnellement mais les fichiers sont téléchargeable avec le fichier utilisé, application dispo en Français, j'adore et je recommande vraiment",
+   "lang": "fr",
+   "english": "This app is great for downloads, very simple to use. I personally upload PDF and PNG files, and the files can be downloaded in the format used. The app is available in French. I love it and really recommend it."
+  },
+  {
+   "id": "2373830",
+   "stars": 5,
+   "date": "2026-09-25",
+   "edited": false,
+   "store": "Colordrip Yarn",
+   "country": "Austria",
+   "usage": "11 months using the app",
+   "text": "Funktioniert für mich kleines Unternehmen mit Strickanleitungen einwandfrei",
+   "lang": "de",
+   "english": "Works perfectly for me, a small business selling knitting patterns."
+  },
+  {
+   "id": "2375868",
+   "stars": 5,
+   "date": "2026-09-28",
+   "edited": false,
+   "store": "De Pijnpuzzel",
+   "country": "Belgium",
+   "usage": "Almost 2 years using the app",
+   "text": "Gemakkelijke app om digitale producten in mijn online store aan te bieden.",
+   "lang": "nl",
+   "english": "An easy app for offering digital products in my online store."
+  },
+  {
+   "id": "2356976",
+   "stars": 5,
+   "date": "2026-09-11",
+   "edited": false,
+   "store": "Mindset.Schmiede",
+   "country": "Germany",
+   "usage": "8 days using the app",
+   "text": "Die App ist einfach einzurichten und funktioniert soeweit sehr gut",
+   "lang": "de",
+   "english": "The app is easy to set up and works very well so far."
+  }
+ ],
+ "critical": [
+  {
+   "date": "2026-05-07",
+   "stars": 3,
+   "country": "Finland",
+   "reported": "A link did not work as expected and a customer received the wrong product.",
+   "today": "Each variant can carry its own digital product, and a test order shows exactly what a buyer receives before launch."
+  },
+  {
+   "date": "2026-04-13",
+   "stars": 1,
+   "country": "Hong Kong SAR",
+   "reported": "Said ebook orders had not been delivered for months and asked for a refund and free months.",
+   "today": "Any delivery email can be resent from the order, and the 24/7 live chat on paid plans checks a failed delivery with you. The founder answered publicly on the App Store."
+  },
+  {
+   "date": "2025-10-25",
+   "stars": 1,
+   "country": "United States",
+   "reported": "Felt the plans did not make the monthly bandwidth limit clear before subscribing.",
+   "today": "Every plan card shows its monthly bandwidth. On Free, Starter, Pro and Growth, downloads pause when it is used up instead of being billed; only Enterprise bills extra bandwidth, at $0.023 per GB."
+  },
+  {
+   "date": "2025-10-13",
+   "stars": 4,
+   "country": "Germany",
+   "reported": "Asked for a way to find customers who had not downloaded their file yet, and to remind them.",
+   "today": "Orders now show “Not downloaded yet”, with a “Send a reminder” action."
+  },
+  {
+   "date": "2025-10-08",
+   "stars": 1,
+   "country": "India",
+   "reported": "Wanted to try a paid plan before paying, and a custom sender email on Pro.",
+   "today": "Starter comes with a 7-day free trial, the Free plan has no time limit, and every paid plan includes a custom sender address."
+  },
+  {
+   "date": "2025-05-20",
+   "stars": 1,
+   "country": "Canada",
+   "reported": "Said the app had stopped working for two weeks and support could not be reached.",
+   "today": "Live chat is open 24/7 on every paid plan, and the help centre is open to everyone."
+  },
+  {
+   "date": "2025-01-24",
+   "stars": 1,
+   "country": "Canada",
+   "reported": "Was billed for bandwidth after a 95 GB product was downloaded many times over.",
+   "today": "A download limit can be set on every product, on every plan. The bandwidth page shows daily usage and flags an address that downloads far more than the rest."
+  },
+  {
+   "date": "2024-09-21",
+   "stars": 4,
+   "country": "United States",
+   "reported": "Saw a few orders that were not fulfilled, or late, and had to fulfil them by hand.",
+   "today": "Automatic fulfilment marks digital items as fulfilled in Shopify, immediately or after a delay you choose."
+  },
+  {
+   "date": "2023-07-17",
+   "stars": 3,
+   "country": "Mexico",
+   "reported": "Asked for a Spanish version of the app, among other improvements.",
+   "today": "The app is available in Spanish, French, German, Italian and Portuguese, and customer emails in 36 languages."
+  }
+ ],
+ "homepage": [
+  {
+   "replaces": "La Sirena Nail Beauty",
+   "store": "La Sirena Nail Beauty",
+   "date": "July 3, 2024",
+   "text": "I am not tech savvy at all. Leo was super helpful and extremely patient while he showed me and then had me do it on my own while he waited in the chat. It was late at night so it was nice to have help at this time and not have to wait til next day. Super helpful and am ready to sell digital products!"
+  },
+  {
+   "replaces": "RetroWix",
+   "store": "RetroWix",
+   "date": "June 26, 2024",
+   "text": "I recently had the pleasure of working with Theo, who assisted me with several issues I was experiencing with their app. Theo was incredibly quick to respond and solved my problems efficiently. His professionalism and expertise made the process smooth and stress-free. I'm thoroughly impressed with both the app and the outstanding customer service. Highly recommended!"
+  },
+  {
+   "replaces": "Climb Your Next Mountain",
+   "store": "ColorMusic Shop",
+   "date": "December 17, 2026",
+   "text": "Judy in support is excellent! Timely and informative. App is straightforward and it works. My largest documents are 400+ page PDFs. I recommend BIG Digital downloads."
+  },
+  {
+   "replaces": "The Neve Star Romance Shop",
+   "store": "Digital Kim Designs",
+   "date": "June 18, 2026",
+   "text": "Excellent app for selling digital downloads on Shopify. Easy to set up, reliable, and handles large files well. The download emails are professional, and customers receive their files instantly. It's been a great solution for delivering educational resources, Boom Cards access files, and printable products. Highly recommend!"
+  },
+  {
+   "replaces": "Jo and Bart",
+   "store": "Jo and Bart",
+   "date": "July 23, 2024",
+   "text": "Exactly what I was looking for! Works great, and had no problem with customers till now!!"
+  },
+  {
+   "replaces": "Sky Habits Printables",
+   "store": "Alimentazione Strategica",
+   "date": "November 7, 2026",
+   "text": "Excellent support. I had an issue setting up the custom sender email, they replied in the live chat within minutes and fixed it right away. Very fast both in answering and in taking action. Highly recommended!"
+  },
+  {
+   "replaces": "Ocular Sounds",
+   "store": "Ocular Sounds",
+   "date": "May 29, 2024",
+   "text": "Hands down the best app for digital downloads. We sell sound libraries with a total size of over 30 GB and all works very smoothly. Besides the app itself, Leo from support quickly responds to any questions within the hour, definitely recommend this app if you are selling digital products."
+  },
+  {
+   "replaces": "Sirtech Digital",
+   "store": "Production Hut",
+   "date": "June 17, 2026",
+   "text": "This is the best digital download app, don't bother with any other ones this is the best one i've tried so many of them. Been using this for over a year with 0 issues. They have a support team that replies instantly too not that youll ever need to use it. KEEP IT UP!"
+  },
+  {
+   "replaces": "Drafire",
+   "store": "Unwnd",
+   "date": "September 26, 2026",
+   "text": "Probably the best app there is for digital products, all of my friends say the same thing. The functionality is great, and it's super straightforward to use, and customer support answers very fast, Sofia was really in troubleshooting all my issues and helping me set up the first time!"
+  }
+ ],
+ "homepage_note": "The homepage review cards, replaced by real App Store reviews with their real dates (the original cards carried altered dates, and five could not be found on the App Store on 2026-12-19)."
+}

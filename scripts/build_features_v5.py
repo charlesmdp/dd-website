@@ -74,7 +74,7 @@ def mock(kind, icon):
                 f'<p>For security, your key is not shown in this email.</p><span class="fx-btn">Reveal my key {icon("arrow")}</span></div>'
                 f'<div class="fx-reveal" data-reveal><small>Starfall Odyssey · PC</small><strong>Your licence key</strong>'
                 f'<div class="fx-code"><span class="fx-code-hidden">{tiles}{tiles}{tiles}</span><code class="fx-code-shown">7KQX-M2PL-9TRW-4ZDA</code></div>'
-                f'<button type="button" class="fx-btn" data-reveal-button>{icon("eye")} <span>Show my key</span></button>'
+                f'<button type="button" class="fx-btn" data-reveal-button data-show="Show my key" data-hide="Hide my key">{icon("eye")} <span>Show my key</span></button>'
                 f'<em class="fx-viewed">First viewed: 18 Dec 2026, 14:02</em></div></div>')
         return window('Secure key page', body, 'wide')
     if kind == 'lead':

@@ -219,3 +219,23 @@ Les migrations s’appliquent dans l’ordre, en une seule commande, après une 
 npx wrangler d1 export DB --remote --config wrangler.production.jsonc --output content-backup.sql
 npm run db:remote
 ```
+
+## Réécriture d'articles du journal (migration 0008 et suivantes)
+
+Les articles réécrits sont dans `content/blog-rewrites/<slug>.json` (même adresse, nouveau texte, FAQ et sources). Le site statique les affiche dès le déploiement. Comme ces articles existent déjà dans D1, c'est la base qui s'affiche en ligne : il faut appliquer la migration pour publier la nouvelle version.
+
+- `migrations/0008_game_keys_guide_rewrite.sql` remplace l'article « How to Sell Game Keys and Gift Cards on Shopify » : titre, description, texte, sommaire et sources.
+- Si tu as modifié cet article dans D1 Studio, relis la migration avant de l'appliquer : elle remplace son texte.
+- Pour préparer la migration d'un autre article réécrit, après `npm run build` : `.venv/bin/python scripts/prepare_post_update.py --full 00XX_nom <slug>`.
+
+```sh
+npm run db:remote
+```
+
+## Site en plusieurs langues
+
+Les pages principales existent en français, espagnol, allemand, portugais (Brésil), italien et japonais, sous `/fr`, `/es`, `/de`, `/pt`, `/it` et `/ja`, avec des adresses traduites (par exemple `/fr/vendre-des-ebooks-sur-shopify`). La liste des pages et leurs adresses sont dans `content/i18n/config.json`, les traductions dans `content/i18n/<langue>/*.json`.
+
+- Une page n'est publiée dans une langue que si tout son texte est traduit : aucune page à moitié en anglais n'est mise en ligne.
+- Quand tu modifies un texte anglais, sa traduction ne correspond plus et la page sort de cette langue jusqu'à ce que la nouvelle phrase soit traduite. Après `npm run build`, `.venv/bin/python scripts/build_i18n.py todo` liste les phrases à traduire dans `content/i18n/_todo/<langue>/`, et `.venv/bin/python scripts/build_i18n.py check fr` vérifie une langue.
+- Chaque page porte des balises `hreflang` vers ses autres langues, et un menu de langue dans l'en-tête et le pied de page.

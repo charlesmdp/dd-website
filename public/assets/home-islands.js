@@ -1,5 +1,8 @@
 /* Original island loader, revision 2. The original artwork and interactions, mounted without rehydrating the page. */
-const hosts = [...document.querySelectorAll('[data-original-island]')];
+// Components that draw English text are left as their translated static version on other languages.
+const localized = !(document.documentElement.lang || 'en').startsWith('en');
+const textIslands = new Set(['Steps', 'GalleryDown', 'GalleryUp', 'Sender', 'Analytics']);
+const hosts = [...document.querySelectorAll('[data-original-island]')].filter(host => !(localized && textIslands.has(host.dataset.originalIsland)));
 let runtime;
 function loadRuntime() {
   return runtime ||= Promise.all([

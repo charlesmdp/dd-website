@@ -15,8 +15,23 @@ def build(g):
  }
  compare_ids={1:'shopify-digital-downloads',2:'ldt-digital-downloads',5:'sendowl',6:'sky-pilot',7:'fileflare',8:'shopify-digital-downloads',36:'shopify-digital-downloads',37:'shopify-digital-downloads'}
  competitor_data=json.loads((g['CONTENT']/'competitors.json').read_text())
+ # Rewritten guides (content/blog-rewrites/<slug>.json) replace the generated text of an original article, same URL.
+ import pathlib
+ rewrites={json.loads(f.read_text())['slug']:json.loads(f.read_text()) for f in pathlib.Path(g['CONTENT']/'blog-rewrites').glob('*.json')}
+ def rich(d):
+  faq='<h2 id="faq">Frequently asked questions</h2><div class="article-faq">'+''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q,x in d['faqs'])+'</div>'+g['schema']({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':x}} for q,x in d['faqs']]})
+  day=__import__('datetime').date.fromisoformat(d['updated_at']);label=f"{day.day} {day:%b %Y}"
+  content=d['body_html']+faq+f'<h2 id="sources">Sources & review</h2><p>Updated {label} by the BIG Digital Downloads team. Product capabilities and prices can change; check the official source before choosing a subscription. Examples are illustrative, not customer results or income guarantees.</p><ul>'+''.join(f'<li><a href="{esc(u,quote=True)}" rel="noopener">{esc(l)}</a></li>' for l,u in d['sources'])+'</ul>'
+  soup=BeautifulSoup(content,'html.parser');toc=[(h['id'],h.get_text(' ',strip=True)) for h in soup.select('h2[id]')]
+  for x in soup.select('script'):x.extract()
+  count=len(soup.get_text(' ',strip=True).split())
+  return content,toc,count,label
  for i,old in enumerate(original):
   title,category,lead,sections=editorial[i];slug=old['slug'];path='/blog/'+slug
+  if slug in rewrites:
+   d=rewrites[slug];content,toc,count,label=rich(d)
+   articles.append({'slug':slug,'title':d['title'],'category':d['category'],'description':d['description'],'content':content,'toc':toc,'minutes':max(3,math.ceil(count/220)),'words':count,'sources':[tuple(x) for x in d['sources']],'cover_path':d['cover'],'date':d['updated_at'],'date_label':label})
+   continue
   sections=list(sections)
   if i not in compare_ids:
    if category in ['Software & licences','Design & templates','Ebooks & PDFs','Music & courses','Delivery']:

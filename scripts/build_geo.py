@@ -120,7 +120,7 @@ def llms_core(base, app, docs, product, pages, answers_md, guides=None):
     out += group('Sell by product type', [p for p in keys if p.startswith('/sell-')])
     out += group('Comparisons and alternatives', ['/best-shopify-digital-download-apps', '/compare', '/alternatives'] + [p for p in keys if p.startswith('/big-digital-downloads-vs-') or p.endswith('-alternatives')])
     out += group('Free tools', ['/tools'] + [p for p in keys if p.startswith('/tools/')])
-    out += group('Company', ['/', '/ai', '/faq', '/partners', '/privacy-policy', '/gdpr', '/terms-and-conditions'])
+    out += group('Company', ['/', '/ai', '/faq', '/big-digital-downloads-review', '/partners', '/privacy-policy', '/gdpr', '/terms-and-conditions'])
     return '\n'.join(out) + '\n'
 
 

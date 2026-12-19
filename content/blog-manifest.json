@@ -1,22 +1,32 @@
 [
   {
     "slug": "add-download-button-thank-you-page-shopify",
-    "title": "Add a Download Button to Your Shopify Thank-You Page",
+    "title": "Add a Download Button to the Shopify Thank-You Page",
     "category": "Delivery",
-    "description": "Give customers access while their purchase is still in front of them. A post-purchase download button complements email delivery and gives buyers another way to retrieve the product.",
-    "minutes": 3,
-    "words": 515,
+    "description": "Show a download button on Shopify\u2019s thank-you and order status pages, keep the email and account as backups, and see what made-to-order buyers get.",
+    "minutes": 10,
+    "words": 2063,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "Shopify Help: Placing test orders",
+        "https://help.shopify.com/en/manual/checkout-settings/test-orders"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
+      ],
+      [
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/blog--add-download-button-thank-you-page-shopify.webp"
+    "cover_path": "/assets/editorial/blog--add-download-button-thank-you-page-shopify.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "best-free-digital-download-app-shopify-in-2026",
@@ -329,22 +339,36 @@
   },
   {
     "slug": "electronic-software-distribution-(esd)-on-shopify-complete-guide",
-    "title": "Electronic Software Distribution on Shopify: Files, Keys and Updates",
+    "title": "Electronic Software Distribution on Shopify (2026 Guide)",
     "category": "Software & licences",
-    "description": "Electronic software distribution is more than sending an installer. A workable setup connects the correct version, the buyer\u2019s licence and clear installation instructions.",
-    "minutes": 3,
-    "words": 484,
+    "description": "Distribute Windows and macOS installers from your Shopify store: versioned builds, SHA-256 checksums, update emails to past buyers and a bandwidth plan.",
+    "minutes": 11,
+    "words": 2262,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "Apple Developer: Notarizing macOS software before distribution",
+        "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution"
+      ],
+      [
+        "Microsoft Learn: SignTool",
+        "https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
+      ],
+      [
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/blog--electronic-software-distribution-(esd)-on-shopify-complete-guide.webp"
+    "cover_path": "/assets/editorial/blog--electronic-software-distribution-(esd)-on-shopify-complete-guide.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-bundle-upsell-digital-products-shopify",
@@ -388,20 +412,34 @@
     "slug": "how-to-deliver-license-keys-automatically-on-shopify",
     "title": "Deliver Software Licence Keys Automatically on Shopify",
     "category": "Software & licences",
-    "description": "A good licence-key workflow sends each buyer the correct key, keeps the inventory consistent and makes activation support manageable. Begin with your licensing model, then connect delivery.",
-    "minutes": 4,
-    "words": 728,
+    "description": "Sell plugins and desktop apps on Shopify: keys from your licensing system or generated at each sale, one per order, revealed on a secure page by the installer.",
+    "minutes": 13,
+    "words": 2681,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "EUR-Lex: Consumer Rights Directive 2011/83/EU",
+        "https://eur-lex.europa.eu/eli/dir/2011/83/oj"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
+      ],
+      [
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/v4/license-studio.webp"
+    "cover_path": "/assets/editorial/v4/license-studio.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-make-money-world-cup-2026-digital-products-shopify",
@@ -466,30 +504,36 @@
   },
   {
     "slug": "how-to-sell-canva-templates-on-shopify-2026-step-by-step",
-    "title": "Sell Canva Templates on Shopify: Links, Licensing and Delivery",
+    "title": "How to Sell Canva Templates on Shopify (2026 Guide)",
     "category": "Design & templates",
-    "description": "A Canva template product usually delivers access to an editable design, not ownership of the original working file. The experience should help buyers make their own copy without changing your master.",
-    "minutes": 4,
-    "words": 813,
+    "description": "Sell Canva templates from your own Shopify store: template links buyers copy, Canva\u2019s licence rules, a stamped start-here PDF and delivery right after payment.",
+    "minutes": 12,
+    "words": 2464,
     "sources": [
       [
-        "Shopify: selling digital products",
-        "https://help.shopify.com/en/manual/products/digital-service-product"
-      ],
-      [
-        "BIG: official Shopify listing",
-        "https://apps.shopify.com/digital-download-products"
-      ],
-      [
-        "Canva: products for sale",
+        "Canva Help: Using Canva to create products for sale",
         "https://www.canva.com/help/using-canva-to-create-products-for-sale/"
       ],
       [
-        "Canva licensing explained",
+        "Canva: Licensing explained",
         "https://www.canva.com/licensing-explained/"
+      ],
+      [
+        "Canva Content License Agreement",
+        "https://www.canva.com/policies/content-license-agreement/"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/v4/template-studio.webp"
+    "cover_path": "/assets/editorial/v4/template-studio.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-sell-digital-downloads-on-shopify-in-2026",
@@ -512,68 +556,94 @@
   },
   {
     "slug": "how-to-sell-ebooks-and-pdfs-on-shopify-instead-of-amazon-kdp",
-    "title": "Sell Ebooks and PDFs on Shopify Alongside Your Publishing Strategy",
+    "title": "How to Sell Ebooks on Shopify Alongside Amazon KDP",
     "category": "Ebooks & PDFs",
-    "description": "Direct ebook sales give you a storefront you can shape around your readers. They also make you responsible for discovery, delivery, support and the practical cost of acquiring a customer.",
-    "minutes": 4,
-    "words": 720,
+    "description": "Sell your ebooks and PDFs from your own Shopify store: what KDP Select allows, how Gumroad and Payhip compare, and what readers receive once they pay.",
+    "minutes": 11,
+    "words": 2413,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Amazon KDP: KDP Select",
+        "https://kdp.amazon.com/en_US/select"
+      ],
+      [
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
-        "https://apps.shopify.com/digital-download-products"
+        "Shopify Help: Taxes",
+        "https://help.shopify.com/en/manual/taxes"
       ],
       [
-        "Amazon KDP Select exclusivity",
-        "https://kdp.amazon.com/en_US/select"
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/v4/ebook-studio.webp"
+    "cover_path": "/assets/editorial/v4/ebook-studio.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-sell-game-codes-and-gift-cards-on-shopify-(2026)",
-    "title": "Sell Game Codes and Gift Cards on Shopify: Get the Workflow Right",
+    "title": "How to Sell Game Keys and Gift Cards on Shopify (2026 Guide)",
     "category": "Software & licences",
-    "description": "A game activation code, a third-party prepaid code and a Shopify store gift card are different products. Define exactly what you are selling and confirm you are authorised to distribute it.",
-    "minutes": 3,
-    "words": 511,
+    "description": "Sell Steam keys, DLC codes and gift cards from your own Shopify store: authorised stock, one key per order, a G2A-style reveal page and a fraud check.",
+    "minutes": 10,
+    "words": 2031,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Steamworks documentation: Steam Keys",
+        "https://partner.steamgames.com/doc/features/keys"
+      ],
+      [
+        "Shopify Help: Gift card products",
+        "https://help.shopify.com/en/manual/products/gift-card-products"
+      ],
+      [
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
-        "https://apps.shopify.com/digital-download-products"
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/blog--how-to-sell-game-codes-and-gift-cards-on-shopify-(2026).webp"
+    "cover_path": "/assets/editorial/blog--how-to-sell-game-codes-and-gift-cards-on-shopify-(2026).webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-sell-lightroom-presets-on-shopify-in-2026",
-    "title": "Sell Lightroom Presets on Shopify: Compatibility and Delivery",
+    "title": "How to Sell Lightroom Presets on Shopify (2026 Guide)",
     "category": "Design & templates",
-    "description": "A preset pack should tell photographers what look it creates, which workflow it supports and how to install it. Good preview images and accurate compatibility information do more than a large preset count.",
-    "minutes": 3,
-    "words": 500,
+    "description": "Sell Lightroom presets on Shopify: XMP for desktop, DNG for mobile, honest before-and-after previews, an install guide and delivery right after payment.",
+    "minutes": 11,
+    "words": 2273,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Adobe Help: presets in Lightroom for mobile",
+        "https://helpx.adobe.com/lightroom-cc/using/add-sync-mobile-presets.html"
+      ],
+      [
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
       ],
       [
-        "Adobe: Lightroom presets",
-        "https://helpx.adobe.com/lightroom-cc/using/add-sync-mobile-presets.html"
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/blog--how-to-sell-lightroom-presets-on-shopify-in-2026.webp"
+    "cover_path": "/assets/editorial/blog--how-to-sell-lightroom-presets-on-shopify-in-2026.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-sell-music-and-audio-files-on-shopify-in-2026",
@@ -615,26 +685,36 @@
   },
   {
     "slug": "how-to-sell-notion-templates-on-shopify-2026",
-    "title": "Sell Notion Templates on Shopify: A Reliable Access Workflow",
+    "title": "How to Sell Notion Templates on Shopify (2026 Guide)",
     "category": "Design & templates",
-    "description": "Selling a Notion template means helping the customer duplicate a usable workspace. The delivery link, sharing permissions and template contents all need to work for someone outside your own account.",
-    "minutes": 3,
-    "words": 514,
+    "description": "Sell Notion templates on Shopify: publish a copy buyers can duplicate, deliver the link and a stamped guide after payment, take preorders and grow your list.",
+    "minutes": 10,
+    "words": 2173,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "Notion Help: Selling on Marketplace",
+        "https://www.notion.com/help/selling-on-marketplace"
+      ],
+      [
+        "Notion Marketplace",
+        "https://www.notion.com/templates"
+      ],
+      [
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
       ],
       [
-        "Notion: selling on Marketplace",
-        "https://www.notion.com/help/selling-on-marketplace"
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/blog--how-to-sell-notion-templates-on-shopify-2026.webp"
+    "cover_path": "/assets/editorial/blog--how-to-sell-notion-templates-on-shopify-2026.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-sell-online-courses-on-shopify-without-a-course-platform-(2026)",
@@ -718,22 +798,36 @@
   },
   {
     "slug": "how-to-set-up-software-downloads-on-shopify",
-    "title": "Set Up Software Downloads on Shopify: A Release-Day Checklist",
+    "title": "Set Up Software Downloads on Shopify: A Release-Day Runbook",
     "category": "Software & licences",
-    "description": "A software launch should make it easy to choose the correct installer, understand the licence and recover from an installation problem. Treat delivery as part of the release process.",
-    "minutes": 4,
-    "words": 688,
+    "description": "A release-day runbook for software on Shopify: D-7 to launch, with a scheduled preorder, test orders for every variant, launch maths and support replies ready.",
+    "minutes": 10,
+    "words": 2198,
     "sources": [
       [
-        "Shopify: selling digital products",
-        "https://help.shopify.com/en/manual/products/digital-service-product"
+        "Shopify Help: Test orders",
+        "https://help.shopify.com/en/manual/checkout-settings/test-orders"
       ],
       [
-        "BIG: official Shopify listing",
+        "Shopify Help: Discounts",
+        "https://help.shopify.com/en/manual/discounts"
+      ],
+      [
+        "Apple Developer: Notarizing macOS software before distribution",
+        "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
+      ],
+      [
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/v4/software-studio.webp"
+    "cover_path": "/assets/editorial/v4/software-studio.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "how-to-use-coupon-codes-to-scale-digital-product-sales-on-shopify",
@@ -783,26 +877,32 @@
   },
   {
     "slug": "pdf-stamping-on-shopify-how-to-watermark-digital-products-automatically",
-    "title": "Automatically Watermark PDF Purchases on Shopify",
+    "title": "How to Watermark PDFs Automatically on Shopify",
     "category": "Ebooks & PDFs",
-    "description": "An automatic stamping workflow should produce a readable customer copy after a purchase without manual editing. Test the original document, stamp settings and delivery route together.",
-    "minutes": 4,
-    "words": 662,
+    "description": "Stamp every PDF you sell on Shopify with the buyer\u2019s name or order number, add your logo, mark each copy invisibly and trace a leak back to its order.",
+    "minutes": 10,
+    "words": 2128,
     "sources": [
       [
-        "Shopify: selling digital products",
+        "BIG help centre: preventing the sharing of digital files",
+        "https://penida.gitbook.io/big-digital-download/most-asked-questions/how-to-prevent-the-sharing-of-digital-files"
+      ],
+      [
+        "Shopify Help: Selling digital products",
         "https://help.shopify.com/en/manual/products/digital-service-product"
       ],
       [
-        "BIG: official Shopify listing",
+        "BIG Digital Downloads on the Shopify App Store",
         "https://apps.shopify.com/digital-download-products"
       ],
       [
-        "BIG: PDF stamping and file sharing",
-        "https://penida.gitbook.io/big-digital-download/most-asked-questions/how-to-prevent-the-sharing-of-digital-files"
+        "BIG Digital Downloads reviews on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products/reviews"
       ]
     ],
-    "cover_path": "/assets/editorial/v4/pdf-protection.webp"
+    "cover_path": "/assets/editorial/v4/pdf-protection.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026"
   },
   {
     "slug": "pdf-vs-video-vs-template-what-sells-best-on-shopify",

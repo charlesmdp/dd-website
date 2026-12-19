@@ -104,11 +104,19 @@ test('canonical marketing paths are 200 and slash aliases redirect once',async()
   const canonical=await fetch(base+path,{redirect:'manual'});assert.equal(canonical.status,200,path);
   const alias=await fetch(base+path+'/',{redirect:'manual'});assert.equal(alias.status,301,path);assert.equal(alias.headers.get('location'),base+path);
  }
- const home=await (await fetch(base)).text();assert.equal((home.match(/<h1[ >]/g)||[]).length,1);assert.ok(Buffer.byteLength(home)<700000);assert.ok(home.includes('4.9/5 from 884 Shopify reviews'));assert.ok(home.includes('id="live-support"'));
+ const home=await (await fetch(base)).text();assert.equal((home.match(/<h1[ >]/g)||[]).length,1);assert.ok(Buffer.byteLength(home)<700000);assert.ok(home.includes('4.9/5 from 885 Shopify reviews'));assert.ok(home.includes('id="live-support"'));
 });
 test('article reading layout has an inline contents panel and illustrated content',async()=>{
  const r=await fetch(base+'/blog/'+articles[19].slug);const html=await r.text();
- assert.ok(html.includes('<details class="article-toc">'));assert.ok(!html.includes('<aside class="site-toc">'));assert.ok(html.includes('class="article-figure"'));assert.ok(html.includes('class="article-example"'));
+ assert.ok(html.includes('<details class="article-toc">'));assert.ok(!html.includes('<aside class="site-toc">'));assert.ok(html.includes('class="article-figure"'));assert.ok(html.includes('class="article-example"')||html.includes('class="article-takeaways"'));
+});
+
+test('localized pages are served in their language with reciprocal alternates',async()=>{
+ const r=await fetch(base+'/fr/fonctionnalites');assert.equal(r.status,200);const html=await r.text();
+ assert.ok(html.includes('<html lang="fr"'));assert.ok(html.includes('hreflang="x-default"'));assert.ok(html.includes('href="https://www.bigdigitaldownload.com/de/funktionen"'));assert.ok(html.includes('class="lang-switch"'));
+ const en=await (await fetch(base+'/features')).text();assert.ok(en.includes('href="https://www.bigdigitaldownload.com/fr/fonctionnalites"'));
+ const sitemap=await (await fetch(base+'/sitemap.xml')).text();assert.ok(sitemap.includes('/ja/faq')&&sitemap.includes('/pt/perguntas-frequentes'));
+ const review=await (await fetch(base+'/big-digital-downloads-review')).text();assert.ok(review.includes('885'));
 });
 
 test('production is indexable, previews are not, and the apex redirects to www',async()=>{

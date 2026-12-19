@@ -12,3 +12,4 @@ __pycache__/
 wrangler.jsonc
 wrangler.production.jsonc
 content-backup*.sql
+content/i18n/_todo/

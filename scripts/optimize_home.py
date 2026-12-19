@@ -58,7 +58,7 @@ def optimize(s, g):
             for attr in ['href','xlink:href']:
                 val=node.get(attr,'')
                 if val.startswith('#svg'): node[attr]='/assets/home-icons.svg?v='+artwork_version+val
-    for comment in s.find_all(string=lambda text:isinstance(text,Comment)): comment.extract()
+    for comment in s.find_all(string=lambda text:isinstance(text,Comment) and not text.startswith('i18n-')): comment.extract()
     for img in s.select('img'):
         img['decoding']='async'
         if not img.find_parent(id='hero') and not img.find_parent('header'): img['loading']='lazy'
