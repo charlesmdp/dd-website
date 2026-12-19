@@ -226,6 +226,7 @@ Les articles réécrits sont dans `content/blog-rewrites/<slug>.json` (même adr
 
 - `migrations/0008_game_keys_guide_rewrite.sql` remplace l'article « How to Sell Game Keys and Gift Cards on Shopify » : titre, description, texte, sommaire et sources.
 - Si tu as modifié cet article dans D1 Studio, relis la migration avant de l'appliquer : elle remplace son texte.
+- `migrations/0009_journal_rewrites_software_templates_pdf.sql` et `migrations/0010_journal_rewrites_round_two.sql` font de même pour les 39 autres articles du journal d'origine (9 puis 30). Les 40 articles d'origine sont ainsi tous réécrits.
 - Pour préparer la migration d'un autre article réécrit, après `npm run build` : `.venv/bin/python scripts/prepare_post_update.py --full 00XX_nom <slug>`.
 
 ```sh

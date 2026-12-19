@@ -79,6 +79,9 @@ def optimize(s, g):
         node['class']=node.get('class',[])+['hero-floating-card']
     # One responsive headline replaces the original nested tablet/mobile branches.
     hero_title(s,g)
+    # Layer names left by the template this homepage was built from (another product's copy) become neutral labels.
+    for el in s.find_all(attrs={'data-framer-name': True}):
+        el['data-framer-name'] = TEMPLATE_NAMES.get(el['data-framer-name'], el['data-framer-name'])
     v=hashlib.sha256((dist/'assets/home-static.css').read_bytes()+(dist/'assets/home-static.js').read_bytes()).hexdigest()[:10]
     s.head.append(s.new_tag('link',rel='stylesheet',href='/assets/home-static.css?v='+v))
     s.body.append(s.new_tag('script',src='/assets/home-static.js?v='+v,defer=True))
@@ -91,6 +94,8 @@ def optimize(s, g):
     s.body.append(s.new_tag('script',type='module',src='/assets/home-islands.js?v='+island_version))
     return s
 
+
+TEMPLATE_NAMES = {'Cowlendar is a Free Booking App on Shopify': 'Headline', 'Transform any product into a bookable service on our appointment app.': 'Subtitle', 'Ready to Upgrade Your Booking Experience?': 'Call to action'}
 
 DIAMOND = ('<svg viewBox="0 0 16 14" width="22" height="19" fill="none" aria-hidden="true" focusable="false"><path d="m13 0-1 5-4 9 8-9.5L13 0ZM3 0l1 5 4 9-8-9.5L3 0Z" fill="#1495CC"/>'
            '<path d="m3 0 1 5 4 9 4-9 1-5H3Z" fill="#58B7DF"/><path d="M8 14 4 5l-4-.5L8 14ZM8 14l4-9 4-.5L8 14Z" fill="#035F86"/><path d="M8 5.5 4 5l4 9 4-9-4 .5Z" fill="#1495CC"/>'

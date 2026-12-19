@@ -55,7 +55,10 @@ test('draft content is not served via HTML, markdown, static aliases, sitemap or
  const slug=articles[0].slug;
  execute(`UPDATE posts SET status='draft' WHERE slug='${slug}';`);
  for(const suffix of ['', '.md','/','/index.html'])assert.equal((await fetch(base+'/blog/'+slug+suffix)).status,404,suffix);
- for(const path of ['/blog','/sitemap.xml','/llms.txt','/llms-full.txt'])assert.ok(!(await (await fetch(base+path)).text()).includes(slug),path);
+ for(const path of ['/blog','/sitemap.xml'])assert.ok(!(await (await fetch(base+path)).text()).includes(slug),path);
+ // Other guides may still link to it; what must disappear is its own entry and its own text.
+ assert.ok(!(await (await fetch(base+'/llms.txt')).text()).includes('['+articles[0].title+']('),'/llms.txt');
+ assert.ok(!(await (await fetch(base+'/llms-full.txt')).text()).includes('Source: https://www.bigdigitaldownload.com/blog/'+slug+'\n'),'/llms-full.txt');
 });
 test('published new content appears in sitemap and canonical redirects preserve old URLs',async()=>{
  execute("INSERT INTO posts SELECT 'test-d1-new-guide','A new guide',description,category_slug,body_html,body_markdown,cover_path,author,updated_at,reading_minutes,toc_json,'published',101 FROM posts LIMIT 1; INSERT INTO redirects VALUES('/blog/old-guide','/blog/test-d1-new-guide',301);");
