@@ -1,35 +1,241 @@
 {
  "languages": {
-  "fr": {"name": "Français", "html": "fr", "hreflang": "fr", "og": "fr_FR", "label": "FR"},
-  "es": {"name": "Español", "html": "es", "hreflang": "es", "og": "es_ES", "label": "ES"},
-  "de": {"name": "Deutsch", "html": "de", "hreflang": "de", "og": "de_DE", "label": "DE"},
-  "pt": {"name": "Português", "html": "pt-BR", "hreflang": "pt", "og": "pt_BR", "label": "PT"},
-  "it": {"name": "Italiano", "html": "it", "hreflang": "it", "og": "it_IT", "label": "IT"},
-  "ja": {"name": "日本語", "html": "ja", "hreflang": "ja", "og": "ja_JP", "label": "JA"}
+  "fr": {
+   "name": "Français",
+   "html": "fr",
+   "hreflang": "fr",
+   "og": "fr_FR",
+   "label": "FR"
+  },
+  "es": {
+   "name": "Español",
+   "html": "es",
+   "hreflang": "es",
+   "og": "es_ES",
+   "label": "ES"
+  },
+  "de": {
+   "name": "Deutsch",
+   "html": "de",
+   "hreflang": "de",
+   "og": "de_DE",
+   "label": "DE"
+  },
+  "pt": {
+   "name": "Português",
+   "html": "pt-BR",
+   "hreflang": "pt",
+   "og": "pt_BR",
+   "label": "PT"
+  },
+  "it": {
+   "name": "Italiano",
+   "html": "it",
+   "hreflang": "it",
+   "og": "it_IT",
+   "label": "IT"
+  },
+  "ja": {
+   "name": "日本語",
+   "html": "ja",
+   "hreflang": "ja",
+   "og": "ja_JP",
+   "label": "JA"
+  }
  },
  "pages": {
-  "/": {"fr": "/fr", "es": "/es", "de": "/de", "pt": "/pt", "it": "/it", "ja": "/ja"},
-  "/features": {"fr": "/fr/fonctionnalites", "es": "/es/funciones", "de": "/de/funktionen", "pt": "/pt/recursos", "it": "/it/funzionalita", "ja": "/ja/features"},
-  "/faq": {"fr": "/fr/faq", "es": "/es/preguntas-frecuentes", "de": "/de/faq", "pt": "/pt/perguntas-frequentes", "it": "/it/domande-frequenti", "ja": "/ja/faq"},
-  "/shopify-course-app": {"fr": "/fr/application-cours-en-ligne-shopify", "es": "/es/app-de-cursos-online-shopify", "de": "/de/shopify-kurs-app", "pt": "/pt/app-de-cursos-online-shopify", "it": "/it/app-corsi-online-shopify", "ja": "/ja/shopify-course-app"},
-  "/sell-training-programs-on-shopify": {"fr": "/fr/vendre-des-formations-sur-shopify", "es": "/es/vender-programas-de-formacion-en-shopify", "de": "/de/trainingsprogramme-auf-shopify-verkaufen", "pt": "/pt/vender-treinamentos-na-shopify", "it": "/it/vendere-programmi-di-formazione-su-shopify", "ja": "/ja/sell-training-programs-on-shopify"},
-  "/sell-quizzes-on-shopify": {"fr": "/fr/vendre-des-quiz-sur-shopify", "es": "/es/vender-cuestionarios-en-shopify", "de": "/de/quiz-auf-shopify-verkaufen", "pt": "/pt/vender-quizzes-na-shopify", "it": "/it/vendere-quiz-su-shopify", "ja": "/ja/sell-quizzes-on-shopify"},
-  "/online-course-certificates": {"fr": "/fr/certificats-de-formation-en-ligne", "es": "/es/certificados-de-cursos-online", "de": "/de/zertifikate-fuer-online-kurse", "pt": "/pt/certificados-de-cursos-online", "it": "/it/certificati-corsi-online", "ja": "/ja/online-course-certificates"},
-  "/stream-digital-products-on-shopify": {"fr": "/fr/streaming-produits-numeriques-shopify", "es": "/es/streaming-de-productos-digitales-en-shopify", "de": "/de/digitale-produkte-auf-shopify-streamen", "pt": "/pt/streaming-de-produtos-digitais-na-shopify", "it": "/it/streaming-prodotti-digitali-shopify", "ja": "/ja/stream-digital-products-on-shopify"},
-  "/shopify-file-upload-field": {"fr": "/fr/champ-upload-de-fichiers-shopify", "es": "/es/campo-para-subir-archivos-shopify", "de": "/de/shopify-datei-upload-feld", "pt": "/pt/campo-de-upload-de-arquivos-shopify", "it": "/it/campo-caricamento-file-shopify", "ja": "/ja/shopify-file-upload-field"},
-  "/hidden-license-keys": {"fr": "/fr/cles-de-licence-masquees", "es": "/es/claves-de-licencia-ocultas", "de": "/de/versteckte-lizenzschluessel", "pt": "/pt/chaves-de-licenca-ocultas", "it": "/it/chiavi-di-licenza-nascoste", "ja": "/ja/hidden-license-keys"},
-  "/shopify-lead-magnet": {"fr": "/fr/lead-magnet-shopify", "es": "/es/lead-magnet-shopify", "de": "/de/shopify-lead-magnet", "pt": "/pt/isca-digital-shopify", "it": "/it/lead-magnet-shopify", "ja": "/ja/shopify-lead-magnet"},
-  "/shopify-ai-assistant": {"fr": "/fr/assistant-ia-shopify", "es": "/es/asistente-ia-shopify", "de": "/de/shopify-ki-assistent", "pt": "/pt/assistente-ia-shopify", "it": "/it/assistente-ia-shopify", "ja": "/ja/shopify-ai-assistant"},
-  "/shopify-pdf-watermark": {"fr": "/fr/filigrane-pdf-shopify", "es": "/es/marca-de-agua-pdf-shopify", "de": "/de/shopify-pdf-wasserzeichen", "pt": "/pt/marca-dagua-pdf-shopify", "it": "/it/filigrana-pdf-shopify", "ja": "/ja/shopify-pdf-watermark"},
-  "/sell-canva-templates-on-shopify": {"fr": "/fr/vendre-des-templates-canva-sur-shopify", "es": "/es/vender-plantillas-de-canva-en-shopify", "de": "/de/canva-vorlagen-auf-shopify-verkaufen", "pt": "/pt/vender-templates-canva-na-shopify", "it": "/it/vendere-template-canva-su-shopify", "ja": "/ja/sell-canva-templates-on-shopify"},
-  "/sell-digital-art-on-shopify": {"fr": "/fr/vendre-de-l-art-numerique-sur-shopify", "es": "/es/vender-arte-digital-en-shopify", "de": "/de/digitale-kunst-auf-shopify-verkaufen", "pt": "/pt/vender-arte-digital-na-shopify", "it": "/it/vendere-arte-digitale-su-shopify", "ja": "/ja/sell-digital-art-on-shopify"},
-  "/sell-ebooks-on-shopify": {"fr": "/fr/vendre-des-ebooks-sur-shopify", "es": "/es/vender-ebooks-en-shopify", "de": "/de/ebooks-auf-shopify-verkaufen", "pt": "/pt/vender-ebooks-na-shopify", "it": "/it/vendere-ebook-su-shopify", "ja": "/ja/sell-ebooks-on-shopify"},
-  "/sell-license-keys-on-shopify": {"fr": "/fr/vendre-des-cles-de-licence-sur-shopify", "es": "/es/vender-claves-de-licencia-en-shopify", "de": "/de/lizenzschluessel-auf-shopify-verkaufen", "pt": "/pt/vender-chaves-de-licenca-na-shopify", "it": "/it/vendere-chiavi-di-licenza-su-shopify", "ja": "/ja/sell-license-keys-on-shopify"},
-  "/sell-music-on-shopify": {"fr": "/fr/vendre-de-la-musique-sur-shopify", "es": "/es/vender-musica-en-shopify", "de": "/de/musik-auf-shopify-verkaufen", "pt": "/pt/vender-musica-na-shopify", "it": "/it/vendere-musica-su-shopify", "ja": "/ja/sell-music-on-shopify"},
-  "/sell-online-courses-on-shopify": {"fr": "/fr/vendre-des-cours-en-ligne-sur-shopify", "es": "/es/vender-cursos-online-en-shopify", "de": "/de/online-kurse-auf-shopify-verkaufen", "pt": "/pt/vender-cursos-online-na-shopify", "it": "/it/vendere-corsi-online-su-shopify", "ja": "/ja/sell-online-courses-on-shopify"},
-  "/sell-pdfs-on-shopify": {"fr": "/fr/vendre-des-pdf-sur-shopify", "es": "/es/vender-pdf-en-shopify", "de": "/de/pdfs-auf-shopify-verkaufen", "pt": "/pt/vender-pdf-na-shopify", "it": "/it/vendere-pdf-su-shopify", "ja": "/ja/sell-pdfs-on-shopify"},
-  "/sell-software-on-shopify": {"fr": "/fr/vendre-des-logiciels-sur-shopify", "es": "/es/vender-software-en-shopify", "de": "/de/software-auf-shopify-verkaufen", "pt": "/pt/vender-software-na-shopify", "it": "/it/vendere-software-su-shopify", "ja": "/ja/sell-software-on-shopify"},
-  "/sell-videos-on-shopify": {"fr": "/fr/vendre-des-videos-sur-shopify", "es": "/es/vender-videos-en-shopify", "de": "/de/videos-auf-shopify-verkaufen", "pt": "/pt/vender-videos-na-shopify", "it": "/it/vendere-video-su-shopify", "ja": "/ja/sell-videos-on-shopify"}
+  "/": {
+   "fr": "/fr",
+   "es": "/es",
+   "de": "/de",
+   "pt": "/pt",
+   "it": "/it",
+   "ja": "/ja"
+  },
+  "/features": {
+   "fr": "/fr/fonctionnalites",
+   "es": "/es/funciones",
+   "de": "/de/funktionen",
+   "pt": "/pt/recursos",
+   "it": "/it/funzionalita",
+   "ja": "/ja/features"
+  },
+  "/faq": {
+   "fr": "/fr/faq",
+   "es": "/es/preguntas-frecuentes",
+   "de": "/de/faq",
+   "pt": "/pt/perguntas-frequentes",
+   "it": "/it/domande-frequenti",
+   "ja": "/ja/faq"
+  },
+  "/shopify-course-app": {
+   "fr": "/fr/application-cours-en-ligne-shopify",
+   "es": "/es/app-de-cursos-online-shopify",
+   "de": "/de/shopify-kurs-app",
+   "pt": "/pt/app-de-cursos-online-shopify",
+   "it": "/it/app-corsi-online-shopify",
+   "ja": "/ja/shopify-course-app"
+  },
+  "/sell-training-programs-on-shopify": {
+   "fr": "/fr/vendre-des-formations-sur-shopify",
+   "es": "/es/vender-programas-de-formacion-en-shopify",
+   "de": "/de/trainingsprogramme-auf-shopify-verkaufen",
+   "pt": "/pt/vender-treinamentos-na-shopify",
+   "it": "/it/vendere-programmi-di-formazione-su-shopify",
+   "ja": "/ja/sell-training-programs-on-shopify"
+  },
+  "/sell-quizzes-on-shopify": {
+   "fr": "/fr/vendre-des-quiz-sur-shopify",
+   "es": "/es/vender-cuestionarios-en-shopify",
+   "de": "/de/quiz-auf-shopify-verkaufen",
+   "pt": "/pt/vender-quizzes-na-shopify",
+   "it": "/it/vendere-quiz-su-shopify",
+   "ja": "/ja/sell-quizzes-on-shopify"
+  },
+  "/online-course-certificates": {
+   "fr": "/fr/certificats-de-formation-en-ligne",
+   "es": "/es/certificados-de-cursos-online",
+   "de": "/de/zertifikate-fuer-online-kurse",
+   "pt": "/pt/certificados-de-cursos-online",
+   "it": "/it/certificati-corsi-online",
+   "ja": "/ja/online-course-certificates"
+  },
+  "/stream-digital-products-on-shopify": {
+   "fr": "/fr/streaming-produits-numeriques-shopify",
+   "es": "/es/streaming-de-productos-digitales-en-shopify",
+   "de": "/de/digitale-produkte-auf-shopify-streamen",
+   "pt": "/pt/streaming-de-produtos-digitais-na-shopify",
+   "it": "/it/streaming-prodotti-digitali-shopify",
+   "ja": "/ja/stream-digital-products-on-shopify"
+  },
+  "/shopify-file-upload-field": {
+   "fr": "/fr/champ-upload-de-fichiers-shopify",
+   "es": "/es/campo-para-subir-archivos-shopify",
+   "de": "/de/shopify-datei-upload-feld",
+   "pt": "/pt/campo-de-upload-de-arquivos-shopify",
+   "it": "/it/campo-caricamento-file-shopify",
+   "ja": "/ja/shopify-file-upload-field"
+  },
+  "/hidden-license-keys": {
+   "fr": "/fr/cles-de-licence-masquees",
+   "es": "/es/claves-de-licencia-ocultas",
+   "de": "/de/versteckte-lizenzschluessel",
+   "pt": "/pt/chaves-de-licenca-ocultas",
+   "it": "/it/chiavi-di-licenza-nascoste",
+   "ja": "/ja/hidden-license-keys"
+  },
+  "/shopify-lead-magnet": {
+   "fr": "/fr/lead-magnet-shopify",
+   "es": "/es/lead-magnet-shopify",
+   "de": "/de/shopify-lead-magnet",
+   "pt": "/pt/isca-digital-shopify",
+   "it": "/it/lead-magnet-shopify",
+   "ja": "/ja/shopify-lead-magnet"
+  },
+  "/shopify-ai-assistant": {
+   "fr": "/fr/assistant-ia-shopify",
+   "es": "/es/asistente-ia-shopify",
+   "de": "/de/shopify-ki-assistent",
+   "pt": "/pt/assistente-ia-shopify",
+   "it": "/it/assistente-ia-shopify",
+   "ja": "/ja/shopify-ai-assistant"
+  },
+  "/shopify-pdf-watermark": {
+   "fr": "/fr/filigrane-pdf-shopify",
+   "es": "/es/marca-de-agua-pdf-shopify",
+   "de": "/de/shopify-pdf-wasserzeichen",
+   "pt": "/pt/marca-dagua-pdf-shopify",
+   "it": "/it/filigrana-pdf-shopify",
+   "ja": "/ja/shopify-pdf-watermark"
+  },
+  "/sell-canva-templates-on-shopify": {
+   "fr": "/fr/vendre-des-templates-canva-sur-shopify",
+   "es": "/es/vender-plantillas-de-canva-en-shopify",
+   "de": "/de/canva-vorlagen-auf-shopify-verkaufen",
+   "pt": "/pt/vender-templates-canva-na-shopify",
+   "it": "/it/vendere-template-canva-su-shopify",
+   "ja": "/ja/sell-canva-templates-on-shopify"
+  },
+  "/sell-digital-art-on-shopify": {
+   "fr": "/fr/vendre-de-l-art-numerique-sur-shopify",
+   "es": "/es/vender-arte-digital-en-shopify",
+   "de": "/de/digitale-kunst-auf-shopify-verkaufen",
+   "pt": "/pt/vender-arte-digital-na-shopify",
+   "it": "/it/vendere-arte-digitale-su-shopify",
+   "ja": "/ja/sell-digital-art-on-shopify"
+  },
+  "/sell-ebooks-on-shopify": {
+   "fr": "/fr/vendre-des-ebooks-sur-shopify",
+   "es": "/es/vender-ebooks-en-shopify",
+   "de": "/de/ebooks-auf-shopify-verkaufen",
+   "pt": "/pt/vender-ebooks-na-shopify",
+   "it": "/it/vendere-ebook-su-shopify",
+   "ja": "/ja/sell-ebooks-on-shopify"
+  },
+  "/sell-license-keys-on-shopify": {
+   "fr": "/fr/vendre-des-cles-de-licence-sur-shopify",
+   "es": "/es/vender-claves-de-licencia-en-shopify",
+   "de": "/de/lizenzschluessel-auf-shopify-verkaufen",
+   "pt": "/pt/vender-chaves-de-licenca-na-shopify",
+   "it": "/it/vendere-chiavi-di-licenza-su-shopify",
+   "ja": "/ja/sell-license-keys-on-shopify"
+  },
+  "/sell-music-on-shopify": {
+   "fr": "/fr/vendre-de-la-musique-sur-shopify",
+   "es": "/es/vender-musica-en-shopify",
+   "de": "/de/musik-auf-shopify-verkaufen",
+   "pt": "/pt/vender-musica-na-shopify",
+   "it": "/it/vendere-musica-su-shopify",
+   "ja": "/ja/sell-music-on-shopify"
+  },
+  "/sell-online-courses-on-shopify": {
+   "fr": "/fr/vendre-des-cours-en-ligne-sur-shopify",
+   "es": "/es/vender-cursos-online-en-shopify",
+   "de": "/de/online-kurse-auf-shopify-verkaufen",
+   "pt": "/pt/vender-cursos-online-na-shopify",
+   "it": "/it/vendere-corsi-online-su-shopify",
+   "ja": "/ja/sell-online-courses-on-shopify"
+  },
+  "/sell-pdfs-on-shopify": {
+   "fr": "/fr/vendre-des-pdf-sur-shopify",
+   "es": "/es/vender-pdf-en-shopify",
+   "de": "/de/pdfs-auf-shopify-verkaufen",
+   "pt": "/pt/vender-pdf-na-shopify",
+   "it": "/it/vendere-pdf-su-shopify",
+   "ja": "/ja/sell-pdfs-on-shopify"
+  },
+  "/sell-software-on-shopify": {
+   "fr": "/fr/vendre-des-logiciels-sur-shopify",
+   "es": "/es/vender-software-en-shopify",
+   "de": "/de/software-auf-shopify-verkaufen",
+   "pt": "/pt/vender-software-na-shopify",
+   "it": "/it/vendere-software-su-shopify",
+   "ja": "/ja/sell-software-on-shopify"
+  },
+  "/sell-videos-on-shopify": {
+   "fr": "/fr/vendre-des-videos-sur-shopify",
+   "es": "/es/vender-videos-en-shopify",
+   "de": "/de/videos-auf-shopify-verkaufen",
+   "pt": "/pt/vender-videos-na-shopify",
+   "it": "/it/vendere-video-su-shopify",
+   "ja": "/ja/sell-videos-on-shopify"
+  }
  },
- "no_translate": ["BIG", "BIG Digital Downloads", "Big Digital Download", "Penida SAS", "Shopify", "Starter", "Pro", "Growth", "Enterprise", "Free", "Alfred", "Canva", "Notion", "FAQ"]
+ "no_translate": [
+  "BIG",
+  "BIG Digital Downloads",
+  "Big Digital Download",
+  "Penida SAS",
+  "Shopify",
+  "Starter",
+  "Pro",
+  "Growth",
+  "Enterprise",
+  "Free",
+  "Alfred",
+  "Canva",
+  "Notion",
+  "FAQ",
+  "Built for Shopify"
+ ]
 }

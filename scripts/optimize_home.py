@@ -78,8 +78,7 @@ def optimize(s, g):
     for node in s.select('#hero .framer-1tf2xmu-container,#hero .framer-g449wg-container,#hero .framer-1ag8jke-container,#hero .framer-1b2i6fq-container'):
         node['class']=node.get('class',[])+['hero-floating-card']
     # One responsive headline replaces the original nested tablet/mobile branches.
-    heading=s.select_one('#hero h1')
-    if heading: heading['class']=heading.get('class',[])+['home-main-title']
+    hero_title(s,g)
     v=hashlib.sha256((dist/'assets/home-static.css').read_bytes()+(dist/'assets/home-static.js').read_bytes()).hexdigest()[:10]
     s.head.append(s.new_tag('link',rel='stylesheet',href='/assets/home-static.css?v='+v))
     s.body.append(s.new_tag('script',src='/assets/home-static.js?v='+v,defer=True))
@@ -91,3 +90,35 @@ def optimize(s, g):
     island_version=hashlib.sha256((dist/'assets/home-islands.js').read_bytes()).hexdigest()[:10]
     s.body.append(s.new_tag('script',type='module',src='/assets/home-islands.js?v='+island_version))
     return s
+
+
+DIAMOND = ('<svg viewBox="0 0 16 14" width="22" height="19" fill="none" aria-hidden="true" focusable="false"><path d="m13 0-1 5-4 9 8-9.5L13 0ZM3 0l1 5 4 9-8-9.5L3 0Z" fill="#1495CC"/>'
+           '<path d="m3 0 1 5 4 9 4-9 1-5H3Z" fill="#58B7DF"/><path d="M8 14 4 5l-4-.5L8 14ZM8 14l4-9 4-.5L8 14Z" fill="#035F86"/><path d="M8 5.5 4 5l4 9 4-9-4 .5Z" fill="#1495CC"/>'
+           '<path d="m4 5 4-5 4 5-4.001.5L4 5Z" fill="#A9DEF4"/><path d="M4 5 3 0h5L4 5ZM12 5l1-5H8l4 5Z" fill="#58B7DF"/><path d="M4 5 3 0 0 4.5 4 5ZM12 5l1-5 3 4.5-4 .5Z" fill="#1495CC"/></svg>')
+SUBTITLE = 'Sell ebooks, PDFs, online courses, license keys, templates, music and videos on Shopify, delivered automatically and securely after every order.'
+TRUST = 'Used by more than 89,000 businesses worldwide'
+
+
+def hero_title(s, g):
+    """The rotating phrase is the page's only headline, with an icon for each word; a floating Built for Shopify badge."""
+    import hero_icons
+    hero = s.select_one('#hero')
+    old = hero.select_one('.framer-19aczei')
+    if old: old.decompose()
+    title = hero.select_one('.framer-r8lekp')
+    title.name = 'h1'
+    title['class'] = title.get('class', []) + ['hero-title']
+    line = title.select_one('.framer-vf1kqr')
+    if line: line.insert_before(' ')  # the headline reads as one sentence: "Digital Products on Shopify…"
+    box = hero.select_one('.framer-1mk0pm2-container')
+    folder = box.find(True, recursive=False)
+    folder['class'] = folder.get('class', []) + ['hero-icon', 'is-active']
+    box['class'] = box.get('class', []) + ['hero-icons']
+    for n, svg in enumerate(hero_icons.ICONS, 1):
+        box.append(BeautifulSoup(f'<span class="hero-icon" data-icon="{n}">{svg}</span>', 'html.parser'))
+    for old_text, new_text in [('Upload your digital products and start selling in 5 minutes.', SUBTITLE), ('Used by 15,000+ People', TRUST)]:
+        node = hero.find('p', string=lambda t, o=old_text: t and t.strip() == o)
+        assert node is not None, old_text
+        node.string = new_text
+    panel = hero.select_one('.framer-1r56raj')
+    panel.append(BeautifulSoup(f'<a class="bfs-badge" href="{g["APP"]}" rel="noopener">{DIAMOND}<span>Built for Shopify</span></a>', 'html.parser'))
