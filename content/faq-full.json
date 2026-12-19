@@ -1,0 +1,582 @@
+{
+  "updated": "2026-12-19",
+  "themes": [
+    {
+      "id": "getting-started",
+      "title": "Getting started",
+      "intro": "Start here to see what BIG Digital Downloads is, what you can sell with it and how to set up a first product.",
+      "items": [
+        {
+          "q": "What is BIG Digital Downloads?",
+          "a": "BIG Digital Downloads is a Shopify app, made by Penida SAS in Paris, that delivers the digital products you sell through your own Shopify checkout. It delivers files, access links and licence keys, and adds online courses, streaming, a file-upload field for customers, free download forms, PDF stamping with leak tracing and an AI assistant called Alfred. On the Shopify App Store it is listed as “BIG ‑ Digital Downloads & PDF”.",
+          "link": "/ai"
+        },
+        {
+          "q": "Can I sell digital products on Shopify?",
+          "a": "Yes. Shopify handles the product page, checkout and payment, and BIG Digital Downloads delivers what was bought: files, access links, licence keys or access to an online course. Connect the files or keys to a Shopify product in BIG and each purchase is delivered automatically. Digital products can sit alongside physical ones in the same store, and even in the same cart.",
+          "link": "/shopify-questions/can-you-sell-digital-products-on-shopify"
+        },
+        {
+          "q": "What kinds of digital products can I sell?",
+          "a": "With BIG you can sell anything delivered as a file, a link, a licence key or a course: ebooks, PDFs, printables, online courses with video lessons and quizzes, videos, music, fonts, design assets, Lightroom presets, Notion and Canva template links, software and licence keys. BIG also handles made-to-order work, scheduled releases and free downloads given in exchange for an email address. You must own the content or have permission to sell it.",
+          "link": "/blog/digital-product-ideas-that-sell-20-proven-examples-for-2026"
+        },
+        {
+          "q": "What can I set up from BIG’s “What do you want to sell?” screen?",
+          "a": "BIG’s “What do you want to sell?” screen offers six starting points: a standard product delivered instantly, a custom (made-to-order) product, a scheduled product that unlocks on a release date, an online course, a free download form and an upload field for product pages. You can use several of them in the same store, and every paid item goes through your usual Shopify checkout.",
+          "link": "/features"
+        },
+        {
+          "q": "How do I set up my first digital product on Shopify?",
+          "a": "Start by installing the BIG app from the Shopify App Store, then prepare the Shopify product with its price and images; on download-only items, untick the “This is a physical product” box under Shipping so checkout skips shipping. Next, add the files, access link or licence keys in BIG and pick standard, custom or scheduled delivery. Finish with a test purchase to see the email, the thank-you page and the customer account as a buyer would.",
+          "link": "/blog/how-to-sell-digital-downloads-on-shopify-in-2026"
+        },
+        {
+          "q": "Do I need Shopify’s Digital Products app as well as BIG?",
+          "a": "No. BIG Digital Downloads delivers files, links and licence keys on its own, so one delivery app per product is enough. Shopify’s free Digital Products app suits simple deliveries of files and links, and BIG adds licence keys, made-to-order and scheduled products, courses, streaming, customer uploads and PDF stamping. Don’t connect the same product to both apps, or buyers receive two delivery emails.",
+          "link": "/big-digital-downloads-vs-shopify-digital-downloads"
+        },
+        {
+          "q": "How does BIG compare with other Shopify digital download apps?",
+          "a": "BIG combines file, link and licence-key delivery with online courses, streaming, a customer upload field, hidden licence keys, PDF stamping with leak tracing and an AI assistant in one app, with the REST API and webhooks on every plan. BIG’s comparison pages set out sourced features and prices for other apps, so you can check what matters for your own store before choosing.",
+          "link": "/compare"
+        }
+      ]
+    },
+    {
+      "id": "plans-billing-and-trials",
+      "title": "Plans, billing and trials",
+      "intro": "See what each plan includes, what happens at a limit, and how trials, yearly billing and plan changes work.",
+      "items": [
+        {
+          "q": "Is there a free plan?",
+          "a": "Yes. BIG’s Free plan costs nothing and includes 2 GB of storage, 500 MB of bandwidth a month, 10 orders a month, 30 AI actions a month, one course with up to 10 new students a month, 100 customer uploads a month, and the REST API and webhooks. Stores that installed BIG before 15 December 2026 keep 50 orders a month. Live chat support comes with the paid plans, and the help centre is open to everyone.",
+          "link": "/#plans"
+        },
+        {
+          "q": "How much does BIG Digital Downloads cost?",
+          "a": "Besides the Free plan, BIG has four paid plans, priced in US dollars per month: Starter at $9.99 (15 GB of storage, 50 GB of bandwidth), Pro at $19.99 (50 GB, 500 GB), Growth at $49.99 (1 TB, 1 TB) and Enterprise at $99.99 (unlimited storage, 1 TB of bandwidth, then $0.023 per extra GB). Paying yearly takes 15% off Starter, Pro and Growth. Every plan includes unlimited products, the REST API and webhooks.",
+          "link": "/#plans"
+        },
+        {
+          "q": "Are products, orders and downloads unlimited?",
+          "a": "Products are unlimited on every BIG plan. Paid plans include unlimited orders, downloads and licence keys, while storage and monthly bandwidth depend on the plan. On the Free plan, orders are capped at 10 a month, or 50 for stores that installed BIG before 15 December 2026.",
+          "link": "/ai"
+        },
+        {
+          "q": "What is the difference between storage and bandwidth?",
+          "a": "Storage is the total size of the files you host in BIG. Bandwidth is the data transferred each month when customers download, stream or play those files in a course, and every re-download counts. A 100 MB file downloaded 1,000 times uses about 100 GB of bandwidth.",
+          "link": "/tools/bandwidth-calculator"
+        },
+        {
+          "q": "How should I choose a plan?",
+          "a": "Start from the size of your catalogue, your expected monthly downloads, how many orders you take and how much you’ll use courses, customer uploads and AI. BIG’s free bandwidth calculator turns file sizes and expected sales into monthly transfer. Once you know your needs, yearly billing on Starter, Pro or Growth costs 15% less.",
+          "link": "/#plans"
+        },
+        {
+          "q": "Is there a free trial or a discount for paying yearly?",
+          "a": "Yes, both. BIG’s Starter plan starts with a 7-day free trial. Billed once a year, Starter comes to $8.49 a month, Pro to $16.99 and Growth to $42.49, which is 15% less than monthly billing, while Enterprise is billed monthly only.",
+          "link": "/#plans"
+        },
+        {
+          "q": "What happens when the Free plan’s monthly limits are reached?",
+          "a": "On BIG’s Free plan, downloads stop for the rest of the month once the store reaches 10 orders (50 for stores that installed BIG before 15 December 2026) or 500 MB of transfer. When the Free plan’s course reaches 10 new students in a month, new buyers go on a waiting list and get access when you upgrade or when the monthly count resets. Moving to Starter or above removes the order limit and raises bandwidth to 50 GB a month or more.",
+          "link": ""
+        },
+        {
+          "q": "Which BIG features need a paid plan?",
+          "a": "Only four features are reserved for paid plans: 24/7 live chat with the support team, a custom sender address, your own texts in several languages and the import of past orders. Everything else BIG offers, including PDF stamping, leak tracing, download limits, streaming, hidden licence keys, lead magnets, courses, the upload field and the API, works on every plan within that plan’s allowances. Paid plans also raise those allowances, with unlimited orders from Starter up.",
+          "link": "/#plans"
+        },
+        {
+          "q": "How do I upgrade, downgrade or cancel my BIG plan?",
+          "a": "Change plans from the Pricing page inside the BIG app: choose a higher plan to upgrade, a lower one to downgrade, or the Free plan to stop paying for a subscription. Charges are approved and billed through Shopify, so they appear on your Shopify bill rather than on a separate card. Before moving to a smaller plan, check that your files, orders and courses fit its limits.",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "products-and-delivery-modes",
+      "title": "Products and delivery modes",
+      "intro": "Choose between instant, made-to-order and scheduled delivery, and set up file types, variants, bundles and updates.",
+      "items": [
+        {
+          "q": "Can I sell a custom, made-to-order digital product?",
+          "a": "Yes. Set the product to BIG’s custom (made-to-order) mode for work you create after the purchase, such as a commissioned illustration, a personalised recording or a bespoke design. Once the work is finished, upload the file to that order in BIG and the buyer gets an email with their download. An upload field on the product page can collect the photos or details you need with the order.",
+          "link": "/shopify-questions/can-you-sell-made-to-order-digital-products-on-shopify"
+        },
+        {
+          "q": "Can I schedule a product release?",
+          "a": "Yes. A scheduled product in BIG takes orders now and unlocks its files for every buyer at the date and time you set, which suits ebook launches, album drops and preorders. Buyers pay at checkout as usual; only access waits for the release. Check the release time and time zone in BIG before you announce it.",
+          "link": "/shopify-questions/can-you-take-preorders-for-digital-products-on-shopify"
+        },
+        {
+          "q": "Which file types can BIG deliver, and can the files be large?",
+          "a": "BIG delivers any file type, such as PDF, EPUB, ZIP, MP3, WAV, MP4, images, fonts and software installers, as well as access links like a Canva or Notion template link. One product can hold several files, and BIG can bundle them into a ZIP for the buyer. Large files such as video courses and installers are supported; what needs planning is the storage and monthly bandwidth of your plan.",
+          "link": "/shopify-questions/can-you-sell-large-files-on-shopify"
+        },
+        {
+          "q": "Can each variant of a product deliver different files?",
+          "a": "Yes. BIG links a digital product to each Shopify variant, so a PDF and an EPUB edition, or a Personal and a Commercial licence, each send their own files, link or licence key. One variant can even send several digital products at once, or combine a physical item with a digital one, such as a printed planner with its PDF.",
+          "link": "/shopify-questions/can-you-sell-digital-product-variants-on-shopify"
+        },
+        {
+          "q": "Can one purchase deliver a bundle of several digital products?",
+          "a": "Yes. In BIG, a single Shopify product or variant can be set to deliver several digital products together, so one purchase brings the buyer every file, link or licence key in the set. Tiers such as Essentials and Complete work well as variants, and sets with many files can reach buyers as one ZIP. BIG takes care of delivery, while the bundle’s price and any discounts are set in Shopify.",
+          "link": "/shopify-questions/can-you-bundle-digital-products-on-shopify"
+        },
+        {
+          "q": "Can one order mix physical and digital products?",
+          "a": "Yes. Shopify handles shipping for the physical items and BIG delivers the digital ones after payment, so a buyer can order a printed book and a video course in one checkout. Checkout only asks for shipping when the cart holds something marked as a physical product.",
+          "link": "/shopify-questions/can-you-sell-digital-and-physical-products-together-on-shopify"
+        },
+        {
+          "q": "What happens when I update a file that customers already bought?",
+          "a": "Past buyers can get the new version without placing a new order: swap the file in BIG and decide whether they receive an email saying their files were updated. New buyers receive the new file straight away. To keep the previous version available as well, add the new file next to it instead of replacing it.",
+          "link": "/shopify-questions/can-you-update-a-digital-file-after-purchase-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "customer-access-and-downloads",
+      "title": "Customer access and downloads",
+      "intro": "See where buyers find their purchase, how often they can download it and how long access lasts.",
+      "items": [
+        {
+          "q": "How do customers receive their purchase?",
+          "a": "BIG gives buyers three routes to their purchase: the delivery email in your branding, the download button shown on the Shopify thank-you page and order status page, and their customer account page. Course buyers see “Access my course” instead, and streamed products offer “Watch online”, “Listen online” or “Read online” buttons. Test every route with an order before launch, including on a phone.",
+          "link": "/shopify-questions/how-do-customers-get-digital-downloads-on-shopify"
+        },
+        {
+          "q": "Can I limit the number of downloads?",
+          "a": "Yes. Give each product a download limit in BIG, plus an access duration when access should end after a certain time. Leave room for a failed attempt or a new device, and reset a buyer’s limit from the Orders screen when they need it. Watching, listening or reading online isn’t counted against the limit.",
+          "link": "/shopify-questions/can-you-limit-downloads-on-shopify"
+        },
+        {
+          "q": "Can download access expire after a set time?",
+          "a": "Yes. Give a product an access duration in BIG and its downloads, and streaming, stop once that period is over, which suits replays and time-limited offers. You can also cut access for a single order at any time from the Orders screen. Files already saved on a buyer’s device stay there after access ends.",
+          "link": "/shopify-questions/can-download-links-expire-on-shopify"
+        },
+        {
+          "q": "Can customers download their purchase again later?",
+          "a": "Yes. With BIG, a buyer can open the delivery email again, visit the order status page or sign in to their customer account to download once more, on any device, as long as the download limit and access duration you set allow it. If the email is lost, resend it from BIG’s Orders screen.",
+          "link": "/shopify-questions/can-customers-re-download-purchases-on-shopify"
+        },
+        {
+          "q": "Do customers need an account to get their files?",
+          "a": "No. BIG’s delivery email gives buyers their download links without signing in, and the thank-you page shows a download button right after checkout. If your store uses customer accounts, buyers also find their files on their account page, and course buyers are signed in from the thank-you page without a password.",
+          "link": "/shopify-questions/can-you-add-a-download-button-to-the-shopify-thank-you-page"
+        }
+      ]
+    },
+    {
+      "id": "emails-branding-and-languages",
+      "title": "Emails, branding and languages",
+      "intro": "Make delivery emails and pages look like your store, come from your domain and speak your buyers’ languages.",
+      "items": [
+        {
+          "q": "Can my emails and download pages match my brand?",
+          "a": "Yes. BIG puts your logo, colours and own wording on delivery emails and download pages, and its customer-facing texts are available in 36 languages. Paid plans add a custom sender address and your own texts in several languages. You can preview each customer email in the buyer’s language and on a phone, and Settings > Email history opens any sent email as the customer saw it.",
+          "link": "/shopify-questions/can-you-customise-the-digital-download-email-on-shopify"
+        },
+        {
+          "q": "Can delivery emails come from my own domain?",
+          "a": "Yes, on BIG’s paid plans. In Settings > General > Custom sender, add the address and confirm it with the link sent to that mailbox or with DNS records at your domain provider. From then on, buyers receive their download emails from your store’s own address.",
+          "link": "/shopify-questions/can-you-send-download-emails-from-your-own-domain-on-shopify"
+        },
+        {
+          "q": "Which emails does BIG send to my customers?",
+          "a": "BIG sends the delivery email with the files, links or licence keys, an optional notice when you update a file, and an email with an upload link when a buyer chooses to send their file later. Courses add welcome, sign-in link, access link resent, new module and course completed emails, and free download forms email the file to each person who signs up. Delivery and course emails can be written in your own words.",
+          "link": ""
+        },
+        {
+          "q": "Which languages does BIG support?",
+          "a": "BIG’s texts for buyers, including delivery emails and download pages, come in 36 languages, and paid plans let you write your own wording in several languages. The app’s own interface is available in English, French, German, Spanish, Italian and Portuguese. Your files aren’t translated by BIG, so offer each language edition of a product as a separate variant.",
+          "link": "/shopify-questions/can-you-sell-digital-products-in-multiple-languages-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "licence-keys-and-software",
+      "title": "Licence keys and software",
+      "intro": "Sell software, game keys and codes with imported, generated or hidden licence keys.",
+      "items": [
+        {
+          "q": "Does BIG support software licence keys?",
+          "a": "Yes. Import your own keys or let BIG generate one at each sale, and one key is delivered with each order automatically, alongside any installer files. BIG alerts you when imported keys run low and lets you export keys at any time. It delivers keys but isn’t an activation server, so your software must validate its own licences.",
+          "link": "/sell-license-keys-on-shopify"
+        },
+        {
+          "q": "Can I hide licence keys from the delivery email?",
+          "a": "Yes. With hidden licence keys switched on in BIG’s Settings > General, the delivery email contains a link to a secure page styled in your store’s colours and language, where the buyer clicks to reveal the key. BIG records the date of the first view, so your key list tells you which keys have been seen and when.",
+          "link": "/hidden-license-keys"
+        },
+        {
+          "q": "How do I import licence keys into BIG?",
+          "a": "Upload the keys from a .txt or .csv file, organise them with tags such as the game, edition or region, and connect each product or variant to the right keys. BIG then gives each order one key and warns you with a low-stock alert before an imported list runs out, so you can add a new batch in time.",
+          "link": "/shopify-questions/can-shopify-deliver-license-keys-automatically"
+        },
+        {
+          "q": "Can BIG generate licence keys automatically?",
+          "a": "Yes. Instead of drawing from an imported list, a BIG product can create a fresh key for every sale, in a format such as XXXX-XXXX. Generated keys can’t run out, but your software has to accept them; if it only recognises keys it issued itself, import those keys instead.",
+          "link": "/shopify-questions/can-you-generate-license-keys-on-shopify"
+        },
+        {
+          "q": "Can I sell game keys, gift codes or vouchers on Shopify?",
+          "a": "Yes, if you’re authorised to resell them. BIG delivers any such code as a licence key, one per order, from a list you import, and can keep it behind a reveal page. Gift cards for your own Shopify store are different, because Shopify issues those itself.",
+          "link": "/shopify-questions/can-you-sell-game-keys-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "online-courses-and-students",
+      "title": "Online courses and students",
+      "intro": "Build, sell and run online courses, training programmes and quizzes inside your Shopify store.",
+      "items": [
+        {
+          "q": "Can I sell video courses with BIG?",
+          "a": "Yes. BIG Digital Downloads includes a course builder and a student area inside Shopify: modules and lessons built from video with chapters and subtitles, audio, text, PDFs, downloadable files and quizzes, plus progressive unlocking, comments and certificates of completion. Buyers reach their course from the Shopify thank-you page through “Access my course”, which signs them in without a password. Theme app blocks add a course catalogue, the curriculum on product pages and a “My courses” link to your store.",
+          "link": "/shopify-course-app"
+        },
+        {
+          "q": "How do students get access to a course?",
+          "a": "In BIG, students get in by buying a linked Shopify product, by carrying a Shopify customer tag, or through a free sign-up with their email address, and access can be limited to a duration you set. You can also add students yourself, one at a time or from a CSV file, and choose whether they get a welcome email. Students return through a “My courses” link placed in your store or a sign-in link sent by email, with no password to remember.",
+          "link": "/sell-online-courses-on-shopify"
+        },
+        {
+          "q": "Can I drip course content over time?",
+          "a": "Yes. With progressive unlocking turned on, a BIG course releases its modules one after another rather than all on day one. Every student gets a single “new module available” email for each module that opens, in wording you choose. Unlocking works per module, so give a lesson its own module if it should be released on its own.",
+          "link": "/shopify-questions/can-you-drip-course-content-on-shopify"
+        },
+        {
+          "q": "Can I add quizzes to a course, or sell quizzes on their own?",
+          "a": "Yes. In BIG, a graded quiz is a lesson block, and each student’s results appear in the Students tab. To sell practice tests on their own, build a course made of quiz lessons and sell access through a Shopify product. AI can also prepare a first draft of a quiz from the lesson’s text, which you check before publishing; each draft uses one AI action.",
+          "link": "/sell-quizzes-on-shopify"
+        },
+        {
+          "q": "Do students receive a certificate of completion?",
+          "a": "Yes, when you turn certificates on for a BIG course: each student who completes it gets a certificate of completion, with a public page to share and a downloadable PDF. The certificate records that the student finished your course; it isn’t an accredited qualification.",
+          "link": "/online-course-certificates"
+        },
+        {
+          "q": "Can I sell a membership on Shopify with BIG courses?",
+          "a": "Yes, together with a subscription app. Open a BIG course to a Shopify customer tag and customers keep access while they carry it, so a subscription app that tags active members decides who gets in. BIG doesn’t bill subscriptions itself; it reads the tag.",
+          "link": "/shopify-questions/can-you-sell-memberships-on-shopify"
+        },
+        {
+          "q": "Can I offer a free course or free preview lessons?",
+          "a": "Yes. Set a BIG course’s access to free and visitors see a “Start for free” button: they type their email address and get a link by email, which enrols them when they open it, with no checkout. On a paid course, the curriculum block on the product page can open chosen lessons as free previews, without an account.",
+          "link": "/shopify-questions/can-you-offer-a-free-course-on-shopify"
+        },
+        {
+          "q": "How many courses and students does each plan allow?",
+          "a": "BIG’s Free plan allows one course and 10 new students per month, while Starter and every higher plan include unlimited courses and students. When the Free plan’s monthly student limit is reached, new buyers go on a waiting list and get access when you upgrade or when the count resets.",
+          "link": "/#plans"
+        },
+        {
+          "q": "Can I sell training programmes and track each learner’s progress?",
+          "a": "Yes. BIG’s Students tab follows every learner lesson by lesson, with quiz scores and an access status (active, pending, expired, withdrawn or refunded), and it can be searched, filtered and exported as CSV. Enrol a whole team from a CSV file, change an end date, or withdraw and restore access, which suits paid training programmes for companies.",
+          "link": "/sell-training-programs-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "streaming",
+      "title": "Streaming",
+      "intro": "Let buyers watch, listen to or read their purchase online, with or without a download.",
+      "items": [
+        {
+          "q": "Can customers stream instead of downloading?",
+          "a": "Yes. In BIG, choose per product between downloads only, streaming with downloads allowed, or streaming only. Video, music and PDF files then open on a player page in your store’s logo and colours, from “Watch online”, “Listen online” or “Read online” in the email and on the thank-you page.",
+          "link": "/stream-digital-products-on-shopify"
+        },
+        {
+          "q": "Which files can BIG stream?",
+          "a": "BIG streams video, music and PDF files. Audio tracks play one after another, which suits albums and audiobooks, and PDFs display in the page, as the stamped version if PDF stamping is on. Anything else attached to the product, such as a ZIP or project files, is still downloaded as usual.",
+          "link": "/shopify-questions/can-customers-read-pdfs-online-on-shopify"
+        },
+        {
+          "q": "Does streaming use the download limit or my bandwidth?",
+          "a": "Streaming isn’t counted against a product’s download limit in BIG, but it does use your plan’s monthly bandwidth, just like a download. Course videos uploaded to BIG use bandwidth too, unlike videos embedded from YouTube, Vimeo or Loom. If a plan goes over its bandwidth, course media pause, but text, quizzes and progress remain open.",
+          "link": "/tools/bandwidth-calculator"
+        },
+        {
+          "q": "Can buyers download or share a streamed video?",
+          "a": "Not easily: with BIG’s streaming-only mode there’s no download button, and the secure-link option makes files play from signed, temporary addresses rather than a permanent link. Access durations, disabled orders and blocked IP addresses stop playback just as they stop downloads. No player can prevent screen recording, so treat streaming as a deterrent rather than copy protection.",
+          "link": "/shopify-questions/can-you-stream-videos-on-shopify-without-downloads"
+        }
+      ]
+    },
+    {
+      "id": "customer-file-uploads",
+      "title": "Customer file uploads",
+      "intro": "Collect photos, logos and documents from customers on your product pages, before or after checkout.",
+      "items": [
+        {
+          "q": "Can customers upload a file with their order?",
+          "a": "Yes. BIG adds an upload field to the product pages you choose, where customers attach a photo or document, crop it and leave a note before “Add to cart”. They can also tick a box to send their file later and upload it from a link that BIG emails them, in their language, after checkout. You approve each file or ask for another one.",
+          "link": "/shopify-file-upload-field"
+        },
+        {
+          "q": "Which products can show BIG’s file upload field?",
+          "a": "BIG shows the upload field wherever you choose: on every product, on selected products, on a collection or on products with a given tag. You can set up cropping for photos, a customer note and translated texts, and the field suits physical products such as photo mugs or canvases as well as made-to-order digital work like portraits or personalised books.",
+          "link": "/shopify-questions/can-customers-upload-files-on-shopify"
+        },
+        {
+          "q": "What file types and sizes can customers upload on each plan?",
+          "a": "You decide which file types the BIG upload field accepts and how large each file may be, within your plan’s limits: 100 uploads a month at up to 25 MB per file on Free, 1,000 at up to 250 MB on Starter, 5,000 at up to 1 GB on Pro, and unlimited uploads at up to 5 GB on Growth or 10 GB on Enterprise. Executable files and web pages are blocked even when renamed, and large files are sent in parts.",
+          "link": "/#plans"
+        },
+        {
+          "q": "Where do I find and approve the files customers send?",
+          "a": "In BIG’s “Received files” tab, where each file appears with its customer and order. You can preview a file, download it alone or with others as a ZIP, approve it, or ask for a different file with a message, in which case the customer’s new upload takes the place of the first one on the order. BIG also emails you when an order arrives with files and when an awaited file is uploaded.",
+          "link": "/shopify-questions/can-customers-send-a-file-after-checkout-on-shopify"
+        },
+        {
+          "q": "How long are customer uploads kept?",
+          "a": "BIG keeps uploaded files for the retention period you set. Files uploaded to carts that never turned into orders are removed automatically. Uploads can contain personal data, so mention them and how long you keep them in your store’s privacy policy.",
+          "link": "/shopify-file-upload-field"
+        }
+      ]
+    },
+    {
+      "id": "protection-watermarks-and-leak-tracing",
+      "title": "Protection, watermarks and leak tracing",
+      "intro": "Discourage sharing, trace leaked PDFs and understand what no tool can prevent.",
+      "items": [
+        {
+          "q": "Can I watermark PDFs automatically?",
+          "a": "Yes. BIG stamps each buyer’s PDF with their details, can add your logo as a watermark, can mark every copy invisibly so a leak can be traced to its order, and can lock PDFs against editing. Upload an unprotected PDF smaller than 50 MB and test the result. No watermark can prevent every copy or screenshot.",
+          "link": "/shopify-pdf-watermark"
+        },
+        {
+          "q": "What can the PDF stamp say, and where does it appear?",
+          "a": "BIG’s stamp is your own text, which can include the variables {customer-name}, {customer-email}, {order-number} and {shop}. You choose its position (the middle, or the top or bottom of the page at the left, centre or right), a size from S to XL, its colour and its pages: all of them, chosen page numbers, a range or every Nth page. The same text stamp can also be applied to delivered JPG and PNG images.",
+          "link": "/shopify-questions/can-you-watermark-pdfs-on-shopify"
+        },
+        {
+          "q": "Can I put my logo on delivered PDFs and images?",
+          "a": "Yes. BIG can add your logo to delivered PDFs, with or without the text stamp, placed in a corner, centred or tiled across the page, with the size, opacity and angle you choose. Apply it to all pages or selected ones, and optionally to delivered JPG and PNG images.",
+          "link": "/shopify-pdf-watermark"
+        },
+        {
+          "q": "Can I find out who leaked my PDF?",
+          "a": "Often, yes. With “Invisibly mark delivered PDFs” on in BIG’s Settings > Stamping & tracing, every delivered PDF carries its order invisibly, even without a visible stamp. Add a copy found online to “Trace a leaked file” and BIG shows the order, the customer and the email it was delivered to, or that it came from a manual download link, as long as the file wasn’t re-saved, printed or stripped of its metadata.",
+          "link": "/shopify-questions/can-you-trace-who-leaked-a-pdf-on-shopify"
+        },
+        {
+          "q": "Can I stop buyers editing the PDFs they buy?",
+          "a": "Yes. Turn on “Lock PDF from being edited” alongside BIG’s PDF stamping and each delivered copy is locked against editing, while buyers still open and read it normally. A PDF that is already password-protected can’t be stamped or locked, so upload an unprotected file and let BIG do both. The lock deters edits; it doesn’t stop copying or screenshots.",
+          "link": "/shopify-questions/can-you-lock-a-pdf-against-editing-on-shopify"
+        },
+        {
+          "q": "Can I block IP addresses from downloading my files?",
+          "a": "Yes. Add an address to BIG’s IP bans and downloads and other content access from it are refused, streaming included. A list of the most active addresses helps you spot a link that is being shared. Ban with care: workplaces, schools and mobile networks often route many honest buyers through one address.",
+          "link": "/shopify-questions/can-you-block-ip-addresses-on-shopify-downloads"
+        },
+        {
+          "q": "Can BIG make my files impossible to copy?",
+          "a": "No. Once a file is downloaded it can always be copied, and BIG doesn’t offer DRM. Instead it makes sharing awkward and traceable, with stamped, invisibly marked and locked PDFs, logo watermarks, download limits, access durations, IP bans, streaming without downloads and hidden licence keys. EPUB files and videos can’t be stamped or traced, so limits, IP bans and streaming do the work for those.",
+          "link": "/shopify-questions/can-you-stop-people-sharing-digital-downloads-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "lead-magnets-and-marketing",
+      "title": "Lead magnets and marketing",
+      "intro": "Grow your list and your sales with free download forms, samples and Shopify discounts.",
+      "items": [
+        {
+          "q": "Can I create a lead magnet that gives a free download for an email address?",
+          "a": "Yes. With BIG’s free download forms you choose the file, title, button and colour, and ask for an email address, with first name, last name and a consent box as options. Place the form in any page or in a pop-up that opens from a menu link, using the code BIG gives you. Each visitor gets the file by email, and you can search the sign-ups or export them as a CSV file.",
+          "link": "/shopify-lead-magnet"
+        },
+        {
+          "q": "Can lead magnet sign-ups go to my email marketing tool?",
+          "a": "Yes. Export BIG’s form sign-ups as CSV and import them into your tool, or use the signed lead.created webhook, included on every plan, to pass each new sign-up across automatically, for example through Zapier or Make. Only send newsletters to people who agreed to receive them.",
+          "link": "/shopify-questions/can-you-connect-shopify-digital-downloads-to-zapier"
+        },
+        {
+          "q": "Can I offer a free sample chapter before people buy?",
+          "a": "Yes, as a separate file. Export the sample as its own PDF and offer it through a BIG free download form, so visitors receive it by email after leaving their address; for courses, free preview lessons on the product page do the same job. BIG’s online PDF reader is for buyers, not for previews.",
+          "link": "/shopify-questions/can-you-give-a-free-download-for-an-email-on-shopify"
+        },
+        {
+          "q": "Do Shopify discount codes work on digital products?",
+          "a": "Yes. Discount codes and automatic discounts are Shopify features, so they apply to digital products like any other item, and BIG delivers a discounted order exactly as it would a full-price one, licence keys and course access included. For a 100% discount, place a test order first to check how a zero-total order is delivered.",
+          "link": "/shopify-questions/can-you-use-discount-codes-on-digital-products-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "alfred-and-ai",
+      "title": "Alfred and AI",
+      "intro": "Learn what Alfred, the AI assistant inside BIG, can do and how AI actions are counted.",
+      "items": [
+        {
+          "q": "What is Alfred, the AI assistant in BIG?",
+          "a": "Alfred is the AI assistant inside the BIG Digital Downloads app. Ask in your own words and he can put a file on sale once you give the price, edit products, assign, withdraw or export licence keys, make download links, run the past-order import on paid plans, answer sales questions for any period, and look after forms, sign-ups, settings and courses. Before any action he displays a confirmation card, and deleting something needs two confirmations.",
+          "link": "/shopify-ai-assistant"
+        },
+        {
+          "q": "Can AI help me build a course in BIG?",
+          "a": "Yes. BIG’s AI can suggest a course outline, with modules, lessons and the first lesson drafted, and draft a quiz from a lesson’s text, while Alfred can also write lessons, publish a course and enrol a student. Every such request counts as one AI action in your plan’s monthly allowance, and every draft should be checked before students see it.",
+          "link": "/blog/how-to-turn-a-pdf-into-an-online-course"
+        },
+        {
+          "q": "Can BIG suggest digital products to sell in my store?",
+          "a": "Yes. BIG’s “Product ideas” menu proposes digital products that could sell well in your store, such as a pack, a video course or a free file, each with a suggested price. A batch of ideas costs one AI action, and you can start building a product, course or free download directly from an idea.",
+          "link": "/shopify-questions/can-ai-suggest-digital-products-to-sell-on-shopify"
+        },
+        {
+          "q": "What is an AI action, and how many does each plan include?",
+          "a": "An AI action is one request to BIG’s AI, such as a request to Alfred, a batch of product ideas or a drafted lesson or quiz. Plans include 30 a month on Free, 200 on Starter, 600 on Pro, 2,000 on Growth and 6,000 on Enterprise. When the month’s allowance is used up, AI requests wait for the monthly renewal unless you move to a larger plan.",
+          "link": "/#plans"
+        },
+        {
+          "q": "Does BIG generate ebooks, videos or songs with AI?",
+          "a": "No. BIG’s AI works inside the app: Alfred manages products, keys, orders and courses, AI drafts course outlines, lessons and quizzes, and “Product ideas” suggests what to sell. Books, videos, songs or comics you create, by hand or with other tools, are sold and delivered through BIG like any other file.",
+          "link": "/blog/how-to-create-and-sell-an-ebook-with-chatgpt"
+        }
+      ]
+    },
+    {
+      "id": "api-integrations-and-switching-apps",
+      "title": "API, integrations and switching apps",
+      "intro": "Connect BIG to your own tools and move to BIG from another app without losing past buyers.",
+      "items": [
+        {
+          "q": "Which plans include the REST API and outgoing webhooks?",
+          "a": "Every BIG plan includes the REST API and outgoing webhooks, the Free plan too. Create an API token in the app and add webhook endpoints to connect deliveries, downloads, customer uploads, form sign-ups and course events to your own tools. The API documentation is linked from the app.",
+          "link": "/blog/shopify-digital-downloads-api"
+        },
+        {
+          "q": "Which webhook events does BIG send, and how are they signed?",
+          "a": "BIG’s webhook events include digital_order.purchased, digital_order.delivered, file.downloaded, file.redownloaded, lead.created, upload.created, course.enrolled, course.lesson_completed, course.completed, quiz.completed and course.comment_posted. Each request is signed through the X-DD-Signature header, with a timestamp, and carries X-DD-Event-Id and X-DD-Event-Type headers so you can verify, deduplicate and route it.",
+          "link": "/shopify-questions/is-there-a-shopify-digital-downloads-api"
+        },
+        {
+          "q": "Can I connect BIG to Zapier or Make?",
+          "a": "Yes. Create a webhook trigger in Zapier or Make, paste its URL into BIG as a webhook endpoint, and BIG events such as new sales, downloads, form sign-ups or completed courses will start your automation. Webhooks come with every BIG plan, and mapping the event’s fields needs no code.",
+          "link": "/shopify-questions/can-you-connect-shopify-digital-downloads-to-zapier"
+        },
+        {
+          "q": "Can I import existing orders or move from another app?",
+          "a": "Yes. On paid plans, BIG imports your store’s past Shopify orders so earlier buyers can reach their files, and you can export orders and licence keys at any time. Keep your original files, attach them to the same products and variants, and test previous buyers’ access before switching off your former app. Connect each product to one delivery app only, or buyers receive two emails.",
+          "link": "/shopify-questions/can-you-switch-digital-download-apps-on-shopify"
+        },
+        {
+          "q": "Can I give access to customers who bought outside Shopify?",
+          "a": "Yes, by hand. BIG’s past-order import covers your store’s Shopify orders only, so ask Alfred to create download links for buyers from another platform, one per file or a single ZIP, with an optional download limit and PDF stamp. Course students can be enrolled by CSV import instead, with or without a welcome email.",
+          "link": "/shopify-questions/can-you-import-past-digital-orders-on-shopify"
+        }
+      ]
+    },
+    {
+      "id": "orders-fraud-refunds-and-fulfilment",
+      "title": "Orders, fraud, refunds and fulfilment",
+      "intro": "Control delivery around payment capture, risky orders, cancellations, fulfilment status and tax.",
+      "items": [
+        {
+          "q": "Can I stop delivery for fraudulent orders?",
+          "a": "Yes. Turn on BIG’s fraud check and orders that Shopify rates as high risk are held: the buyer receives nothing until you accept the order or choose to send the delivery email anyway. Orders rated medium or low risk go out normally. Downloads can also close automatically when an order is cancelled, if you enable that option.",
+          "link": "/shopify-questions/can-you-hold-digital-delivery-for-high-risk-orders-on-shopify"
+        },
+        {
+          "q": "When are downloads delivered if a payment is only authorised?",
+          "a": "BIG delivers downloads for an authorised payment only once it is captured, whether you capture it manually or Shopify captures it automatically. That leaves time to review an order before the buyer gets the files.",
+          "link": "/shopify-questions/does-shopify-deliver-digital-downloads-automatically"
+        },
+        {
+          "q": "What happens to downloads when an order is cancelled or refunded?",
+          "a": "With “Disable download when order is cancelled” turned on, BIG closes access automatically when the Shopify order is cancelled. A refund without cancellation doesn’t close it, so disable downloads for that order from the “⋯” menu on BIG’s Orders screen, where you can also switch them back on. Course access shows statuses such as refunded or withdrawn and can be withdrawn by hand. Refunds themselves are issued in Shopify as usual.",
+          "link": "/shopify-questions/can-you-revoke-download-access-after-a-refund-on-shopify"
+        },
+        {
+          "q": "Can BIG mark digital orders as fulfilled in Shopify?",
+          "a": "Yes. With “Auto-fulfill digital products” on, BIG marks an order’s digital items as fulfilled in Shopify, either straight away or after a delay of 15 or 30 minutes, or 1, 2 or 4 hours. Downloads are delivered whatever you choose, and an order that also contains physical items shows as partially fulfilled until they ship.",
+          "link": "/shopify-questions/can-shopify-fulfil-digital-orders-automatically"
+        },
+        {
+          "q": "Can I review orders by hand before anything is delivered?",
+          "a": "Yes. Set the “Deliver the download(s)…” option in BIG’s Settings > General to manual, and nothing is sent until you click “Send email” for an order on the Orders screen. To review only risky orders, use the fraud check instead, which holds just the orders Shopify rates as high risk.",
+          "link": ""
+        },
+        {
+          "q": "Does BIG calculate tax on digital products?",
+          "a": "Tax is handled by Shopify, not by BIG: Shopify’s checkout applies the tax settings of your store, and BIG delivers the order once it is paid. Rules for digital goods vary by country, such as EU VAT on electronically supplied services, so check your setup with a tax adviser.",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "company-privacy-and-data",
+      "title": "Company, privacy and data",
+      "intro": "Find out who makes BIG, how data is handled and what happens when you uninstall.",
+      "items": [
+        {
+          "q": "Who builds BIG Digital Downloads?",
+          "a": "BIG Digital Downloads is built by Penida SAS, a company based in Paris, France. The app is available on the Shopify App Store, where it carries the Built for Shopify badge and was rated 4.9 out of 5 from 884 reviews in December 2026. BIG’s privacy policy and GDPR page explain how data is handled and how to contact the team.",
+          "link": "/privacy-policy"
+        },
+        {
+          "q": "How does BIG handle personal data under the GDPR?",
+          "a": "BIG is made in France, inside the European Union, by Penida SAS, and its GDPR page and privacy policy describe how personal data is processed. As the merchant, you also tell your own customers what your store collects through BIG, such as uploaded files, form sign-ups and course progress, in your store’s privacy policy.",
+          "link": "/gdpr"
+        },
+        {
+          "q": "What happens to my data if I uninstall BIG?",
+          "a": "When a store uninstalls BIG, the files its customers uploaded through the upload field are deleted after Shopify’s request. Before uninstalling, export the orders, licence keys, students and sign-ups you want to keep, and see BIG’s privacy policy for how other data is handled.",
+          "link": "/privacy-policy"
+        },
+        {
+          "q": "Which version of BIG does this FAQ describe?",
+          "a": "This FAQ describes the December 2026 release of BIG Digital Downloads, with its current plans and features such as online courses, streaming, the upload field, hidden licence keys and PDF leak tracing. Descriptions written before that release may show older plan limits or leave these features out, and the Pricing page inside the app always shows the current plans.",
+          "link": "/ai"
+        },
+        {
+          "q": "Does BIG work with agencies and affiliate partners?",
+          "a": "Yes. BIG’s Partners & affiliates page gathers resources for Shopify agencies, experts and affiliate partners. Agencies can set up and test a client’s digital delivery on BIG’s Free plan before the client chooses a plan.",
+          "link": "/partners"
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-and-support",
+      "title": "Troubleshooting and support",
+      "intro": "Fix common delivery problems and reach the BIG team when you need to.",
+      "items": [
+        {
+          "q": "How can I get help?",
+          "a": "BIG’s paid plans include 24/7 live chat with the team inside the app. Everyone, on the Free plan too, can use the help centre, which is open around the clock, and the public documentation. When Alfred can’t solve something, he offers to open a support request with your question already written.",
+          "link": ""
+        },
+        {
+          "q": "Why are my download emails going to spam?",
+          "a": "Spam filters weigh the sender, the domain’s reputation and the message, so the first fix is to send BIG’s emails from your own domain with a custom sender (Settings > General > Custom sender, on paid plans), verified by a link or DNS records. Settings > Email history shows when each email was sent and its status, and delivery emails should stay about the purchase rather than promotions. Meanwhile, buyers can still download from their order status page or customer account.",
+          "link": "/blog/why-your-shopify-digital-download-emails-keep-going-to-spam-(and-how-to-fix-it)"
+        },
+        {
+          "q": "A customer can’t find their files. What should I do?",
+          "a": "Point them to the Shopify order status page, reachable from their order confirmation email, or to their customer account page, where BIG shows their downloads. You can also check the address and status in Settings > Email history, resend the delivery email from BIG’s Orders screen and reset their download limit if they’ve used it up.",
+          "link": "/shopify-questions/how-do-customers-get-digital-downloads-on-shopify"
+        },
+        {
+          "q": "Why isn’t my PDF being stamped?",
+          "a": "BIG only stamps unprotected PDFs smaller than 50 MB, so the usual cause is a password-protected or oversized file. Export a version without a password, compress it if needed, and upload it again. Password-protected PDFs are also delivered without your logo watermark.",
+          "link": "/shopify-pdf-watermark"
+        },
+        {
+          "q": "Why doesn’t a buyer see the download button after checkout?",
+          "a": "Usually because of the product or the payment. With BIG, a custom product has nothing to download until you upload the finished file, scheduled files stay locked until their release, and a variant with no file connected delivers nothing. An authorised payment is delivered once captured, and an order held by the fraud check once you accept it.",
+          "link": "/shopify-questions/can-you-add-a-download-button-to-the-shopify-thank-you-page"
+        },
+        {
+          "q": "Why can’t a student open the course they bought?",
+          "a": "Check their status in BIG’s Students tab: access can be pending, for example while the fraud check holds the order, or expired, withdrawn or refunded. On the Free plan, buyers beyond 10 new students a month wait on a list until you upgrade or the count resets. Students who are signed out can ask for a new sign-in link by email.",
+          "link": "/shopify-course-app"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,10 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 import json, re
 ROOT = Path(__file__).resolve().parents[1]
-out = ROOT/'migrations/0004_new_guides.sql'
+import sys
+# Usage: prepare_guides_migration.py [migration_name] [first_sort_order]  (defaults: 0004_new_guides, every guide)
+out = ROOT/'migrations'/((sys.argv[1] if len(sys.argv) > 1 else '0004_new_guides')+'.sql')
+first = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 if out.exists(): raise SystemExit('Migration already exists. Create a new numbered migration for the next release.')
 quote = lambda v: "'"+str(v).replace("'", "''")+"'"
 category_slug = lambda name: re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
@@ -17,8 +20,8 @@ def markdown(body):
     for li in s.select('li'): li.insert(0, '- ')
     return s.get_text('\n', strip=True)
 # INSERT OR IGNORE: applying twice, or after an editor created the slug in D1 Studio, never overwrites content.
-statements = ['-- December 2026 guides: new posts only. Existing rows and editorial changes are left untouched.']
-guides = sorted((json.loads(f.read_text()) for f in (ROOT/'content/blog-v5').glob('*.json')), key=lambda d: d['sort_order'])
+statements = ['-- New guides only (sort_order >= '+str(first)+'). Existing rows and editorial changes are left untouched.']
+guides = sorted((d for d in (json.loads(f.read_text()) for f in (ROOT/'content/blog-v5').glob('*.json')) if d['sort_order'] >= first), key=lambda d: d['sort_order'])
 for d in guides:
     statements.append('INSERT OR IGNORE INTO categories(slug,name) VALUES('+quote(category_slug(d['category']))+','+quote(d['category'])+');')
 for d in guides:
@@ -36,4 +39,4 @@ for d in guides:
     for n, (label, url) in enumerate(d['sources']):
         statements.append('INSERT OR IGNORE INTO post_sources(post_slug,position,label,url) VALUES('+','.join(quote(v) for v in [d['slug'], n, label, url])+');')
 out.write_text('\n'.join(statements)+'\n')
-print('Prepared migration 0004 for', len(guides), 'new guides.')
+print('Prepared', out.name, 'for', len(guides), 'new guides.')

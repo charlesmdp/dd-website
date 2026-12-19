@@ -34,11 +34,12 @@ for p,s in cache.items():
   target=p if not parts.path else dist/unquote(parts.path).lstrip('/')
   if target.is_dir():target=target/'index.html'
   if target in cache and not cache[target].find(id=parts.fragment):issues.append((p.relative_to(dist).as_posix(),'missing anchor '+u))
-assert len(list((dist/'assets/editorial').glob('*.webp')))==67
-assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==11
-assert len(json.loads((root/'content/blog-manifest.json').read_text()))==47
+guides=len(list((root/'content/blog-v5').glob('*.json')))
+assert len(list((dist/'assets/editorial').glob('*.webp')))==60+guides
+assert len(list((dist/'assets/editorial/v5').glob('*.webp')))==16
+assert len(json.loads((root/'content/blog-manifest.json').read_text()))==40+guides
 answers=[json.loads(f.read_text()) for f in sorted((root/'content/answers').glob('*.json'))]
-manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==124+len(answers),(len(manifest),len(answers))
+manifest=json.loads((root/'content/page-manifest.json').read_text());assert len(manifest)==117+guides+len(answers),(len(manifest),len(answers),guides)
 assert '/shopify-questions' in manifest
 for a in answers:
  path='/shopify-questions/'+a['slug'];assert path in manifest,path
@@ -83,6 +84,6 @@ assert (dist/'index.html').stat().st_size<700000
 assert not cache[dist/'index.html'].select('#pricing,#faq')
 if issues:
  print(json.dumps(issues[:40],indent=2));print('issues',len(issues));sys.exit(1)
-print(f'Validated {len(manifest)} indexable pages, {len(answers)} Shopify answers, 47 blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, 78 images. Local links, image refs, schemas, anchors, llms.txt and markdown twins pass.')
+print(f'Validated {len(manifest)} indexable pages, {len(answers)} Shopify answers, {40+guides} blog routes (40 preserved), 10 feature pages, 9 comparisons, 9 alternatives, 26 tools, {60+guides+16} images. Local links, image refs, schemas, anchors, llms.txt and markdown twins pass.')
 sizes={p.relative_to(dist).as_posix():len(gzip.compress(p.read_bytes())) for p in [dist/'features/index.html',dist/'blog/index.html',dist/'index.html',dist/'assets/site.css',dist/'assets/site.js']}
 print('Gzip sizes in bytes:',sizes)

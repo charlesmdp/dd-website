@@ -198,3 +198,24 @@ npm run db:remote
 ```
 
 Tant qu’elle n’est pas appliquée, l’ancienne version de cet article reste en ligne (elle existe déjà dans D1). Si tu as modifié cet article dans D1 Studio, relis la migration avant de l’appliquer : elle remplace son texte.
+
+## Mise à jour des offres dans les articles (migration 0006)
+
+`migrations/0006_plan_facts_refresh.sql` aligne les articles déjà présents dans D1 sur la nouvelle version de l’app : offre Free (2 Go, 500 Mo de bande passante par mois, 10 commandes par mois, 1 cours et 10 nouveaux élèves par mois, 30 actions IA), API REST et webhooks sur toutes les offres, chat en direct sur les offres payantes.
+
+- Dans les anciens articles, elle remplace seulement les phrases exactes devenues fausses. Une phrase déjà modifiée dans D1 Studio n’est pas touchée.
+- Les 7 guides de décembre 2026 (migration 0004) sont réécrits en entier avec leur version à jour. Si tu en as modifié un dans D1 Studio, relis la migration avant de l’appliquer.
+
+## Mise à jour du 19 décembre 2026 : 11 nouveaux guides (migration 0007)
+
+`migrations/0007_gift_and_ai_guides.sql` ajoute 11 guides : livres pour enfants personnalisés, livres personnalisés, livre sur mesure, vidéos d’anniversaire (idées et vidéo personnalisée), cadeaux personnalisés, et générateurs IA de livres, vidéos, chansons, BD et livres audio.
+
+- Comme pour la 0004, ils sont en ligne dès le déploiement grâce à leur version statique.
+- La migration n’insère que des articles absents (`INSERT OR IGNORE`).
+
+Les migrations s’appliquent dans l’ordre, en une seule commande, après une sauvegarde :
+
+```sh
+npx wrangler d1 export DB --remote --config wrangler.production.jsonc --output content-backup.sql
+npm run db:remote
+```

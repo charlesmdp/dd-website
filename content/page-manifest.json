@@ -21,9 +21,9 @@
     "description": "Read the gdpr & your data for BIG Digital Downloads, operated by Penida SAS in France."
   },
   "/faq": {
-    "title": "Shopify Digital Downloads FAQ | BIG",
-    "description": "Answers about selling digital products on Shopify: delivery, PDF stamping, licences, pricing, migration, custom orders and scheduled releases.",
-    "lastmod": "2026-12-18"
+    "title": "Shopify Digital Downloads FAQ: 93 Answers | BIG",
+    "description": "93 answers about selling digital products on Shopify with BIG: plans and limits, delivery, licence keys, courses, streaming, uploads, protection and integrations.",
+    "lastmod": "2026-12-19"
   },
   "/partners": {
     "title": "Partner with BIG Digital Downloads",
@@ -408,6 +408,50 @@
   "/blog/shopify-digital-downloads-api": {
     "title": "Shopify Digital Downloads API: Automate File Delivery | BIG",
     "description": "Is there a Shopify digital downloads API? See how the Admin API, order webhooks and BIG's REST API and signed webhooks automate digital file delivery."
+  },
+  "/blog/how-to-make-and-sell-custom-childrens-books": {
+    "title": "Custom Children's Books: How to Make and Sell Them | BIG",
+    "description": "How to make a custom children's book with a child's name, photos and story choices, then sell it on Shopify with photo uploads and PDF delivery."
+  },
+  "/blog/personalized-books-how-to-create-and-sell-them": {
+    "title": "Personalized Books: How to Create and Sell Them | BIG",
+    "description": "Personalized book ideas you can sell, from storybooks and recipe books to named journals, and how to stamp a PDF or make each copy to order on Shopify."
+  },
+  "/blog/custom-book-how-to-create-and-sell-made-to-order-books": {
+    "title": "Custom Book: How to Create and Sell Made-to-Order Books | BIG",
+    "description": "How to create and sell a custom book for clients, from family histories to company books: intake with an upload field, drafts, approval and delivery."
+  },
+  "/blog/happy-birthday-video-ideas-and-how-to-sell-them": {
+    "title": "Happy Birthday Video: 15 Ideas and How to Sell Them | BIG",
+    "description": "15 happy birthday video ideas, from photo montages to party-screen loops, and how to sell birthday video templates people download or watch online."
+  },
+  "/blog/personalized-gifts-digital-ideas-you-can-sell": {
+    "title": "Personalized Gifts: 20 Digital Ideas You Can Sell | BIG",
+    "description": "20 personalized gifts you can sell as digital products, from songs and portraits to books and star maps, with how to deliver each and time it for occasions."
+  },
+  "/blog/personalized-birthday-video-how-to-make-and-sell": {
+    "title": "Personalized Birthday Video: How to Make and Sell One | BIG",
+    "description": "Run a personalized birthday video service on Shopify: collect photos and names with an upload field, meet birthday deadlines and deliver by secure download."
+  },
+  "/blog/ai-book-generator-create-and-sell-ai-assisted-books": {
+    "title": "AI Book Generator: How to Create and Sell AI-Assisted Books | BIG",
+    "description": "Use an AI book generator responsibly: what it does well, a human-led workflow, copyright and disclosure rules, and how to sell the finished book on Shopify."
+  },
+  "/blog/ai-video-generator-make-and-sell-videos": {
+    "title": "AI Video Generator: How to Make and Sell Videos | BIG",
+    "description": "Use an AI video generator to make videos people buy: product ideas, consent and licence rules, and selling on Shopify with streaming, downloads or a course."
+  },
+  "/blog/ai-song-generator-sell-personalized-songs": {
+    "title": "AI Song Generator: How to Sell Personalized Songs | BIG",
+    "description": "Use an AI song generator to sell personalized songs on Shopify: story intake, licence checks, voice rules, pricing tiers and delivery by secure download."
+  },
+  "/blog/ai-comic-generator-create-and-sell-comics": {
+    "title": "AI Comic Generator: Make and Sell Personalised Comics | BIG",
+    "description": "Use an AI comic generator to make comics people buy: consistent characters, clean lettering, print-ready files and personalised comics sold on Shopify."
+  },
+  "/blog/ai-audiobook-generator-turn-books-into-audiobooks": {
+    "title": "AI Audiobook Generator: Turn Your Book into an Audiobook | BIG",
+    "description": "How to use an AI audiobook generator: prepare the text, fix pronunciation, check platform rules, then sell the audiobook direct on Shopify with streaming."
   },
   "/blog": {
     "title": "Shopify Digital Product Guides & Ideas | BIG Journal",

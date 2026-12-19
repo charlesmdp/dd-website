@@ -1179,5 +1179,488 @@
       "BIG REST API",
       "license key API Shopify"
     ]
+  },
+  {
+    "slug": "how-to-make-and-sell-custom-childrens-books",
+    "title": "Custom Children's Books: How to Make and Sell Them",
+    "category": "Ebooks & PDFs",
+    "description": "How to make a custom children's book with a child's name, photos and story choices, then sell it on Shopify with photo uploads and PDF delivery.",
+    "minutes": 12,
+    "words": 2611,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Adding variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "FTC: Children\u2019s Online Privacy Protection Rule (COPPA)",
+        "https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      [
+        "US Copyright Office: Copyright and Artificial Intelligence",
+        "https://www.copyright.gov/ai/"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--how-to-make-and-sell-custom-childrens-books.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 47,
+    "keywords": [
+      "custom children's book",
+      "personalised children's book",
+      "personalized children's book",
+      "how to make a custom children's book",
+      "sell custom children's books",
+      "personalised storybook with child's name",
+      "custom picture book from photos",
+      "children's book with the child's photo"
+    ]
+  },
+  {
+    "slug": "personalized-books-how-to-create-and-sell-them",
+    "title": "Personalized Books: How to Create and Sell Them",
+    "category": "Ebooks & PDFs",
+    "description": "Personalized book ideas you can sell, from storybooks and recipe books to named journals, and how to stamp a PDF or make each copy to order on Shopify.",
+    "minutes": 11,
+    "words": 2386,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Adding variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "US Copyright Office: What does copyright protect?",
+        "https://www.copyright.gov/help/faq/faq-protect.html"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      [
+        "Shopify Help: Placing test orders",
+        "https://help.shopify.com/en/manual/checkout-settings/test-orders"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--personalized-books-how-to-create-and-sell-them.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 48,
+    "keywords": [
+      "personalized book",
+      "personalized books",
+      "personalised book",
+      "personalized book ideas",
+      "how to make a personalized book",
+      "sell personalized books online",
+      "personalized recipe book",
+      "personalized memory book",
+      "personalized journal with name"
+    ]
+  },
+  {
+    "slug": "custom-book-how-to-create-and-sell-made-to-order-books",
+    "title": "Custom Book: How to Create and Sell Made-to-Order Books",
+    "category": "Ebooks & PDFs",
+    "description": "How to create and sell a custom book for clients, from family histories to company books: intake with an upload field, drafts, approval and delivery.",
+    "minutes": 11,
+    "words": 2250,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Adding and updating products",
+        "https://help.shopify.com/en/manual/products/add-update-products"
+      ],
+      [
+        "US Copyright Office: Works Made for Hire (Circular 30)",
+        "https://www.copyright.gov/circs/circ30.pdf"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--custom-book-how-to-create-and-sell-made-to-order-books.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 49,
+    "keywords": [
+      "custom book",
+      "made-to-order book",
+      "custom book for clients",
+      "custom family history book",
+      "company history book",
+      "ghostwritten book service",
+      "how to sell a custom book online",
+      "bespoke book writing service"
+    ]
+  },
+  {
+    "slug": "happy-birthday-video-ideas-and-how-to-sell-them",
+    "title": "Happy Birthday Video: 15 Ideas and How to Sell Them",
+    "category": "Ideas & growth",
+    "description": "15 happy birthday video ideas, from photo montages to party-screen loops, and how to sell birthday video templates people download or watch online.",
+    "minutes": 12,
+    "words": 2572,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "US Copyright Office: What is copyright?",
+        "https://www.copyright.gov/what-is-copyright/"
+      ],
+      [
+        "US Copyright Office: Copyright and artificial intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--happy-birthday-video-ideas-and-how-to-sell-them.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 50,
+    "keywords": [
+      "happy birthday video",
+      "happy birthday video ideas",
+      "birthday video templates",
+      "sell birthday video templates",
+      "birthday greeting video",
+      "birthday slideshow video",
+      "birthday countdown video",
+      "sell videos on Shopify"
+    ]
+  },
+  {
+    "slug": "personalized-gifts-digital-ideas-you-can-sell",
+    "title": "Personalized Gifts: 20 Digital Ideas You Can Sell",
+    "category": "Ideas & growth",
+    "description": "20 personalized gifts you can sell as digital products, from songs and portraits to books and star maps, with how to deliver each and time it for occasions.",
+    "minutes": 11,
+    "words": 2390,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Adding variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "Shopify Help: Discounts",
+        "https://help.shopify.com/en/manual/discounts"
+      ],
+      [
+        "EUR-Lex: Consumer Rights Directive 2011/83/EU",
+        "https://eur-lex.europa.eu/eli/dir/2011/83/oj"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--personalized-gifts-digital-ideas-you-can-sell.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 51,
+    "keywords": [
+      "personalized gifts",
+      "personalised gifts",
+      "digital personalized gifts",
+      "personalized gift ideas",
+      "personalized digital gifts to sell",
+      "custom gifts to sell online",
+      "last-minute personalised gifts",
+      "personalized birthday gifts"
+    ]
+  },
+  {
+    "slug": "personalized-birthday-video-how-to-make-and-sell",
+    "title": "Personalized Birthday Video: How to Make and Sell One",
+    "category": "Ideas & growth",
+    "description": "Run a personalized birthday video service on Shopify: collect photos and names with an upload field, meet birthday deadlines and deliver by secure download.",
+    "minutes": 11,
+    "words": 2355,
+    "sources": [
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "Shopify Help: Placing test orders",
+        "https://help.shopify.com/en/manual/checkout-settings/test-orders"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--personalized-birthday-video-how-to-make-and-sell.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 52,
+    "keywords": [
+      "personalized birthday video",
+      "personalised birthday video",
+      "custom birthday video",
+      "birthday video from photos",
+      "made-to-order birthday video",
+      "birthday video service",
+      "sell personalized videos on Shopify",
+      "Shopify file upload field"
+    ]
+  },
+  {
+    "slug": "ai-book-generator-create-and-sell-ai-assisted-books",
+    "title": "AI Book Generator: How to Create and Sell AI-Assisted Books",
+    "category": "Ebooks & PDFs",
+    "description": "Use an AI book generator responsibly: what it does well, a human-led workflow, copyright and disclosure rules, and how to sell the finished book on Shopify.",
+    "minutes": 11,
+    "words": 2408,
+    "sources": [
+      [
+        "US Copyright Office: Copyright and Artificial Intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "Amazon KDP: Content guidelines",
+        "https://kdp.amazon.com/en_US/help/topic/G200672390"
+      ],
+      [
+        "OpenAI: Terms of use (an example of an AI tool\u2019s terms)",
+        "https://openai.com/policies/terms-of-use"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--ai-book-generator-create-and-sell-ai-assisted-books.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 53,
+    "keywords": [
+      "AI book generator",
+      "AI book writer",
+      "write a book with AI",
+      "AI-assisted book",
+      "sell AI-generated books",
+      "AI book copyright",
+      "AI ebook generator",
+      "disclose AI in a book",
+      "sell an AI-assisted ebook on Shopify"
+    ]
+  },
+  {
+    "slug": "ai-video-generator-make-and-sell-videos",
+    "title": "AI Video Generator: How to Make and Sell Videos",
+    "category": "Ideas & growth",
+    "description": "Use an AI video generator to make videos people buy: product ideas, consent and licence rules, and selling on Shopify with streaming, downloads or a course.",
+    "minutes": 11,
+    "words": 2274,
+    "sources": [
+      [
+        "US Copyright Office: Copyright and artificial intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "EUR-Lex: Artificial Intelligence Act, Regulation (EU) 2024/1689",
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      ],
+      [
+        "US Federal Trade Commission: Business guidance",
+        "https://www.ftc.gov/business-guidance"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--ai-video-generator-make-and-sell-videos.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 54,
+    "keywords": [
+      "AI video generator",
+      "sell AI-generated videos",
+      "AI video commercial use",
+      "text-to-video",
+      "AI avatar video",
+      "AI video consent and likeness",
+      "sell videos on Shopify",
+      "stream videos on Shopify"
+    ]
+  },
+  {
+    "slug": "ai-song-generator-sell-personalized-songs",
+    "title": "AI Song Generator: How to Sell Personalized Songs",
+    "category": "Music & courses",
+    "description": "Use an AI song generator to sell personalized songs on Shopify: story intake, licence checks, voice rules, pricing tiers and delivery by secure download.",
+    "minutes": 10,
+    "words": 2198,
+    "sources": [
+      [
+        "US Copyright Office: Copyright and artificial intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "US Copyright Office: What is copyright?",
+        "https://www.copyright.gov/what-is-copyright/"
+      ],
+      [
+        "EUR-Lex: Artificial Intelligence Act, Regulation (EU) 2024/1689",
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--ai-song-generator-sell-personalized-songs.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 55,
+    "keywords": [
+      "AI song generator",
+      "personalized song",
+      "custom song gift",
+      "sell personalized songs",
+      "AI song commercial use",
+      "personalized birthday song",
+      "AI music licence",
+      "sell music on Shopify"
+    ]
+  },
+  {
+    "slug": "ai-comic-generator-create-and-sell-comics",
+    "title": "AI Comic Generator: Make and Sell Personalised Comics",
+    "category": "Design & templates",
+    "description": "Use an AI comic generator to make comics people buy: consistent characters, clean lettering, print-ready files and personalised comics sold on Shopify.",
+    "minutes": 10,
+    "words": 2180,
+    "sources": [
+      [
+        "US Copyright Office: Copyright and Artificial Intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "EUR-Lex: General Data Protection Regulation (EU) 2016/679",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--ai-comic-generator-create-and-sell-comics.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 56,
+    "keywords": [
+      "AI comic generator",
+      "AI comic maker",
+      "make a comic with AI",
+      "personalized comic book",
+      "custom comic from photo",
+      "sell comics online",
+      "sell digital comics on Shopify",
+      "AI comic copyright",
+      "print-ready comic files"
+    ]
+  },
+  {
+    "slug": "ai-audiobook-generator-turn-books-into-audiobooks",
+    "title": "AI Audiobook Generator: Turn Your Book into an Audiobook",
+    "category": "Music & courses",
+    "description": "How to use an AI audiobook generator: prepare the text, fix pronunciation, check platform rules, then sell the audiobook direct on Shopify with streaming.",
+    "minutes": 10,
+    "words": 2024,
+    "sources": [
+      [
+        "US Copyright Office: Copyright and Artificial Intelligence",
+        "https://www.copyright.gov/ai/"
+      ],
+      [
+        "Shopify Help: Selling digital products",
+        "https://help.shopify.com/en/manual/products/digital-service-product"
+      ],
+      [
+        "Shopify Help: Product variants",
+        "https://help.shopify.com/en/manual/products/variants"
+      ],
+      [
+        "BIG Digital Downloads on the Shopify App Store",
+        "https://apps.shopify.com/digital-download-products"
+      ],
+      [
+        "BIG Digital Downloads documentation",
+        "https://penida.gitbook.io/big-digital-download"
+      ]
+    ],
+    "cover_path": "/assets/editorial/blog--ai-audiobook-generator-turn-books-into-audiobooks.webp",
+    "date": "2026-12-19",
+    "date_label": "19 Dec 2026",
+    "sort_order": 57,
+    "keywords": [
+      "AI audiobook generator",
+      "AI narration",
+      "turn a book into an audiobook",
+      "AI narrated audiobook",
+      "text to speech audiobook",
+      "sell audiobooks on Shopify",
+      "sell audiobooks directly",
+      "audiobook and ebook bundle"
+    ]
   }
 ]
