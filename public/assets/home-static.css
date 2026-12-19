@@ -81,3 +81,14 @@ h1.hero-title{margin:0;font-size:inherit;font-weight:inherit;line-height:inherit
 .bfs-badge svg{flex:none}
 @media(prefers-reduced-motion:no-preference){.bfs-badge{animation:bfs-float 6s ease-in-out infinite}@keyframes bfs-float{50%{translate:0 -7px}}}
 @media(max-width:809px){.bfs-badge{right:16px;bottom:16px;padding:8px 13px 8px 10px;font-size:12.5px}.bfs-badge svg{width:18px;height:16px}}
+.home-updated #hero .framer-qr8sup{width:100%!important;max-width:100%;justify-content:center!important;align-items:center!important;flex-wrap:wrap!important;row-gap:0}
+.home-updated #hero .hero-sell{margin-right:.3em;flex:none}
+.home-updated #hero .hero-sell p[hidden]{display:none}
+.hero-proof{will-change:opacity,filter}
+.home-updated #hero .framer-qr8sup>div.hero-sell{width:auto!important;height:auto!important}
+@media(max-width:809px){.home-updated #hero .framer-qr8sup p{font-size:clamp(21px,6.1vw,40px)!important}}
+.home-updated #hero .hero-word-group{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:nowrap;max-width:100%}
+.home-updated #hero .hero-word-group .framer-2vgzwx{min-width:0;flex:0 1 auto}
+.home-updated #hero .hero-word-group .framer-2vgzwx p{white-space:normal!important}
+.home-updated #hero .hero-word-group .framer-1mk0pm2-container{flex:none}
+@media(max-width:809px){.home-updated #hero .framer-qr8sup>div.hero-word-group{width:auto!important;height:auto!important}.home-updated #hero .hero-word-group>div:not(.framer-2vgzwx){width:30px!important;height:30px!important}}

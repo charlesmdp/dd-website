@@ -54,6 +54,9 @@ LD_URL = {'url', 'item', 'mainEntityOfPage'}
 LETTER = re.compile(r'[^\W\d_]')
 TOKEN = re.compile(r'<(/?)([a-z])(\d+)(/?)>')
 WS = re.compile(r'[ \t\n\r\f]+')
+# Lists translated item by item. The hero words get their own keys: before a verb they may need an article.
+LISTS = {'data-words': 'hero word: ', 'data-lines': ''}
+EMPTY = '⌀'  # a translation that deliberately leaves an element out in that language
 PLACEHOLDER_SWITCH = '<!--i18n-switch-->'
 PLACEHOLDER_LANGS = '<!--i18n-langs-->'
 
@@ -232,6 +235,8 @@ def segments_of(soup):
     blocks = []
     collect(body, blocks)
     for kind, node in blocks:
+        if kind == 'html' and (node.get('data-words') or node.get('data-lines')):
+            continue  # shows the first item of its translated list
         if kind == 'html':
             key, tokens, raw = encode(node)
             if translatable(key):
@@ -249,10 +254,11 @@ def segments_of(soup):
                 key = html.escape(norm(v), quote=False)
                 if translatable(key):
                     out.append(('attr', key, (el, attr)))
-        words = el.get('data-words')
-        if words:
-            for i, w in enumerate(json.loads(words)):
-                out.append(('word', html.escape(norm(w), quote=False), (el, i)))
+        for list_attr, prefix in LISTS.items():
+            items = el.get(list_attr)
+            if items:
+                for i, w in enumerate(json.loads(items)):
+                    out.append(('word', prefix + html.escape(norm(w), quote=False), (el, list_attr, i)))
     title = soup.title
     if title and title.string:
         out.append(('seo-title', html.escape(norm(title.string), quote=False), title))
@@ -330,7 +336,10 @@ def translate_page(source_html, lang, memory):
     order = {'attr': 0, 'word': 0, 'html': 1, 'text': 1}
     for kind, key, handle in sorted(segs, key=lambda x: order.get(x[0], 2)):
         value = memory.get(key)
-        if kind == 'html':
+        if kind == 'html' and value == EMPTY:
+            handle[0].clear()
+            handle[0]['hidden'] = ''
+        elif kind == 'html':
             node, tokens, raw = handle
             lead = ' ' if raw[:1].isspace() else ''
             trail = ' ' if raw[-1:].isspace() else ''
@@ -347,10 +356,12 @@ def translate_page(source_html, lang, memory):
             el, attr = handle
             el[attr] = html.unescape(value)
         elif kind == 'word':
-            el, i = handle
-            words = json.loads(el['data-words'])
-            words[i] = html.unescape(value)
-            el['data-words'] = json.dumps(words, ensure_ascii=False)
+            el, list_attr, i = handle
+            items = json.loads(el[list_attr])
+            items[i] = html.unescape(value)
+            el[list_attr] = json.dumps(items, ensure_ascii=False)
+            if i == 0:
+                el.string = items[0]
         elif kind == 'seo-title' and handle.name == 'title':
             handle.string = html.unescape(value)
         elif kind in ('seo-title', 'seo-description'):

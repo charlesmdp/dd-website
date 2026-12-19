@@ -1,6 +1,6 @@
 """Keep the original art/layout, deliver one static tree instead of hydrating a second site."""
 from bs4 import BeautifulSoup, Comment
-import re, hashlib
+import re, hashlib, json, html
 
 def optimize(s, g):
     dist=g['DIST']; root=s.select_one('[data-framer-root]')
@@ -95,6 +95,8 @@ def optimize(s, g):
 DIAMOND = ('<svg viewBox="0 0 16 14" width="22" height="19" fill="none" aria-hidden="true" focusable="false"><path d="m13 0-1 5-4 9 8-9.5L13 0ZM3 0l1 5 4 9-8-9.5L3 0Z" fill="#1495CC"/>'
            '<path d="m3 0 1 5 4 9 4-9 1-5H3Z" fill="#58B7DF"/><path d="M8 14 4 5l-4-.5L8 14ZM8 14l4-9 4-.5L8 14Z" fill="#035F86"/><path d="M8 5.5 4 5l4 9 4-9-4 .5Z" fill="#1495CC"/>'
            '<path d="m4 5 4-5 4 5-4.001.5L4 5Z" fill="#A9DEF4"/><path d="M4 5 3 0h5L4 5ZM12 5l1-5H8l4 5Z" fill="#58B7DF"/><path d="M4 5 3 0 0 4.5 4 5ZM12 5l1-5 3 4.5-4 .5Z" fill="#1495CC"/></svg>')
+REVENUE = 'More than $15,000,000 in digital product sales every month'
+DELIVERED = 'More than 1,000,000 digital products delivered every month'
 SUBTITLE = 'Sell ebooks, PDFs, online courses, license keys, templates, music and videos on Shopify, delivered automatically and securely after every order.'
 TRUST = 'Used by more than 89,000 businesses worldwide'
 
@@ -120,5 +122,18 @@ def hero_title(s, g):
         node = hero.find('p', string=lambda t, o=old_text: t and t.strip() == o)
         assert node is not None, old_text
         node.string = new_text
+    # The proof line cycles through three figures (home-static.js turns each one to dust).
+    node['data-lines'] = json.dumps([TRUST, REVENUE, DELIVERED], ensure_ascii=False)
+    node['class'] = node.get('class', []) + ['hero-proof']
+    # A verb before the rotating word: "Sell Ebooks on Shopify in 3 easy steps."
+    label = hero.select_one('.framer-2vgzwx')
+    word = label.find('p')
+    style = re.sub(r'--framer-text-color:[^;]+', '--framer-text-color:rgb(255, 255, 255)', word.get('style', ''))
+    label.insert_before(BeautifulSoup(f'<div class="hero-sell"><p class="framer-text" style="{html.escape(style, quote=True)}">Sell</p></div>', 'html.parser'))
+    label.insert_before(' ')
+    # The word and its icon move together when the headline wraps.
+    group = BeautifulSoup('<div class="hero-word-group"></div>', 'html.parser').div
+    label.wrap(group)
+    group.append(hero.select_one('.framer-1mk0pm2-container').extract())
     panel = hero.select_one('.framer-1r56raj')
     panel.append(BeautifulSoup(f'<a class="bfs-badge" href="{g["APP"]}" rel="noopener">{DIAMOND}<span>Built for Shopify</span></a>', 'html.parser'))

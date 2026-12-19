@@ -420,3 +420,11 @@ body:not(.home-updated){padding-top:132px}.site-header.original-header{position:
 /* Tablet header: longer nav labels in other languages need the room of the external affiliate link */
 @media(max-width:960px) and (min-width:810px){.original-header .site-nav a[href^="https://bubbleaffiliate"]{display:none}.original-header .site-nav{gap:14px}.lang-switch{margin-left:12px}.header-cta{margin-left:12px}}
 .site-prose .fx-reveal strong{color:#fff}
+
+/* Footer: the logo breathes, and grows as the visitor reaches the end of the page */
+.footer-logo{display:flex;justify-content:center;align-items:center;margin-top:55px;padding:46px 0 18px;border-top:1px solid #e0ded9;overflow:hidden}
+.footer-logo-grow{width:clamp(150px,24vw,330px);transform:scale(calc(.42 + var(--grow,1) * .58));transform-origin:50% 70%;will-change:transform}
+.footer-logo-grow img{display:block;width:100%;height:auto;border-radius:23%;box-shadow:0 28px 60px #ff642d3d,0 8px 20px #ff642d26;animation:logo-breathe 4.6s ease-in-out infinite}
+@keyframes logo-breathe{0%,100%{transform:scale(1);box-shadow:0 28px 60px #ff642d3d,0 8px 20px #ff642d26}50%{transform:scale(1.05);box-shadow:0 34px 76px #ff642d5c,0 10px 24px #ff642d33}}
+@media(prefers-reduced-motion:reduce){.footer-logo-grow{transform:none}.footer-logo-grow img{animation:none}}
+@media(max-width:760px){.footer-logo{margin-top:35px;padding:32px 0 10px}}
